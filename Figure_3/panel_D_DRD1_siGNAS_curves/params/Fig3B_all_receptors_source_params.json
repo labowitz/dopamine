@@ -1,0 +1,403 @@
+{
+  "DRD1": {
+    "coupling": "Gs",
+    "n_bins": 5,
+    "dates": [
+      "20260206",
+      "20260207",
+      "20260209",
+      "20260210"
+    ],
+    "r_squared": 0.980263,
+    "chi2": 23.8138,
+    "reduced_chi2": 0.882,
+    "n_points": 35,
+    "n_params": 8,
+    "n_bootstrap": 200,
+    "normalization": {
+      "method": "reporter_floor",
+      "fsk_ceiling": 20.74,
+      "reporter_bg_old": 1.0343,
+      "reporter_bg_new": 0.9685,
+      "reporter_bg_source": "siGNAS 0-DA low-PE-A (<660) cells",
+      "formula": "(ratio - reporter_bg) / (fsk_ceiling - reporter_bg)",
+      "per_date_rescale": false,
+      "per_date_rescale_note": null
+    },
+    "params": {
+      "Kd": {
+        "value": 2.356e-06,
+        "ci_95_lo": 2.356e-06,
+        "ci_95_hi": 2.356e-06,
+        "stderr": 0.0
+      },
+      "n": {
+        "value": 0.5613336511157709,
+        "ci_95_lo": 0.4197994676740095,
+        "ci_95_hi": 0.8450240052342054,
+        "stderr": 0.007794324248873636
+      },
+      "Km": {
+        "value": 65.44667638182622,
+        "ci_95_lo": 20.415065417017885,
+        "ci_95_hi": 121.60750260120616,
+        "stderr": 2.0532596104168244
+      },
+      "A": {
+        "value": 0.6653469713127383,
+        "ci_95_lo": 0.6004493319695821,
+        "ci_95_hi": 0.7557461673381828,
+        "stderr": 0.0029614100719355468
+      },
+      "y0": {
+        "value": 0.33191657936855945,
+        "ci_95_lo": 0.24976880744811097,
+        "ci_95_hi": 0.4018269127439233,
+        "stderr": 0.002805658857842253
+      },
+      "rho0": {
+        "value": 0.008864105409587566,
+        "ci_95_lo": 4.147335108960216e-11,
+        "ci_95_hi": 0.021183115606734196,
+        "stderr": 0.0015784448174408542
+      },
+      "m": {
+        "value": 3.023457258138876,
+        "ci_95_lo": 1.8196926037607621,
+        "ci_95_hi": 4.32617155907511,
+        "stderr": 0.18336467016052302
+      }
+    },
+    "contamination": {
+      "per_bin": {
+        "6": 0.5042,
+        "7": 0.2954,
+        "8": 0.0087,
+        "9": 0.0004,
+        "10": 0.0
+      },
+      "contam_response": 0.12333973949679583
+    }
+  },
+  "DRD5": {
+    "coupling": "Gs",
+    "n_bins": 6,
+    "dates": [
+      "20260206",
+      "20260207",
+      "20260209",
+      "20260210"
+    ],
+    "r_squared": 0.968876,
+    "chi2": 8.8072,
+    "reduced_chi2": 0.2669,
+    "n_points": 42,
+    "n_params": 9,
+    "n_bootstrap": 200,
+    "normalization": {
+      "method": "reporter_floor",
+      "fsk_ceiling": 20.74,
+      "reporter_bg_old": 1.0343,
+      "reporter_bg_new": 0.9685,
+      "reporter_bg_source": "siGNAS 0-DA low-PE-A (<660) cells",
+      "formula": "(ratio - reporter_bg) / (fsk_ceiling - reporter_bg)",
+      "per_date_rescale": false,
+      "per_date_rescale_note": null
+    },
+    "params": {
+      "Kd": {
+        "value": 2.2900000000000003e-07,
+        "ci_95_lo": 2.2900000000000003e-07,
+        "ci_95_hi": 2.2900000000000003e-07,
+        "stderr": 0.0
+      },
+      "n": {
+        "value": 0.6240178450559055,
+        "ci_95_lo": 0.4286223401439595,
+        "ci_95_hi": 0.9226589599849009,
+        "stderr": 0.03644766115784993
+      },
+      "Km": {
+        "value": 10.689833318357486,
+        "ci_95_lo": 2.1677735475046016,
+        "ci_95_hi": 38.02240497008998,
+        "stderr": 0.7497551780259056
+      },
+      "A": {
+        "value": 0.5949561913860615,
+        "ci_95_lo": 0.4397012372477122,
+        "ci_95_hi": 0.7487011789456083,
+        "stderr": 0.00530020255008642
+      },
+      "y0": {
+        "value": 0.31711295050278365,
+        "ci_95_lo": 0.16652178582265942,
+        "ci_95_hi": 0.4670071921493085,
+        "stderr": 0.0049092069487238965
+      },
+      "rho0": {
+        "value": 0.010758722287839627,
+        "ci_95_lo": 0.001753608441921924,
+        "ci_95_hi": 0.03543742690377786,
+        "stderr": 0.0008736599531092388
+      },
+      "m": {
+        "value": 1.298129661700023,
+        "ci_95_lo": 1.0000000006548184,
+        "ci_95_hi": 2.346346330903512,
+        "stderr": 0.07613247091483734
+      }
+    },
+    "contamination": {
+      "per_bin": {
+        "8": 0.134,
+        "9": 0.0495,
+        "10": 0.0,
+        "11": 0.0027,
+        "12": 0.0004,
+        "13": 0.0001
+      },
+      "contam_response": 0.12333973949679583
+    }
+  },
+  "DRD2": {
+    "coupling": "Gi",
+    "n_bins": 7,
+    "dates": [
+      "20260206",
+      "20260208",
+      "20260227",
+      "20260302",
+      "20260331"
+    ],
+    "r_squared": 0.966022,
+    "chi2": 14.9753,
+    "reduced_chi2": 0.3744,
+    "n_points": 49,
+    "n_params": 9,
+    "n_bootstrap": 200,
+    "normalization": {
+      "method": "reporter_floor+per_date_rescale_anchor_bin0",
+      "fsk_ceiling": 20.74,
+      "reporter_bg_old": 1.0343,
+      "reporter_bg_new": 0.9685,
+      "reporter_bg_source": "siGNAS 0-DA low-PE-A (<660) cells",
+      "formula": "(ratio - reporter_bg) / (fsk_ceiling - reporter_bg)",
+      "per_date_rescale": true,
+      "per_date_rescale_note": "For DRD2/DRD4: each date is multiplicatively rescaled so that the lowest-PE-A bin (functional non-responders) sits at 1.0 = forskolin plateau. DA>0 wells use the per-date anchor; DA=0 wells use a separate per-date drift correction. Removes day-to-day forskolin drift; preserves constitutive activity."
+    },
+    "params": {
+      "Kd": {
+        "value": 2.5700000000000004e-07,
+        "ci_95_lo": 2.5700000000000004e-07,
+        "ci_95_hi": 2.5700000000000004e-07,
+        "stderr": 0.0
+      },
+      "n": {
+        "value": 0.9610028178481331,
+        "ci_95_lo": 0.7041047228779818,
+        "ci_95_hi": 1.3108220506208155,
+        "stderr": 0.14932332166911963
+      },
+      "Km": {
+        "value": 2000.4531116875085,
+        "ci_95_lo": 1509.876544770501,
+        "ci_95_hi": 2691.756505976406,
+        "stderr": 128.79031511987168
+      },
+      "A": {
+        "value": -0.7167912344366734,
+        "ci_95_lo": -0.8215248859824393,
+        "ci_95_hi": -0.618726890261301,
+        "stderr": 0.011835496045474611
+      },
+      "y0": {
+        "value": 1.0586133064818672,
+        "ci_95_lo": 1.0331047890206682,
+        "ci_95_hi": 1.1448540007777266,
+        "stderr": 0.007631721484302273
+      },
+      "rho0": {
+        "value": 0.025046536677420947,
+        "ci_95_lo": 0.01,
+        "ci_95_hi": 0.047787670282996096,
+        "stderr": 0.011595264120577415
+      },
+      "m": {
+        "value": 1.1576540147866758,
+        "ci_95_lo": 1.0,
+        "ci_95_hi": 1.6905048998864374,
+        "stderr": 0.07494755690232187
+      }
+    },
+    "contamination": {
+      "per_bin": {
+        "7": 0.9972,
+        "8": 0.7439,
+        "9": 0.0949,
+        "10": 0.0015,
+        "11": 0.0001,
+        "12": 0.0,
+        "13": 0.0
+      },
+      "contam_response": 1.0
+    }
+  },
+  "DRD3": {
+    "coupling": "Go*",
+    "n_bins": 3,
+    "dates": [
+      "20260209",
+      "20260210"
+    ],
+    "r_squared": -0.532911,
+    "chi2": 33.2187,
+    "reduced_chi2": 2.2146,
+    "n_points": 21,
+    "n_params": 6,
+    "n_bootstrap": 200,
+    "normalization": {
+      "method": "reporter_floor",
+      "fsk_ceiling": 20.74,
+      "reporter_bg_old": 1.0343,
+      "reporter_bg_new": 0.9685,
+      "reporter_bg_source": "siGNAS 0-DA low-PE-A (<660) cells",
+      "formula": "(ratio - reporter_bg) / (fsk_ceiling - reporter_bg)",
+      "per_date_rescale": false,
+      "per_date_rescale_note": null
+    },
+    "params": {
+      "Kd": {
+        "value": 2e-08,
+        "ci_95_lo": 2e-08,
+        "ci_95_hi": 2e-08,
+        "stderr": 0.0
+      },
+      "n": {
+        "value": 1.0099999999999911,
+        "ci_95_lo": 1.0099999999999862,
+        "ci_95_hi": 1.0099999999999987,
+        "stderr": NaN
+      },
+      "Km": {
+        "value": 1.000022387211605,
+        "ci_95_lo": 1.0000203997206798,
+        "ci_95_hi": 1.0003542823406013,
+        "stderr": NaN
+      },
+      "A": {
+        "value": -0.0010000000022332145,
+        "ci_95_lo": -0.0010000000061178627,
+        "ci_95_hi": -0.0010000000023945078,
+        "stderr": NaN
+      },
+      "y0": {
+        "value": 0.972561230586636,
+        "ci_95_lo": 0.9587122467117728,
+        "ci_95_hi": 0.9731016970601464,
+        "stderr": 0.0007457160621718727
+      },
+      "Gpool": {
+        "value": 6.907395235619253e-11,
+        "ci_95_lo": 4.1798428547410614e-11,
+        "ci_95_hi": 1.253020795125333e-08,
+        "stderr": 1.6777216e-05
+      },
+      "rho0": {
+        "value": 0.4999999999997766,
+        "ci_95_lo": 0.4999999999983757,
+        "ci_95_hi": 0.4999999999999329,
+        "stderr": NaN
+      }
+    },
+    "contamination": {
+      "per_bin": {
+        "7": 0.0054,
+        "8": 0.0002,
+        "9": 0.0001
+      },
+      "contam_response": 1.0
+    }
+  },
+  "DRD4": {
+    "coupling": "Gi",
+    "n_bins": 7,
+    "dates": [
+      "20260209",
+      "20260227",
+      "20260302"
+    ],
+    "r_squared": 0.914763,
+    "chi2": 79.4866,
+    "reduced_chi2": 1.9872,
+    "n_points": 49,
+    "n_params": 9,
+    "n_bootstrap": 200,
+    "normalization": {
+      "method": "reporter_floor+per_date_rescale_anchor_bin0",
+      "fsk_ceiling": 20.74,
+      "reporter_bg_old": 1.0343,
+      "reporter_bg_new": 0.9685,
+      "reporter_bg_source": "siGNAS 0-DA low-PE-A (<660) cells",
+      "formula": "(ratio - reporter_bg) / (fsk_ceiling - reporter_bg)",
+      "per_date_rescale": true,
+      "per_date_rescale_note": "For DRD2/DRD4: each date is multiplicatively rescaled so that the lowest-PE-A bin (functional non-responders) sits at 1.0 = forskolin plateau. DA>0 wells use the per-date anchor; DA=0 wells use a separate per-date drift correction. Removes day-to-day forskolin drift; preserves constitutive activity."
+    },
+    "params": {
+      "Kd": {
+        "value": 8e-09,
+        "ci_95_lo": 8e-09,
+        "ci_95_hi": 8e-09,
+        "stderr": 0.0
+      },
+      "n": {
+        "value": 0.954703599017696,
+        "ci_95_lo": 0.3,
+        "ci_95_hi": 4.0,
+        "stderr": 0.11008299360069648
+      },
+      "Km": {
+        "value": 5044.019821689901,
+        "ci_95_lo": 2.239349419068821,
+        "ci_95_hi": 10000000.0,
+        "stderr": 128.66585841065657
+      },
+      "A": {
+        "value": -0.4886635880998549,
+        "ci_95_lo": -5.0,
+        "ci_95_hi": -0.009999999999999787,
+        "stderr": 0.012661888901967252
+      },
+      "y0": {
+        "value": 0.9868023482139018,
+        "ci_95_lo": 0.9649911505875903,
+        "ci_95_hi": 1.0770191200659485,
+        "stderr": 0.0006827847614636396
+      },
+      "rho0": {
+        "value": 3.339193270336967e-14,
+        "ci_95_lo": 0.0,
+        "ci_95_hi": 0.5,
+        "stderr": NaN
+      },
+      "m": {
+        "value": 2.000247626160825,
+        "ci_95_lo": 1.0,
+        "ci_95_hi": 5.0,
+        "stderr": 0.04387511179249767
+      }
+    },
+    "contamination": {
+      "per_bin": {
+        "7": 1.0,
+        "8": 0.4082,
+        "9": 0.1475,
+        "10": 0.0028,
+        "11": 0.0002,
+        "12": 0.0001,
+        "13": 0.0
+      },
+      "contam_response": 1.0
+    }
+  }
+}

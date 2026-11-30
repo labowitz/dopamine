@@ -1,0 +1,24 @@
+condition_dir,n_files,unique_dates,unique_modulators,used_in_figure,include_in_caltechdata
+Exp_20260317_1_forskolin_titraion_new,18,20260317,stained-forskolin-0; stained-forskolin-0-rep2; stained-forskolin-4; stained-forskolin-4-rep2; stained-forskolin-5; stained-forskolin-5-rep2; stained-forskolin-6; stained-forskolin-6-rep2; stained-fors,"Sensor calibration (FSK ceiling, supports Methods 2.7.4)",yes
+Exp_20260323_1_forskolin_titration_new_2,14,20260323,,"Sensor calibration (FSK ceiling, supports Methods 2.7.4)",yes
+HALO-DRD1+SNAP-DRD2__dopamine__baseline,35,20260208; 20260227; 20260308,lowD1-mRNA; lowD1-mRNA-rep2; none; rep2,Fig 2.5 (DRD1+DRD2 combinatorial WT),yes
+HALO-DRD1+SNAP-DRD2__dopamine__baseline-siNT,21,20260327; 20260409,siNT-0ul; siNT-2ul,Fig 2.5 (DRD1+DRD2 + siNT control),yes
+HALO-DRD1+SNAP-DRD2__dopamine__siAC-knockdown,196,20260327; 20260330; 20260331; 20260403; 20260409; 20260413,siAC6-pool-2ul; siAC6AC7-pool-2ul; siAC6AC7AC9-pool-3ul; siAC6AC9-pool-2ul; siAC7-pool-2ul; siAC7AC9-pool-2ul; siAC7AC9-pool-2ul-rep2; siAC9-pool-2ul,Fig 2.6/2.7 (DRD1+DRD2 + AC isoform knockdowns),yes
+HALO-DRD1+SNAP-DRD2__dopamine__siAC-knockdown+forskolin-6,14,20260422,siAC7AC9-pool-2ul+forskolin-6,Fig 2.6/2.7 (DRD1+DRD2 + AC knockdowns + forskolin-6),yes
+HALO-DRD1__dopamine__baseline,42,20260206; 20260207; 20260209; 20260210; 20260227; 20260305,none; siNT-0ul,Fig 2.4A (DRD1 baseline) / Fig 2.4A related (DRD1 baseline; non-canonical date),yes
+HALO-DRD1__dopamine__baseline-siNT,35,20260324; 20260327; 20260402; 20260409,siNT-0ul,Fig 2.4B/C (DRD1 + siNT WT control),yes
+HALO-DRD1__dopamine__kinetics-100uM,3,20251124,kinetics,Fig S2.3 (DRD1 kinetics),yes
+HALO-DRD1__dopamine__siAC-knockdown,217,20260324; 20260327; 20260330; 20260331; 20260402; 20260409; 20260422,siAC6-1-2ul; siAC6-2-2ul; siAC6-pool-2ul; siAC6AC7-pool-2ul; siAC6AC7AC9-pool-3ul; siAC6AC9-pool-2ul; siAC7-1-2ul; siAC7-2-2ul; siAC7-pool-2ul; siAC7AC9-pool-2ul; siAC9-1-2ul; siAC9-2-2ul; siAC9-pool-,Fig 2.6/2.7 (DRD1 + AC isoform knockdowns),yes
+HALO-DRD1__dopamine__siGNAS,77,20260206; 20260227; 20260324; 20260327; 20260402; 20260409,siGNAS-0.25ul; siGNAS-0.5ul; siGNAS-1ul; siGNAS-2ul; siGNAS-4ul,"Fig 2.4B/C (DRD1 + siGNAS, deltaGs perturbation)",yes
+HALO-DRD1__dopamine__siGNAS-titration,49,20260305; 20260409,siGNAS-0.05ul; siRNA-0.1ul10x; siRNA-0.25ul10x; siRNA-0.5ul10x; siRNA-1ul10x; siRNA-2ul10x,Fig 2.4B/C related (siGNAS dose titration),yes
+HALO-DRD2__dopamine__PTX-100ng+forskolin,14,20260206; 20260208,PTX-100ng+forskolin-1e-5,(retired) DRD2 PTX titration,no
+HALO-DRD2__dopamine__PTX-3ng+forskolin,14,20260307,forskolin-1e-5-ptx3ng; forskolin-1e-5-ptx3ng-rep2,(retired) DRD2 PTX titration,no
+HALO-DRD2__dopamine__baseline-siNT+forskolin,28,20260330; 20260331; 20260403; 20260429,siNT-0ul+forskolin-1e-5; siNT-0ul+forskolin-5,Fig 2.6/2.7 (DRD2 + siNT + forskolin),yes
+HALO-DRD2__dopamine__forskolin,42,20260206; 20260208; 20260227; 20260302; 20260331,forskolin-1e-5; forskolin-1e-5-rep2,Fig 2.4A (DRD2 forskolin),yes
+HALO-DRD2__dopamine__siAC-knockdown+forskolin,105,20260330; 20260331; 20260403; 20260421; 20260429,siAC6-pool-2ul+forskolin-1e-5; siAC6AC7-pool-2ul+forskolin-5; siAC6AC7AC9-pool-3ul+forskolin-5; siAC7-pool-2ul+forskolin-1e-5; siAC7-pool-2ul+forskolin-5; siAC7AC9-pool-2ul+forskolin-1e-5; siAC9-pool-,Fig 2.6/2.7 (DRD2 + AC isoform knockdowns + forskolin),yes
+HALO-DRD3__dopamine__forskolin,14,20260209; 20260210,forskolin-1e-5,"Fig 2.4A (DRD3 forskolin, silent control)",yes
+HALO-DRD4__dopamine__forskolin,21,20260209; 20260227; 20260302,forskolin-1e-5,Fig 2.4A (DRD4 forskolin),yes
+HALO-DRD5__dopamine__baseline,28,20260206; 20260207; 20260209; 20260210,none,Fig 2.4A (DRD5 baseline),yes
+control__PBS,2,20260209,PBS,Fig 2.4A contamination correction (PBS untransfected),yes
+control__baseline-siNT,4,20260402,siNT-2ul,"Fig 2.4-2.7 siNT control (untransfected, siNT)",yes
+control__forskolin,3,20260208; 20260209,forskolin-1e-5,Fig 2.4A contamination correction (forskolin untransfected),yes

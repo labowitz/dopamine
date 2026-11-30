@@ -1,0 +1,38 @@
+Methods
+
+Reads were quality filtered using fastp v0.24.0 with poly-X tail trimming, 3'
+quality-based tail trimming, a minimum Phred quality score of 15, and a minimum
+length requirement of 25 bp. Quality of the filtered reads was assessed using
+FastQC v0.12.1. Filtered reads were aligned to the reference genome using STAR
+aligner v2.7.11b with non-canonical splice junction removal and output of
+unmapped reads, followed by coordinate sorting using samtools v1.21.
+
+The unmapped reads were screened against a curated Mycoplasma reference panel
+using minimap2 v2.30 in short-read mode (-ax sr). Alignments were retained at
+mapping quality ≥20, sequence identity ≥90%, normalized alignment score ≥0.9,
+clipped-read fraction ≤0.5, and sequence entropy ≥1.5, then UMI-deduplicated
+using UMIcollapse v1.1.0 and summarized by species. Sample-level calls were generated using an
+internal classification procedure. An order-level positive screen required at
+least 2 samples from the order, processed on the same sequencing library, to
+test positive.
+
+PCR duplicates were removed using UMI-based deduplication with UMIcollapse v1.1.0
+using the directional clustering algorithm. Alignment quality metrics, strand
+specificity, and read distribution across genomic features were assessed using
+RustQC v0.2.1, with results aggregated into a comprehensive quality control
+report using MultiQC v1.33. Gene-level expression quantification was performed
+using featureCounts (subread package v2.1.1) with strand-specific counting,
+exon and three prime UTR as the feature identifiers grouped by gene_id, a
+minimum read overlap fraction of 10%, a minimum mapping quality of 1, and
+fractional assignment of multi-mapping and multi-overlapping reads. Final gene
+counts were annotated with gene name, gene biotype, and other metadata
+extracted from the reference GTF file. Sample-sample correlations for the
+sample-sample heatmap were calculated using Pearson correlation on
+log2-transformed CPM-normalized counts of the 1,000 most variable genes, with
+samples ordered by hierarchical clustering. PCA was performed on z-score
+standardized log2(CPM) values of genes passing expression-level filtering.
+Differential
+expression was performed with edgepython (QLF workflow: filter_by_expr,
+calc_norm_factors, estimate_disp, glm_ql_fit, glm_ql_ftest). Functional
+enrichment, when available, is performed using gene set enrichment analysis
+with gseapy v0.12.

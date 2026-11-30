@@ -1,0 +1,3 @@
+project: combinatorial-signaling-dopamine
+description: Sentinel file used by _shared/paths.py to locate the project root.
+do_not_delete: true

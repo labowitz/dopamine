@@ -1,0 +1,15 @@
+# Python bytecode caches
+__pycache__/
+*.pyc
+*.pyo
+
+# macOS Finder metadata
+.DS_Store
+
+# LibreOffice / Office editing artifacts
+.~lock.*
+*.tmp
+*~
+
+# Jupyter checkpoint dirs
+.ipynb_checkpoints/

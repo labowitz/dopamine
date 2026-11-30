@@ -1,0 +1,75 @@
+{
+  "gamma_mode": "locked_at_panel_b",
+  "free_params": {
+    "D_FSK": 199.99996077052595,
+    "eps6": 1.0895908852250875,
+    "eps7": 0.5500156568148822,
+    "eps9": 1.4031982318274276
+  },
+  "locked_params": {
+    "beta": 0.0,
+    "gamma_fsk": 5.162150055444124,
+    "gamma_fsk_source": "panel_b D6 (\u03b3_Gs)"
+  },
+  "fit_conds": [
+    "WT (siNT)",
+    "AC6 only (siAC7+9)",
+    "AC6+AC7 (siAC9)",
+    "AC6+AC9 (siAC7)"
+  ],
+  "dropped_conds": [
+    "AC9 only (siAC6+7)",
+    "AC7+AC9 (siAC6)",
+    "Triple KD (siAC6+7+9)"
+  ],
+  "fit_metrics": {
+    "global_r2": 0.8351088846063233,
+    "global_rms": 0.10453933919727217,
+    "n_total": 112,
+    "per_cond": {
+      "WT (siNT)": {
+        "r2": 0.7827344096733303,
+        "rms": 0.09933404170807339,
+        "n": 28
+      },
+      "AC6 only (siAC7+9)": {
+        "r2": 0.8754740348748473,
+        "rms": 0.08490776178808421,
+        "n": 28
+      },
+      "AC6+AC7 (siAC9)": {
+        "r2": 0.9219635560935433,
+        "rms": 0.06077768597655234,
+        "n": 28
+      },
+      "AC6+AC9 (siAC7)": {
+        "r2": 0.7914509240906766,
+        "rms": 0.15147074566602478,
+        "n": 28
+      }
+    }
+  },
+  "dropped_metrics_diagnostic": {
+    "global_r2": -0.8786686336535257,
+    "global_rms": 0.2507457679365853,
+    "n_total": 84,
+    "per_cond": {
+      "AC9 only (siAC6+7)": {
+        "r2": -1.3142940458750503,
+        "rms": 0.30006821735774325,
+        "n": 28
+      },
+      "AC7+AC9 (siAC6)": {
+        "r2": -1.7098005664327833,
+        "rms": 0.09520649856124246,
+        "n": 28
+      },
+      "Triple KD (siAC6+7+9)": {
+        "r2": -1.8971580860520545,
+        "rms": 0.2991907551676322,
+        "n": 28
+      }
+    }
+  },
+  "note": "CLEANED: drop AC6-KD plates (per-row drift correction artifact)."
+}

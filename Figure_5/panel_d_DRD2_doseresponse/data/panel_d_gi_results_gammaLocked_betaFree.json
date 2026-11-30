@@ -1,0 +1,75 @@
+{
+  "gamma_mode": "gamma_locked_beta_free",
+  "free_params": {
+    "D_FSK": 199.98892334301348,
+    "eps6": 1.0895899306346224,
+    "eps7": 1.0895810715712937,
+    "eps9": -0.04646437586447323,
+    "beta": 0.11513555299413597
+  },
+  "locked_params": {
+    "gamma_fsk": 5.162150055444124,
+    "gamma_fsk_source": "panel_b D6 (\u03b3_Gs)"
+  },
+  "fit_conds": [
+    "WT (siNT)",
+    "AC6 only (siAC7+9)",
+    "AC6+AC7 (siAC9)",
+    "AC6+AC9 (siAC7)"
+  ],
+  "dropped_conds": [
+    "AC9 only (siAC6+7)",
+    "AC7+AC9 (siAC6)",
+    "Triple KD (siAC6+7+9)"
+  ],
+  "fit_metrics": {
+    "global_r2": 0.8421675671541506,
+    "global_rms": 0.09446384531564445,
+    "n_total": 140,
+    "per_cond": {
+      "WT (siNT)": {
+        "r2": 0.787741041897293,
+        "rms": 0.08941296400103288,
+        "n": 35
+      },
+      "AC6 only (siAC7+9)": {
+        "r2": 0.8834671962155058,
+        "rms": 0.07657086473504951,
+        "n": 35
+      },
+      "AC6+AC7 (siAC9)": {
+        "r2": 0.9284085278931999,
+        "rms": 0.054883494634326686,
+        "n": 35
+      },
+      "AC6+AC9 (siAC7)": {
+        "r2": 0.7981620637467505,
+        "rms": 0.13719948559040804,
+        "n": 35
+      }
+    }
+  },
+  "dropped_metrics_diagnostic": {
+    "global_r2": -0.50555449130287,
+    "global_rms": 0.22461138570094613,
+    "n_total": 105,
+    "per_cond": {
+      "AC9 only (siAC6+7)": {
+        "r2": -0.6248282764174178,
+        "rms": 0.26888541124529475,
+        "n": 35
+      },
+      "AC7+AC9 (siAC6)": {
+        "r2": -0.8424120692635111,
+        "rms": 0.08549797719167976,
+        "n": 35
+      },
+      "Triple KD (siAC6+7+9)": {
+        "r2": -1.1328490189031664,
+        "rms": 0.26784614104944143,
+        "n": 35
+      }
+    }
+  },
+  "note": "\u03b2 unlocked variant. Companion to panel_d_gi_results_gammaLocked.json (\u03b2 = 0). Both kept; this one is for testing the AC7-G\u03b2\u03b3 rescue hypothesis without overwriting the canonical fit."
+}

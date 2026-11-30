@@ -1,0 +1,35 @@
+arm,siRNA_target,n_libraries,gene,log2_fold_change_vs_nt,targeted,resolvable_at_this_depth
+si6,ADCY6,2,ADCY6,-1.9830,yes,yes
+si6,ADCY6,2,ADCY7,0.2018,no,no
+si6,ADCY6,2,ADCY9,-0.3379,no,yes
+si6,ADCY6,2,GNAS,-0.0185,no,yes
+si7,ADCY7,2,ADCY6,0.5237,no,yes
+si7,ADCY7,2,ADCY7,-0.3651,yes,no
+si7,ADCY7,2,ADCY9,0.0794,no,yes
+si7,ADCY7,2,GNAS,-0.2680,no,yes
+si9,ADCY9,2,ADCY6,-0.8922,no,yes
+si9,ADCY9,2,ADCY7,-0.7591,no,no
+si9,ADCY9,2,ADCY9,-3.4290,yes,yes
+si9,ADCY9,2,GNAS,-0.0207,no,yes
+si6+7,ADCY6 + ADCY7,2,ADCY6,-1.7293,yes,yes
+si6+7,ADCY6 + ADCY7,2,ADCY7,1.2245,yes,no
+si6+7,ADCY6 + ADCY7,2,ADCY9,0.0721,no,yes
+si6+7,ADCY6 + ADCY7,2,GNAS,-0.0817,no,yes
+si6+9,ADCY6 + ADCY9,2,ADCY6,-2.0812,yes,yes
+si6+9,ADCY6 + ADCY9,2,ADCY7,-0.8509,no,no
+si6+9,ADCY6 + ADCY9,2,ADCY9,-3.3774,yes,yes
+si6+9,ADCY6 + ADCY9,2,GNAS,0.0441,no,yes
+si7+9,ADCY7 + ADCY9,2,ADCY6,-0.7031,no,yes
+si7+9,ADCY7 + ADCY9,2,ADCY7,0.1306,yes,no
+si7+9,ADCY7 + ADCY9,2,ADCY9,-2.3342,yes,yes
+si7+9,ADCY7 + ADCY9,2,GNAS,-0.0872,no,yes
+si6+7+9,ADCY6 + ADCY7 + ADCY9,3,ADCY6,-2.5565,yes,yes
+si6+7+9,ADCY6 + ADCY7 + ADCY9,3,ADCY7,0.5299,yes,no
+si6+7+9,ADCY6 + ADCY7 + ADCY9,3,ADCY9,-4.5144,yes,yes
+si6+7+9,ADCY6 + ADCY7 + ADCY9,3,GNAS,-0.0505,no,yes
+siGNAS,GNAS,2,ADCY6,-0.3763,no,yes
+siGNAS,GNAS,2,ADCY7,-0.1246,no,no
+siGNAS,GNAS,2,ADCY9,-0.1801,no,yes
+siGNAS,GNAS,2,GNAS,-4.4202,yes,yes
+GNAS rep 1,GNAS,1,GNAS CPM nt / siGNAS,800.97 / 30.52,yes,yes
+GNAS rep 2,GNAS,1,GNAS CPM nt / siGNAS,713.53 / 40.85,yes,yes

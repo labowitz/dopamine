@@ -1,0 +1,52 @@
+{
+  "REPORTER_BG_OLD": 1.0342886831508842,
+  "REPORTER_BG_NEW": 0.9684705437162832,
+  "REPORTER_BG": 0.9684705437162832,
+  "DENOM": 19.771529456283716,
+  "FSK_CEILING": 20.74,
+  "BATCH_CUTOFF": 20260214,
+  "N_PE": 9,
+  "pea_centres_drd1": [
+    161.02250605890373,
+    228.48059171974444,
+    324.1992816427041,
+    460.0179535011354,
+    652.7359236304312,
+    926.1903426919638,
+    1314.2045961324266,
+    1864.7718950250505,
+    2645.991522711825
+  ],
+  "pea_edges_drd1": [
+    135.17775041397041,
+    191.80854377356204,
+    272.1640014859443,
+    386.1832337994686,
+    547.9691996500754,
+    777.5330917682055,
+    1103.2695070830364,
+    1565.4685545166649,
+    2221.299310319874,
+    3151.881021047378
+  ],
+  "DOPAMINE_CONCS": [
+    0.0,
+    1e-09,
+    1e-08,
+    1e-07,
+    1e-06,
+    1e-05,
+    0.0001
+  ],
+  "CONDITIONS_DRD1": [
+    "AC6 only (siAC7+9)",
+    "AC6+AC7 (siAC9)",
+    "AC6+AC9 (siAC7)",
+    "AC7 only (siAC6+9)",
+    "AC7+AC9 (siAC6)",
+    "AC9 only (siAC6+7)",
+    "Triple KD (siAC6+7+9)",
+    "WT (siNT)"
+  ],
+  "EXTRACTION_NOTE": "v3 \u2014 canonical extraction from DataGated_npy. Fig 2_4 normalization: measured reporter_bg per batch + FSK_CEILING. NO drift, NO contamination correction \u2014 those are applied at model-overlay time, not in the cache."
+}

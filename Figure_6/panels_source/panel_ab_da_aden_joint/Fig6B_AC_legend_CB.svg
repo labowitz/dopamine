@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="161.801575pt" height="195.817323pt" viewBox="0 0 161.801575 195.817323" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-15T18:12:55.382031</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.9, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 195.817323 
+L 161.801575 195.817323 
+L 161.801575 -0 
+L 0 -0 
+L 0 195.817323 
+z
+" style="fill: none"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 7.2 188.617323 
+L 154.601575 188.617323 
+L 154.601575 7.2 
+L 7.2 7.2 
+L 7.2 188.617323 
+z
+" style="fill: none"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 7.937008 89.226547 
+L 153.864567 89.226547 
+L 153.864567 22.620472 
+L 7.937008 22.620472 
+z
+" clip-path="url(#p839afcfa39)" style="fill: #eaeaea"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 7.937008 180.453543 
+L 153.864567 180.453543 
+L 153.864567 91.04072 
+L 7.937008 91.04072 
+z
+" clip-path="url(#p839afcfa39)" style="fill: #f4e8dd"/>
+   </g>
+   <g id="matplotlib.axis_1"/>
+   <g id="matplotlib.axis_2"/>
+   <g id="patch_5">
+    <path d="M 105.811654 62.195366 
+L 120.551811 62.195366 
+L 120.551811 49.651654 
+L 105.811654 49.651654 
+z
+" clip-path="url(#p839afcfa39)" style="fill: #ffa45c; stroke: #000000; stroke-width: 0.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 122.32063 62.195366 
+L 137.060787 62.195366 
+L 137.060787 49.651654 
+L 122.32063 49.651654 
+z
+" clip-path="url(#p839afcfa39)" style="fill: #954200; stroke: #000000; stroke-width: 0.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 114.066142 85.002115 
+L 128.806299 85.002115 
+L 128.806299 72.458403 
+L 114.066142 72.458403 
+z
+" clip-path="url(#p839afcfa39)" style="fill: #f0e442; stroke: #000000; stroke-width: 0.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 97.557165 130.615613 
+L 112.297323 130.615613 
+L 112.297323 118.071901 
+L 97.557165 118.071901 
+z
+" clip-path="url(#p839afcfa39)" style="fill: #72ffd9; stroke: #000000; stroke-width: 0.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 114.066142 130.615613 
+L 128.806299 130.615613 
+L 128.806299 118.071901 
+L 114.066142 118.071901 
+z
+" clip-path="url(#p839afcfa39)" style="fill: #009e73; stroke: #000000; stroke-width: 0.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 130.575118 130.615613 
+L 145.315276 130.615613 
+L 145.315276 118.071901 
+L 130.575118 118.071901 
+z
+" clip-path="url(#p839afcfa39)" style="fill: #00573f; stroke: #000000; stroke-width: 0.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 105.811654 153.422362 
+L 120.551811 153.422362 
+L 120.551811 140.87865 
+L 105.811654 140.87865 
+z
+" clip-path="url(#p839afcfa39)" style="fill: #06a5ff; stroke: #000000; stroke-width: 0.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 122.32063 153.422362 
+L 137.060787 153.422362 
+L 137.060787 140.87865 
+L 122.32063 140.87865 
+z
+" clip-path="url(#p839afcfa39)" style="fill: #00476e; stroke: #000000; stroke-width: 0.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 114.066142 176.229111 
+L 128.806299 176.229111 
+L 128.806299 163.685399 
+L 114.066142 163.685399 
+z
+" clip-path="url(#p839afcfa39)" style="fill: #66ccee; stroke: #000000; stroke-width: 0.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 7px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #222222" x="80.900787" y="16.147253" transform="rotate(-0 80.900787 16.147253)">AC functional groups</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 7px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #444444" x="80.900787" y="36.18866" transform="rotate(-0 80.900787 36.18866)">Gi-sensitive</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 7px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #222222" x="13.096063" y="57.855072" transform="rotate(-0 13.096063 57.855072)">Gs-Gi integrator</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 7px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="113.181732" y="57.855072" transform="rotate(-0 113.181732 57.855072)">AC5</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 7px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="129.690709" y="57.855072" transform="rotate(-0 129.690709 57.855072)">AC6</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 7px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #222222" x="13.096063" y="80.683696" transform="rotate(-0 13.096063 80.683696)">Gβγ-attenuator</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 7px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="121.43622" y="80.661821" transform="rotate(-0 121.43622 80.661821)">AC1</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 7px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #444444" x="80.900787" y="104.608908" transform="rotate(-0 80.900787 104.608908)">Gi-insensitive</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 7px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #222222" x="13.096063" y="126.297195" transform="rotate(-0 13.096063 126.297195)">Gβγ-amplifier</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 7px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="104.927244" y="126.27532" transform="rotate(-0 104.927244 126.27532)">AC2</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 7px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="121.43622" y="126.27532" transform="rotate(-0 121.43622 126.27532)">AC4</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 7px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="137.945197" y="126.27532" transform="rotate(-0 137.945197 126.27532)">AC7</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 7px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #222222" x="13.096063" y="149.082069" transform="rotate(-0 13.096063 149.082069)">Ca²⁺-driven</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 7px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="113.181732" y="149.082069" transform="rotate(-0 113.181732 149.082069)">AC3</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 7px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle; fill: #ffffff" x="129.690709" y="149.082069" transform="rotate(-0 129.690709 149.082069)">AC8</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 7px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: start; fill: #222222" x="13.096063" y="171.888818" transform="rotate(-0 13.096063 171.888818)">Weak Gs activator</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 7px; font-family: 'Arial', 'Helvetica', 'DejaVu Sans', sans-serif; text-anchor: middle" x="121.43622" y="171.888818" transform="rotate(-0 121.43622 171.888818)">AC9</text>
+   </g>
+   <g id="line2d_1">
+    <path d="M 10.148031 90.133633 
+L 151.653543 90.133633 
+" clip-path="url(#p839afcfa39)" style="fill: none; stroke: #999999; stroke-width: 0.6; stroke-linecap: square"/>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p839afcfa39">
+   <rect x="7.2" y="7.2" width="147.401575" height="181.417323"/>
+  </clipPath>
+ </defs>
+</svg>

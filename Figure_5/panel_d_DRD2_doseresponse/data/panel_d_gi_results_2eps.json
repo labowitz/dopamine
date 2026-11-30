@@ -1,0 +1,84 @@
+{
+  "model": "2-\u03b5 Gi inhibition (\u03b5_9 = 0 locked on identifiability grounds)",
+  "free_params": {
+    "D_FSK": 199.99999732378302,
+    "eps6": 1.0499999397573505,
+    "eps7": 0.5634380495178635
+  },
+  "locked_params": {
+    "eps9": 0.0,
+    "beta": 0.0,
+    "gamma_fsk": 5.162150055444124,
+    "gamma_fsk_source": "panel_b D6 (\u03b3_Gs)"
+  },
+  "fit_conds": [
+    "WT (siNT)",
+    "AC6 only (siAC7+9)",
+    "AC6+AC7 (siAC9)",
+    "AC6+AC9 (siAC7)"
+  ],
+  "dropped_conds": [
+    "AC9 only (siAC6+7)",
+    "AC7+AC9 (siAC6)",
+    "Triple KD (siAC6+7+9)"
+  ],
+  "fit_metrics": {
+    "global_r2": 0.8527910348974116,
+    "global_rms": 0.09637480528080958,
+    "n_total": 112,
+    "per_cond": {
+      "WT (siNT)": {
+        "r2": 0.8037988901743685,
+        "rms": 0.09167774485243113,
+        "n": 28,
+        "mean_resid_obs_minus_pred": 0.06974162042463118
+      },
+      "AC6 only (siAC7+9)": {
+        "r2": 0.8883427843846847,
+        "rms": 0.07929278409817475,
+        "n": 28,
+        "mean_resid_obs_minus_pred": 0.050969362085671086
+      },
+      "AC6+AC7 (siAC9)": {
+        "r2": 0.92044903799003,
+        "rms": 0.061453118434621756,
+        "n": 28,
+        "mean_resid_obs_minus_pred": 0.004060273600691848
+      },
+      "AC6+AC9 (siAC7)": {
+        "r2": 0.8145558913935876,
+        "rms": 0.1366885953364398,
+        "n": 28,
+        "mean_resid_obs_minus_pred": 0.018774776321613205
+      }
+    },
+    "sse": 1.0402675464063638
+  },
+  "dropped_metrics_diagnostic": {
+    "global_r2": -0.9175534923798607,
+    "global_rms": 0.25062021310902916,
+    "n_total": 84,
+    "per_cond": {
+      "AC9 only (siAC6+7)": {
+        "r2": -1.348931976941346,
+        "rms": 0.2984351392927405,
+        "n": 28,
+        "mean_resid_obs_minus_pred": -0.25917691452412855
+      },
+      "AC7+AC9 (siAC6)": {
+        "r2": -2.4460520461970505,
+        "rms": 0.10242846851914285,
+        "n": 28,
+        "mean_resid_obs_minus_pred": 0.053663548454088515
+      },
+      "Triple KD (siAC6+7+9)": {
+        "r2": -1.9791649922404226,
+        "rms": 0.2981213681180721,
+        "n": 28,
+        "mean_resid_obs_minus_pred": -0.24659216368884188
+      }
+    },
+    "sse": 5.276081262380475
+  },
+  "rationale": "V_max,9 = 0.106 in panel-b fit (at lower bound), so AC9 contributes ~1.7% of total cAMP (F_9\u00b7V_max,9 \u2248 0.024 vs F_6\u00b7V_max,6 \u2248 1.31). The cost surface is flat in the \u03b5_9 direction; the 3-\u03b5 fit parks \u03b5_9 at the upper bound (1.38 = unphysical >100% inhibition) without affecting SSE. Locking \u03b5_9 = 0 removes this phantom parameter while keeping the AC9 contribution to the FSK plateau intact."
+}

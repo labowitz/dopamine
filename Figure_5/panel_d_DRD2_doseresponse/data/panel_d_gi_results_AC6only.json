@@ -1,0 +1,97 @@
+{
+  "model": "AC6-only Gi inhibition (\u03b5_7 = \u03b5_9 = 0 enforced)",
+  "free_params": {
+    "D_FSK": 199.99999998983532,
+    "eps6": 1.0499999998779637,
+    "gamma_fsk": 5.8791889507677695
+  },
+  "locked_params": {
+    "eps7": 0.0,
+    "eps9": 0.0,
+    "beta": 0.0,
+    "enzymatic_from": "panel b D6 (Vmax, Km, m, b for each AC)",
+    "sensor_from": "sensor_camping1_FSK.json",
+    "drd2_from": "Fig2c_DRD2_params.json"
+  },
+  "fit_conds": [
+    "WT (siNT)",
+    "AC6 only (siAC7+9)",
+    "AC6+AC7 (siAC9)",
+    "AC6+AC9 (siAC7)"
+  ],
+  "dropped_conds": [
+    "AC9 only (siAC6+7)",
+    "AC7+AC9 (siAC6)",
+    "Triple KD (siAC6+7+9)"
+  ],
+  "fit_metrics": {
+    "global_r2": 0.654644120192466,
+    "global_rms": 0.1512915073543906,
+    "n_total": 112,
+    "per_cond": {
+      "WT (siNT)": {
+        "r2": 0.44069202807467256,
+        "rms": 0.15937791322486766,
+        "n": 28,
+        "mean_resid_obs_minus_pred": -0.03303326413434812
+      },
+      "AC6 only (siAC7+9)": {
+        "r2": 0.8863137153169809,
+        "rms": 0.0811281311004284,
+        "n": 28,
+        "mean_resid_obs_minus_pred": 0.04805071607607492
+      },
+      "AC6+AC7 (siAC9)": {
+        "r2": 0.24964375837848363,
+        "rms": 0.18846433455224826,
+        "n": 28,
+        "mean_resid_obs_minus_pred": -0.10122670860819352
+      },
+      "AC6+AC9 (siAC7)": {
+        "r2": 0.7813504606071507,
+        "rms": 0.15509539810152653,
+        "n": 28,
+        "mean_resid_obs_minus_pred": 0.028745692337769937
+      }
+    },
+    "sse": 2.5635814621271256
+  },
+  "dropped_metrics_diagnostic": {
+    "global_r2": -1.3468027976530932,
+    "global_rms": 0.28025077237791096,
+    "n_total": 84,
+    "per_cond": {
+      "AC9 only (siAC6+7)": {
+        "r2": -2.382464102176951,
+        "rms": 0.36276662728528347,
+        "n": 28,
+        "mean_resid_obs_minus_pred": -0.30614086998913875
+      },
+      "AC7+AC9 (siAC6)": {
+        "r2": -2.110052397327239,
+        "rms": 0.101995680920084,
+        "n": 28,
+        "mean_resid_obs_minus_pred": -0.08405975546127263
+      },
+      "Triple KD (siAC6+7+9)": {
+        "r2": -2.0299722577038897,
+        "rms": 0.3059717984667142,
+        "n": 28,
+        "mean_resid_obs_minus_pred": -0.250702098853157
+      }
+    },
+    "sse": 6.597401615146914
+  },
+  "biological_assumptions": [
+    "AC6 is the sole G\u03b1i-directly-inhibited isoform",
+    "AC7 contributes to FSK plateau but is not Gi-inhibited",
+    "AC9 has zero/negligible G\u03b1i sensitivity",
+    "G\u03b2\u03b3-driven AC7 potentiation is not modelled (\u03b2 = 0)"
+  ],
+  "limitations": [
+    "V_max,7 from panel b hit upper bound (10); \u0394AC7 prediction depth depends on this",
+    "\u03b3_FSK is the qPCR retention exponent; freed here (defaults to \u22481.26 vs panel-b \u03b3_Gs=5.38)",
+    "Locked DRD2 Kd from Fig 2c baseline assumes transfer to siAC conditions",
+    "Constitutive Gi tone absorbed into own-vehicle normalization"
+  ]
+}

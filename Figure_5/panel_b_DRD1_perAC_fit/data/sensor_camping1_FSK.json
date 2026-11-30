@@ -1,0 +1,17 @@
+{
+  "y_floor": 0.10099600249307279,
+  "y_max": 0.922149177667565,
+  "EC50_FSK_M": 3.3149647503886e-06,
+  "n_sens": 1.8449222051375898,
+  "r2": 0.9955508922882121,
+  "rms": 0.022980786367898055,
+  "n_wells": 28,
+  "n_replicates": 4,
+  "dates": [
+    "20260317",
+    "20260323"
+  ],
+  "REPORTER_BG": 0.96,
+  "DENOM": 19.78,
+  "note": "cAMPing1 sensor parameters from FSK titration. y_max, n_sens are intrinsic sensor biophysics (lock for any downstream fit). EC50_FSK is lab/cell-specific."
+}

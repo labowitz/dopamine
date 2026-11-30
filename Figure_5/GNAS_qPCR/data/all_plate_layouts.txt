@@ -1,0 +1,188 @@
+================================================================================
+qPCR PLATE LAYOUTS — ALL RUNS
+================================================================================
+Generated: 2026-04-25
+
+────────────────────────────────────────────────────────────────────────────────
+  Run 1 (2026-04-06)  —  Folder: 20260406_AC  —  cDNA dilution: 2×
+────────────────────────────────────────────────────────────────────────────────
+  Rows A-E: ADCY6 / ADCY7 / ADCY9 / GNAS / GAPDH
+
+  Col   cDNA condition
+  ---   ──────────────
+   1    NTC (water)
+   2    WT (siNT)
+   3    siGNAS 33 nM
+   4    siGNAS 1 nM
+   5    siAC6 pool
+   6    siAC7 pool
+   7    siAC9 pool rep 1
+   8    siAC9 pool rep 2
+   9    Triple (siAC6+7+9)
+  10    siAC7 oligo #1
+  11    siAC7 oligo #2
+  12    (empty)
+
+  Notes: First run. 2× dilution (switched to 5× after this). 
+         AC7/AC9 readouts unreliable for siAC7 samples (excluded in audit).
+
+────────────────────────────────────────────────────────────────────────────────
+  Run 2 (2026-04-07)  —  Folder: 20260407_AC_2  —  cDNA dilution: 5×
+────────────────────────────────────────────────────────────────────────────────
+  Rows A-B: ADCY6 (original) / ADCY6 (repeat)
+  Rows C-D: ADCY7 (primer v2) / ADCY7 (primer v3)
+  Rows E-F: ADCY9 (original) / ADCY9 (repeat)
+  Row G:    GAPDH
+
+  Col   cDNA condition
+  ---   ──────────────
+   1    NTC (water)
+   2    WT (siNT)
+   3    siGNAS 33 nM
+   4    siGNAS 1 nM
+   5    siAC6 pool
+   6    siAC7 pool
+   7    siAC9 pool
+   8    siAC7 oligo #1
+   9    siAC7 oligo #2
+  10    Triple (siAC6+7+9)
+  11    siAC7 pool rep 2
+  12    (empty)
+
+  Notes: Tested multiple primer versions for AC6/AC7/AC9. 
+         AC7 KD failed this passage. GNAS not run (no row).
+         7 rows used (A-G).
+
+────────────────────────────────────────────────────────────────────────────────
+  Run 3 (2026-04-10)  —  Folder: 20260407_AC_3_lowGNAS  —  cDNA dilution: 5×
+────────────────────────────────────────────────────────────────────────────────
+  Rows A-E: ADCY6 / ADCY7 / ADCY9 / GNAS / GAPDH
+  Row G:    GNAS (repeat/low-dose)
+
+  Col   cDNA condition
+  ---   ──────────────
+   1    NTC (water)
+   2    WT (siNT)
+   3    siGNAS 33 nM
+   4    siGNAS 1 nM
+   5    siGNAS 0.1 nM
+   6    siGNAS 0.01 nM
+   7    siGNAS 0.001 nM
+   8    siAC6 pool
+   9    siAC7 pool
+  10    siAC9 pool
+  11    Triple (siAC6+7+9)
+  12    (empty)
+
+  Notes: GNAS dose-response run (titrating siGNAS). 
+         EXCLUDED from analysis (Run 3 in audit). Purpose was Gs titration only.
+
+────────────────────────────────────────────────────────────────────────────────
+  Run 4 (2026-04-14)  —  Folder: 20260414_AC4  —  cDNA dilution: 5×
+────────────────────────────────────────────────────────────────────────────────
+  Rows A-E: ADCY6 / ADCY7 / ADCY9 / GNAS / GAPDH
+  Row G:    GNAS (repeat)
+
+  Col   cDNA condition
+  ---   ──────────────
+   1    WT (siNT)
+   2    siGNAS 0.05 µl
+   3    siAC6 pool
+   4    siAC7 oligo #1
+   5    siAC7 oligo #2
+   6    siAC7 pool 0.5×
+   7    siAC7 pool full
+   8    siAC9 pool
+   9    siAC6+7
+  10    siAC6+9
+  11    siAC7+9
+  12    Triple (siAC6+7+9)
+
+  Notes: First run with double/triple KDs. AC7 KD confirmed working.
+         No NTC column. siAC7+9 had high GAPDH (19.06).
+
+────────────────────────────────────────────────────────────────────────────────
+  Run 5 (2026-04-17)  —  Folder: 20260417_AC5  —  cDNA dilution: 5×
+────────────────────────────────────────────────────────────────────────────────
+  Rows A-E: ADCY6 / ADCY7 / ADCY9 / GNAS / GAPDH
+
+  Col   cDNA condition
+  ---   ──────────────
+   1    WT (siNT)
+   2    siGNAS 0.01 µl rep 1
+   3    siGNAS 0.01 µl rep 2
+   4    siAC7 pool rep 1
+   5    siAC7 pool rep 2
+   6    siAC9 pool
+   7    siAC6+7
+   8    siAC6+9
+   9    siAC7+9 rep 1
+  10    siAC7+9 rep 2
+  11    (empty / NTC)
+
+  Notes: Focused on doubles and replicates. No siAC6 single.
+         siAC7+9 run in duplicate. Clean GAPDH (13.75-15.06).
+
+────────────────────────────────────────────────────────────────────────────────
+  Run 6 (2026-04-24)  —  Folder: 20260424_AC_Gi  —  cDNA dilution: 5×
+────────────────────────────────────────────────────────────────────────────────
+
+  ── AC section (rows A-E) ──
+  Rows A-E: ADCY6 / ADCY7 / ADCY9 / GNAS / GAPDH
+
+  Col   cDNA condition
+  ---   ──────────────
+   1    siAC6 pool (rep 1)
+   2    siAC6 pool (rep 2)
+   3    siAC6 pool (rep 3)
+   4    siAC7 pool
+   5    siAC9 pool
+   6    siAC6+7
+   7    siAC6+9
+   8    siAC7+9
+   9    WT (siNT)
+  10    Triple (siAC6+7+9) rep 1
+  11    Triple (siAC6+7+9) rep 2
+  12    NTC (water)
+
+  ── Gi primer validation (rows F-H) ──
+  Row F: GNAI1_v1 (cols 1-4) / GNAI2_v1 (cols 5-8) / GNAI3_v1 (cols 9-12)
+  Row G: GNAI1_v2 (cols 1-4) / GNAI2_v2 (cols 5-8) / GNAI3_v2 (cols 9-12)
+
+  Within each 4-col block:
+   sub-col 1 = siGi1   sub-col 2 = siGi2   sub-col 3 = siGi3   sub-col 4 = WT
+
+  Row H: NTC for Gi primers (6 wells)
+   H01 = GNAI1_v1   H02 = GNAI2_v1   H03 = GNAI3_v1
+   H04 = GNAI1_v2   H05 = GNAI2_v2   H06 = GNAI3_v2
+
+  Notes: Combined AC replication + Gi primer validation.
+         3× siAC6 to close n gap (was n=1). 2× Triple for AC6 contradiction.
+         Gi rows lack GAPDH — primer test only, not quantitative KD.
+         All 6 Gi primer pairs produce specific products.
+
+────────────────────────────────────────────────────────────────────────────────
+  Run 7 (2026-04-30)  —  Folder: 20260430_AC  —  cDNA dilution: 5×
+────────────────────────────────────────────────────────────────────────────────
+  Rows A-E: ADCY6 / ADCY7 / ADCY9 / GNAS / GAPDH
+
+  Col   cDNA condition
+  ---   ──────────────
+   1    WT (siNT) rep 1
+   2    WT (siNT) rep 2
+   3    siAC6 pool
+   4    siAC9 pool
+   5    siAC6+7 rep 1
+   6    siAC6+7 rep 2
+   7    siAC6+9 rep 1
+   8    siAC6+9 rep 2
+   9    siAC7+9
+  10    NTC (water)
+
+  Notes: First run with 2 WT wells (for reference stability).
+         Focused on doubles needing replicates (siAC6+7, siAC6+9).
+         2 cols unused (11-12). Clean GAPDH (14.29-15.61, WT spread 0.04 Cq).
+         All melt curves clean — no flagged wells.
+         Named "AClast" in instrument files.
+
+================================================================================

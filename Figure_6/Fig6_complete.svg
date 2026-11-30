@@ -1,0 +1,2304 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 4110 2492" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:serif="http://www.serif.com/" style="fill-rule:evenodd;clip-rule:evenodd;">
+    <g id="axes_4" transform="matrix(7.15385,0,0,7.15385,-2354.55,1187.98)">
+        <g id="patch_89">
+            <rect x="341.979" y="9.979" width="137.076" height="157.124" style="fill:white;fill-rule:nonzero;"/>
+        </g>
+        <g id="patch_90">
+            <rect x="342.664" y="23.335" width="135.706" height="57.687" style="fill:rgb(234,234,234);fill-rule:nonzero;"/>
+        </g>
+        <g id="patch_91">
+            <rect x="342.664" y="82.593" width="135.706" height="77.44" style="fill:rgb(244,232,221);fill-rule:nonzero;"/>
+        </g>
+        <g id="patch_92">
+            <rect x="433.683" y="46.746" width="13.708" height="10.864" style="fill:rgb(255,182,155);fill-rule:nonzero;stroke:black;stroke-width:0.3px;"/>
+        </g>
+        <g id="patch_93">
+            <rect x="449.035" y="46.746" width="13.708" height="10.864" style="fill:rgb(184,46,30);fill-rule:nonzero;stroke:black;stroke-width:0.3px;"/>
+        </g>
+        <g id="patch_94">
+            <rect x="441.359" y="66.499" width="13.708" height="10.864" style="fill:rgb(45,27,105);fill-rule:nonzero;stroke:black;stroke-width:0.3px;"/>
+        </g>
+        <g id="patch_95">
+            <rect x="426.007" y="106.004" width="13.708" height="10.864" style="fill:rgb(199,168,213);fill-rule:nonzero;stroke:black;stroke-width:0.3px;"/>
+        </g>
+        <g id="patch_96">
+            <rect x="441.359" y="106.004" width="13.708" height="10.864" style="fill:rgb(160,108,184);fill-rule:nonzero;stroke:black;stroke-width:0.3px;"/>
+        </g>
+        <g id="patch_97">
+            <rect x="456.712" y="106.004" width="13.708" height="10.864" style="fill:rgb(94,42,136);fill-rule:nonzero;stroke:black;stroke-width:0.3px;"/>
+        </g>
+        <g id="patch_98">
+            <rect x="433.683" y="125.757" width="13.708" height="10.864" style="fill:rgb(122,174,220);fill-rule:nonzero;stroke:black;stroke-width:0.3px;"/>
+        </g>
+        <g id="patch_99">
+            <rect x="449.035" y="125.757" width="13.708" height="10.864" style="fill:rgb(31,78,140);fill-rule:nonzero;stroke:black;stroke-width:0.3px;"/>
+        </g>
+        <g id="patch_100">
+            <rect x="441.359" y="145.51" width="13.708" height="10.864" style="fill:rgb(31,140,140);fill-rule:nonzero;stroke:black;stroke-width:0.3px;"/>
+        </g>
+        <g transform="matrix(1,0,0,1,410.786,7.69398)">
+            <g id="text_19">
+                <g>
+                    <text x="-39.65px" y="0px" style="font-family:'Helvetica';font-size:8.154px;fill:rgb(34,34,34);">Adenylyl cyclase (AC)</text>
+                    <text x="-31.052px" y="8.154px" style="font-family:'Helvetica';font-size:8.154px;fill:rgb(34,34,34);">functional groups</text>
+                </g>
+            </g>
+        </g>
+        <g transform="matrix(1,0,0,1,410.517,35.3447)">
+            <g id="text_20">
+                <text x="-21.297px" y="0px" style="font-family:'Helvetica';font-size:8.154px;fill:rgb(68,68,68);">Gi-sensitive</text>
+            </g>
+        </g>
+        <g transform="matrix(1,0,0,1,347.462,54.1097)">
+            <g id="text_21">
+                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:8.154px;fill:rgb(34,34,34);">Gs-Gi integrator</text>
+            </g>
+        </g>
+        <g transform="matrix(1,0,0,1,440.537,54.1097)">
+            <g id="text_22">
+                <text x="-6.809px" y="0px" style="font-family:'Helvetica';font-size:7px;">AC5</text>
+            </g>
+        </g>
+        <g transform="matrix(1,0,0,1,455.889,54.1097)">
+            <g id="text_23">
+                <text x="-6.809px" y="0px" style="font-family:'Helvetica';font-size:7px;fill:white;">AC6</text>
+            </g>
+        </g>
+        <g transform="matrix(1,0,0,1,347.462,73.8843)">
+            <g id="text_24">
+                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:8.154px;fill:rgb(34,34,34);">Gβγ-attenuator</text>
+            </g>
+        </g>
+        <g transform="matrix(1,0,0,1,448.213,73.8624)">
+            <g id="text_25">
+                <text x="-6.809px" y="0px" style="font-family:'Helvetica';font-size:7px;fill:white;">AC1</text>
+            </g>
+        </g>
+        <g transform="matrix(1,0,0,1,410.517,94.6028)">
+            <g id="text_26">
+                <text x="-24.47px" y="0px" style="font-family:'Helvetica';font-size:8.154px;fill:rgb(68,68,68);">Gi-insensitive</text>
+            </g>
+        </g>
+        <g transform="matrix(1,0,0,1,347.462,113.39)">
+            <g id="text_27">
+                <g transform="matrix(8.15412,0,0,8.15412,38.0592,0)">
+                </g>
+                <g transform="matrix(8.15412,0,0,8.15412,40.3247,0)">
+                </g>
+                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:8.154px;fill:rgb(34,34,34);">Gβγ-ampliﬁer</text>
+            </g>
+        </g>
+        <g transform="matrix(1,0,0,1,432.86,113.368)">
+            <g id="text_28">
+                <text x="-6.809px" y="0px" style="font-family:'Helvetica';font-size:7px;">AC2</text>
+            </g>
+        </g>
+        <g transform="matrix(1,0,0,1,448.213,113.368)">
+            <g id="text_29">
+                <text x="-6.809px" y="0px" style="font-family:'Helvetica';font-size:7px;">AC4</text>
+            </g>
+        </g>
+        <g transform="matrix(1,0,0,1,463.565,113.368)">
+            <g id="text_30">
+                <text x="-6.809px" y="0px" style="font-family:'Helvetica';font-size:7px;fill:white;">AC7</text>
+            </g>
+        </g>
+        <g transform="matrix(1,0,0,1,347.462,133.121)">
+            <g id="text_31">
+                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:8.154px;fill:rgb(34,34,34);">Ca²⁺-driven</text>
+            </g>
+        </g>
+        <g transform="matrix(1,0,0,1,440.537,133.121)">
+            <g id="text_32">
+                <text x="-6.809px" y="0px" style="font-family:'Helvetica';font-size:7px;">AC3</text>
+            </g>
+        </g>
+        <g transform="matrix(1,0,0,1,455.889,133.121)">
+            <g id="text_33">
+                <text x="-6.809px" y="0px" style="font-family:'Helvetica';font-size:7px;fill:white;">AC8</text>
+            </g>
+        </g>
+        <g transform="matrix(1,0,0,1,347.462,152.873)">
+            <g id="text_34">
+                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:8.154px;fill:rgb(34,34,34);">W<tspan x="7.553px 12.088px " y="0px 0px ">ea</tspan>k Gs activator</text>
+            </g>
+        </g>
+        <g transform="matrix(1,0,0,1,448.213,152.873)">
+            <g id="text_35">
+                <text x="-6.809px" y="0px" style="font-family:'Helvetica';font-size:7px;fill:white;">AC9</text>
+            </g>
+        </g>
+        <g id="line2d_23">
+            <path d="M344.72,81.807L476.314,81.807" style="fill:none;fill-rule:nonzero;stroke:rgb(153,153,153);stroke-width:0.6px;stroke-linecap:square;"/>
+        </g>
+    </g>
+    <g id="patch_1">
+    </g>
+    <g transform="matrix(1,0,0,1,2055.12,569.486)">
+        <g transform="matrix(1,0,0,1,-2031.5,-531.496)">
+            <g id="figure_1" transform="matrix(8.33333,0,0,8.33333,0,0)">
+                <g id="patch_11" serif:id="patch_1">
+                    <rect x="0" y="0" width="487.559" height="127.559" style="fill:white;fill-rule:nonzero;"/>
+                </g>
+                <g id="axes_1">
+                    <g id="patch_2">
+                        <rect x="42.668" y="11.319" width="130.17" height="89.69" style="fill:white;fill-rule:nonzero;"/>
+                    </g>
+                    <g id="patch_3">
+                        <clipPath id="_clip1">
+                            <rect x="42.668" y="11.319" width="130.17" height="89.69"/>
+                        </clipPath>
+                        <g clip-path="url(#_clip1)">
+                            <rect x="42.668" y="15.396" width="18.748" height="11.246" style="fill:rgb(232,121,43);fill-rule:nonzero;stroke:black;stroke-width:0.35px;"/>
+                        </g>
+                    </g>
+                    <g id="patch_4">
+                        <clipPath id="_clip2">
+                            <rect x="42.668" y="11.319" width="130.17" height="89.69"/>
+                        </clipPath>
+                        <g clip-path="url(#_clip2)">
+                            <rect x="42.668" y="29.454" width="22.789" height="11.246" style="fill:rgb(232,121,43);fill-rule:nonzero;stroke:black;stroke-width:0.35px;"/>
+                        </g>
+                    </g>
+                    <g id="patch_5">
+                        <clipPath id="_clip3">
+                            <rect x="42.668" y="11.319" width="130.17" height="89.69"/>
+                        </clipPath>
+                        <g clip-path="url(#_clip3)">
+                            <rect x="42.668" y="43.512" width="0.147" height="11.246" style="fill:rgb(232,121,43);fill-rule:nonzero;stroke:black;stroke-width:0.35px;"/>
+                        </g>
+                    </g>
+                    <g id="patch_6">
+                        <clipPath id="_clip4">
+                            <rect x="42.668" y="11.319" width="130.17" height="89.69"/>
+                        </clipPath>
+                        <g clip-path="url(#_clip4)">
+                            <rect x="42.668" y="57.57" width="0.164" height="11.246" style="fill:rgb(232,121,43);fill-rule:nonzero;stroke:black;stroke-width:0.35px;"/>
+                        </g>
+                    </g>
+                    <g id="patch_7">
+                        <clipPath id="_clip5">
+                            <rect x="42.668" y="11.319" width="130.17" height="89.69"/>
+                        </clipPath>
+                        <g clip-path="url(#_clip5)">
+                            <rect x="42.668" y="71.628" width="21.261" height="11.246" style="fill:rgb(232,121,43);fill-rule:nonzero;stroke:black;stroke-width:0.35px;"/>
+                        </g>
+                    </g>
+                    <g id="patch_8">
+                        <clipPath id="_clip6">
+                            <rect x="42.668" y="11.319" width="130.17" height="89.69"/>
+                        </clipPath>
+                        <g clip-path="url(#_clip6)">
+                            <rect x="42.668" y="85.686" width="23.621" height="11.246" style="fill:rgb(232,121,43);fill-rule:nonzero;stroke:black;stroke-width:0.35px;"/>
+                        </g>
+                    </g>
+                    <g id="patch_9">
+                        <rect x="61.416" y="15.396" width="1.597" height="11.246" style="fill:rgb(46,117,182);fill-rule:nonzero;stroke:black;stroke-width:0.35px;"/>
+                    </g>
+                    <g id="patch_10">
+                        <rect x="65.457" y="29.454" width="1.613" height="11.246" style="fill:rgb(46,117,182);fill-rule:nonzero;stroke:black;stroke-width:0.35px;"/>
+                    </g>
+                    <g id="patch_111" serif:id="patch_11">
+                        <clipPath id="_clip7">
+                            <rect x="42.668" y="11.319" width="130.17" height="89.69"/>
+                        </clipPath>
+                        <g clip-path="url(#_clip7)">
+                            <rect x="42.815" y="43.512" width="106.34" height="11.246" style="fill:rgb(46,117,182);fill-rule:nonzero;stroke:black;stroke-width:0.35px;"/>
+                        </g>
+                    </g>
+                    <g id="patch_12">
+                        <clipPath id="_clip8">
+                            <rect x="42.668" y="11.319" width="130.17" height="89.69"/>
+                        </clipPath>
+                        <g clip-path="url(#_clip8)">
+                            <rect x="42.832" y="57.57" width="116.059" height="11.246" style="fill:rgb(46,117,182);fill-rule:nonzero;stroke:black;stroke-width:0.35px;"/>
+                        </g>
+                    </g>
+                    <g id="patch_13">
+                        <rect x="63.929" y="71.628" width="15.366" height="11.246" style="fill:rgb(46,117,182);fill-rule:nonzero;stroke:black;stroke-width:0.35px;"/>
+                    </g>
+                    <g id="patch_14">
+                        <rect x="66.289" y="85.686" width="20.112" height="11.246" style="fill:rgb(46,117,182);fill-rule:nonzero;stroke:black;stroke-width:0.35px;"/>
+                    </g>
+                    <g id="matplotlib.axis_1">
+                        <g id="xtick_1">
+                            <g id="m0701e932a4" transform="matrix(1,0,0,1,42.6681,101.009)">
+                                <g id="line2d_1">
+                                    <g>
+                                        <path id="m0701e932a41" serif:id="m0701e932a4" d="M0,0L0,2.5" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.5px;"/>
+                                    </g>
+                                </g>
+                            </g>
+                            <g transform="matrix(1,0,0,1,42.6681,112.328)">
+                                <g id="text_1">
+                                    <text x="-1.947px" y="0px" style="font-family:'Helvetica';font-size:7px;">0</text>
+                                </g>
+                            </g>
+                        </g>
+                        <g id="xtick_2">
+                            <g id="m0701e932a42" serif:id="m0701e932a4" transform="matrix(1,0,0,1,70.3449,101.009)">
+                                <g id="line2d_2">
+                                    <g>
+                                        <path id="m0701e932a43" serif:id="m0701e932a4" d="M0,0L0,2.5" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.5px;"/>
+                                    </g>
+                                </g>
+                            </g>
+                            <g transform="matrix(1,0,0,1,70.3449,112.328)">
+                                <g id="text_2">
+                                    <text x="-5.84px" y="0px" style="font-family:'Helvetica';font-size:7px;">100</text>
+                                </g>
+                            </g>
+                        </g>
+                        <g id="xtick_3">
+                            <g id="m0701e932a44" serif:id="m0701e932a4" transform="matrix(1,0,0,1,98.0218,101.009)">
+                                <g id="line2d_3">
+                                    <g>
+                                        <path id="m0701e932a45" serif:id="m0701e932a4" d="M0,0L0,2.5" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.5px;"/>
+                                    </g>
+                                </g>
+                            </g>
+                            <g transform="matrix(1,0,0,1,98.0218,112.328)">
+                                <g id="text_3">
+                                    <text x="-5.84px" y="0px" style="font-family:'Helvetica';font-size:7px;">200</text>
+                                </g>
+                            </g>
+                        </g>
+                        <g id="xtick_4">
+                            <g id="m0701e932a46" serif:id="m0701e932a4" transform="matrix(1,0,0,1,125.699,101.009)">
+                                <g id="line2d_4">
+                                    <g>
+                                        <path id="m0701e932a47" serif:id="m0701e932a4" d="M0,0L0,2.5" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.5px;"/>
+                                    </g>
+                                </g>
+                            </g>
+                            <g transform="matrix(1,0,0,1,125.699,112.328)">
+                                <g id="text_4">
+                                    <text x="-5.84px" y="0px" style="font-family:'Helvetica';font-size:7px;">300</text>
+                                </g>
+                            </g>
+                        </g>
+                        <g id="xtick_5">
+                            <g id="m0701e932a48" serif:id="m0701e932a4" transform="matrix(1,0,0,1,153.375,101.009)">
+                                <g id="line2d_5">
+                                    <g>
+                                        <path id="m0701e932a49" serif:id="m0701e932a4" d="M0,0L0,2.5" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.5px;"/>
+                                    </g>
+                                </g>
+                            </g>
+                            <g transform="matrix(1,0,0,1,153.375,112.328)">
+                                <g id="text_5">
+                                    <text x="-5.84px" y="0px" style="font-family:'Helvetica';font-size:7px;">400</text>
+                                </g>
+                            </g>
+                        </g>
+                        <g transform="matrix(1,0,0,1,107.753,123.103)">
+                            <g id="text_6">
+                                <g transform="matrix(7,0,0,7,38.3154,0)">
+                                </g>
+                                <text x="-38.315px" y="0px" style="font-family:'Helvetica';font-size:7px;">CPM (counts per million)</text>
+                            </g>
+                        </g>
+                    </g>
+                    <g id="matplotlib.axis_2">
+                        <g id="ytick_1">
+                            <g id="m00b229e966" transform="matrix(1,0,0,1,42.6681,21.0192)">
+                                <g id="line2d_6">
+                                    <g>
+                                        <path id="m00b229e9661" serif:id="m00b229e966" d="M0,0L-2.5,0" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.5px;"/>
+                                    </g>
+                                </g>
+                            </g>
+                            <g transform="matrix(1,0,0,1,36.6681,23.6786)">
+                                <g id="text_7">
+                                    <text x="-30.341px" y="0px" style="font-family:'Helvetica';font-size:7px;">dMSN Cd</text>
+                                </g>
+                            </g>
+                        </g>
+                        <g id="ytick_2">
+                            <g id="m00b229e9662" serif:id="m00b229e966" transform="matrix(1,0,0,1,42.6681,35.0772)">
+                                <g id="line2d_7">
+                                    <g>
+                                        <path id="m00b229e9663" serif:id="m00b229e966" d="M0,0L-2.5,0" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.5px;"/>
+                                    </g>
+                                </g>
+                            </g>
+                            <g transform="matrix(1,0,0,1,36.6681,37.7367)">
+                                <g id="text_8">
+                                    <text x="-31.9px" y="0px" style="font-family:'Helvetica';font-size:7px;">dMSN Put</text>
+                                </g>
+                            </g>
+                        </g>
+                        <g id="ytick_3">
+                            <g id="m00b229e9664" serif:id="m00b229e966" transform="matrix(1,0,0,1,42.6681,49.1353)">
+                                <g id="line2d_8">
+                                    <g>
+                                        <path id="m00b229e9665" serif:id="m00b229e966" d="M0,0L-2.5,0" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.5px;"/>
+                                    </g>
+                                </g>
+                            </g>
+                            <g transform="matrix(1,0,0,1,36.6681,51.7947)">
+                                <g id="text_9">
+                                    <text x="-28.003px" y="0px" style="font-family:'Helvetica';font-size:7px;">iMSN Cd</text>
+                                </g>
+                            </g>
+                        </g>
+                        <g id="ytick_4">
+                            <g id="m00b229e9666" serif:id="m00b229e966" transform="matrix(1,0,0,1,42.6681,63.1933)">
+                                <g id="line2d_9">
+                                    <g>
+                                        <path id="m00b229e9667" serif:id="m00b229e966" d="M0,0L-2.5,0" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.5px;"/>
+                                    </g>
+                                </g>
+                            </g>
+                            <g transform="matrix(1,0,0,1,36.6681,65.8528)">
+                                <g id="text_10">
+                                    <text x="-29.562px" y="0px" style="font-family:'Helvetica';font-size:7px;">iMSN Put</text>
+                                </g>
+                            </g>
+                        </g>
+                        <g id="ytick_5">
+                            <g id="m00b229e9668" serif:id="m00b229e966" transform="matrix(1,0,0,1,42.6681,77.2514)">
+                                <g id="line2d_10">
+                                    <g>
+                                        <path id="m00b229e9669" serif:id="m00b229e966" d="M0,0L-2.5,0" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.5px;"/>
+                                    </g>
+                                </g>
+                            </g>
+                            <g transform="matrix(1,0,0,1,36.6681,79.9108)">
+                                <g id="text_11">
+                                    <text x="-30.341px" y="0px" style="font-family:'Helvetica';font-size:7px;">eMSN Cd</text>
+                                </g>
+                            </g>
+                        </g>
+                        <g id="ytick_6">
+                            <g id="m00b229e96610" serif:id="m00b229e966" transform="matrix(1,0,0,1,42.6681,91.3094)">
+                                <g id="line2d_11">
+                                    <g>
+                                        <path id="m00b229e96611" serif:id="m00b229e966" d="M0,0L-2.5,0" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.5px;"/>
+                                    </g>
+                                </g>
+                            </g>
+                            <g transform="matrix(1,0,0,1,36.6681,93.9688)">
+                                <g id="text_12">
+                                    <text x="-31.9px" y="0px" style="font-family:'Helvetica';font-size:7px;">eMSN Put</text>
+                                </g>
+                            </g>
+                        </g>
+                    </g>
+                    <g id="patch_15">
+                        <path d="M42.668,101.009L42.668,11.319" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.5px;stroke-linecap:square;"/>
+                    </g>
+                    <g id="patch_16">
+                        <path d="M42.668,101.009L172.838,101.009" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.5px;stroke-linecap:square;"/>
+                    </g>
+                    <g transform="matrix(1,0,0,1,107.753,8.31915)">
+                        <g id="text_13">
+                            <text x="-31.515px" y="0px" style="font-family:'Helvetica';font-size:7px;">Dopamine receptors</text>
+                        </g>
+                    </g>
+                    <g id="legend_1" transform="matrix(1,0,0,1,4.89468,-0.0125781)">
+                        <g id="patch_17">
+                            <rect x="145.497" y="84.093" width="5.5" height="3.85" style="fill:rgb(232,121,43);fill-rule:nonzero;stroke:black;stroke-width:0.35px;"/>
+                        </g>
+                        <g transform="matrix(1,0,0,1,153.197,87.9426)">
+                            <g id="text_14">
+                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:5.5px;">DRD1</text>
+                            </g>
+                        </g>
+                        <g id="patch_18">
+                            <rect x="145.497" y="92.166" width="5.5" height="3.85" style="fill:rgb(46,117,182);fill-rule:nonzero;stroke:black;stroke-width:0.35px;"/>
+                        </g>
+                        <g transform="matrix(1,0,0,1,153.197,96.0156)">
+                            <g id="text_15">
+                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:5.5px;">DRD2</text>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+                <g id="axes_2">
+                    <g id="patch_19">
+                        <rect x="189.965" y="11.319" width="130.17" height="89.69" style="fill:white;fill-rule:nonzero;"/>
+                    </g>
+                    <g id="patch_20">
+                        <clipPath id="_clip9">
+                            <rect x="189.965" y="11.319" width="130.17" height="89.69"/>
+                        </clipPath>
+                        <g clip-path="url(#_clip9)">
+                            <rect x="189.965" y="15.396" width="86.354" height="11.246" style="fill:rgb(244,168,168);fill-rule:nonzero;stroke:black;stroke-width:0.35px;"/>
+                        </g>
+                    </g>
+                    <g id="patch_21">
+                        <clipPath id="_clip10">
+                            <rect x="189.965" y="11.319" width="130.17" height="89.69"/>
+                        </clipPath>
+                        <g clip-path="url(#_clip10)">
+                            <rect x="189.965" y="29.454" width="86.655" height="11.246" style="fill:rgb(244,168,168);fill-rule:nonzero;stroke:black;stroke-width:0.35px;"/>
+                        </g>
+                    </g>
+                    <g id="patch_22">
+                        <clipPath id="_clip11">
+                            <rect x="189.965" y="11.319" width="130.17" height="89.69"/>
+                        </clipPath>
+                        <g clip-path="url(#_clip11)">
+                            <rect x="189.965" y="43.512" width="90.334" height="11.246" style="fill:rgb(244,168,168);fill-rule:nonzero;stroke:black;stroke-width:0.35px;"/>
+                        </g>
+                    </g>
+                    <g id="patch_23">
+                        <clipPath id="_clip12">
+                            <rect x="189.965" y="11.319" width="130.17" height="89.69"/>
+                        </clipPath>
+                        <g clip-path="url(#_clip12)">
+                            <rect x="189.965" y="57.57" width="91.512" height="11.246" style="fill:rgb(244,168,168);fill-rule:nonzero;stroke:black;stroke-width:0.35px;"/>
+                        </g>
+                    </g>
+                    <g id="patch_24">
+                        <clipPath id="_clip13">
+                            <rect x="189.965" y="11.319" width="130.17" height="89.69"/>
+                        </clipPath>
+                        <g clip-path="url(#_clip13)">
+                            <rect x="189.965" y="71.628" width="81.887" height="11.246" style="fill:rgb(244,168,168);fill-rule:nonzero;stroke:black;stroke-width:0.35px;"/>
+                        </g>
+                    </g>
+                    <g id="patch_25">
+                        <clipPath id="_clip14">
+                            <rect x="189.965" y="11.319" width="130.17" height="89.69"/>
+                        </clipPath>
+                        <g clip-path="url(#_clip14)">
+                            <rect x="189.965" y="85.686" width="90.307" height="11.246" style="fill:rgb(244,168,168);fill-rule:nonzero;stroke:black;stroke-width:0.35px;"/>
+                        </g>
+                    </g>
+                    <g id="patch_26">
+                        <rect x="276.319" y="15.396" width="25.211" height="11.246" style="fill:rgb(31,153,161);fill-rule:nonzero;stroke:black;stroke-width:0.35px;"/>
+                    </g>
+                    <g id="patch_27">
+                        <rect x="276.62" y="29.454" width="25.475" height="11.246" style="fill:rgb(31,153,161);fill-rule:nonzero;stroke:black;stroke-width:0.35px;"/>
+                    </g>
+                    <g id="patch_28">
+                        <rect x="280.299" y="43.512" width="25.13" height="11.246" style="fill:rgb(31,153,161);fill-rule:nonzero;stroke:black;stroke-width:0.35px;"/>
+                    </g>
+                    <g id="patch_29">
+                        <rect x="281.477" y="57.57" width="24.712" height="11.246" style="fill:rgb(31,153,161);fill-rule:nonzero;stroke:black;stroke-width:0.35px;"/>
+                    </g>
+                    <g id="patch_30">
+                        <rect x="271.852" y="71.628" width="20.074" height="11.246" style="fill:rgb(31,153,161);fill-rule:nonzero;stroke:black;stroke-width:0.35px;"/>
+                    </g>
+                    <g id="patch_31">
+                        <rect x="280.272" y="85.686" width="19.58" height="11.246" style="fill:rgb(31,153,161);fill-rule:nonzero;stroke:black;stroke-width:0.35px;"/>
+                    </g>
+                    <g id="matplotlib.axis_3">
+                        <g id="xtick_6">
+                            <g id="m0701e932a410" serif:id="m0701e932a4" transform="matrix(1,0,0,1,189.965,101.009)">
+                                <g id="line2d_12">
+                                    <g>
+                                        <path id="m0701e932a411" serif:id="m0701e932a4" d="M0,0L0,2.5" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.5px;"/>
+                                    </g>
+                                </g>
+                            </g>
+                            <g transform="matrix(1,0,0,1,189.965,112.328)">
+                                <g id="text_16">
+                                    <text x="-1.947px" y="0px" style="font-family:'Helvetica';font-size:7px;">0</text>
+                                </g>
+                            </g>
+                        </g>
+                        <g id="xtick_7">
+                            <g id="m0701e932a412" serif:id="m0701e932a4" transform="matrix(1,0,0,1,213.635,101.009)">
+                                <g id="line2d_13">
+                                    <g>
+                                        <path id="m0701e932a413" serif:id="m0701e932a4" d="M0,0L0,2.5" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.5px;"/>
+                                    </g>
+                                </g>
+                            </g>
+                            <g transform="matrix(1,0,0,1,213.635,112.328)">
+                                <g id="text_17">
+                                    <text x="-5.84px" y="0px" style="font-family:'Helvetica';font-size:7px;">200</text>
+                                </g>
+                            </g>
+                        </g>
+                        <g id="xtick_8">
+                            <g id="m0701e932a414" serif:id="m0701e932a4" transform="matrix(1,0,0,1,237.304,101.009)">
+                                <g id="line2d_14">
+                                    <g>
+                                        <path id="m0701e932a415" serif:id="m0701e932a4" d="M0,0L0,2.5" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.5px;"/>
+                                    </g>
+                                </g>
+                            </g>
+                            <g transform="matrix(1,0,0,1,237.304,112.328)">
+                                <g id="text_18">
+                                    <text x="-5.84px" y="0px" style="font-family:'Helvetica';font-size:7px;">400</text>
+                                </g>
+                            </g>
+                        </g>
+                        <g id="xtick_9">
+                            <g id="m0701e932a416" serif:id="m0701e932a4" transform="matrix(1,0,0,1,260.974,101.009)">
+                                <g id="line2d_15">
+                                    <g>
+                                        <path id="m0701e932a417" serif:id="m0701e932a4" d="M0,0L0,2.5" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.5px;"/>
+                                    </g>
+                                </g>
+                            </g>
+                            <g transform="matrix(1,0,0,1,260.974,112.328)">
+                                <g id="text_191" serif:id="text_19">
+                                    <text x="-5.84px" y="0px" style="font-family:'Helvetica';font-size:7px;">600</text>
+                                </g>
+                            </g>
+                        </g>
+                        <g id="xtick_10">
+                            <g id="m0701e932a418" serif:id="m0701e932a4" transform="matrix(1,0,0,1,284.644,101.009)">
+                                <g id="line2d_16">
+                                    <g>
+                                        <path id="m0701e932a419" serif:id="m0701e932a4" d="M0,0L0,2.5" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.5px;"/>
+                                    </g>
+                                </g>
+                            </g>
+                            <g transform="matrix(1,0,0,1,284.644,112.328)">
+                                <g id="text_201" serif:id="text_20">
+                                    <text x="-5.84px" y="0px" style="font-family:'Helvetica';font-size:7px;">800</text>
+                                </g>
+                            </g>
+                        </g>
+                        <g id="xtick_11">
+                            <g id="m0701e932a420" serif:id="m0701e932a4" transform="matrix(1,0,0,1,308.313,101.009)">
+                                <g id="line2d_17">
+                                    <g>
+                                        <path id="m0701e932a421" serif:id="m0701e932a4" d="M0,0L0,2.5" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.5px;"/>
+                                    </g>
+                                </g>
+                            </g>
+                            <g transform="matrix(1,0,0,1,308.313,112.328)">
+                                <g id="text_211" serif:id="text_21">
+                                    <text x="-7.786px" y="0px" style="font-family:'Helvetica';font-size:7px;">1000</text>
+                                </g>
+                            </g>
+                        </g>
+                        <g transform="matrix(1,0,0,1,255.05,123.103)">
+                            <g id="text_221" serif:id="text_22">
+                                <text x="-7.778px" y="0px" style="font-family:'Helvetica';font-size:7px;">CPM</text>
+                            </g>
+                        </g>
+                    </g>
+                    <g id="matplotlib.axis_4">
+                        <g id="m00b229e96612" serif:id="m00b229e966" transform="matrix(1,0,0,1,189.965,21.0192)">
+                            <g id="ytick_7">
+                                <g id="line2d_18">
+                                    <g>
+                                        <path id="m00b229e96613" serif:id="m00b229e966" d="M0,0L-2.5,0" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.5px;"/>
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+                        <g id="m00b229e96614" serif:id="m00b229e966" transform="matrix(1,0,0,1,189.965,35.0772)">
+                            <g id="ytick_8">
+                                <g id="line2d_19">
+                                    <g>
+                                        <path id="m00b229e96615" serif:id="m00b229e966" d="M0,0L-2.5,0" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.5px;"/>
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+                        <g id="m00b229e96616" serif:id="m00b229e966" transform="matrix(1,0,0,1,189.965,49.1353)">
+                            <g id="ytick_9">
+                                <g id="line2d_20">
+                                    <g>
+                                        <path id="m00b229e96617" serif:id="m00b229e966" d="M0,0L-2.5,0" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.5px;"/>
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+                        <g id="m00b229e96618" serif:id="m00b229e966" transform="matrix(1,0,0,1,189.965,63.1933)">
+                            <g id="ytick_10">
+                                <g id="line2d_21">
+                                    <g>
+                                        <path id="m00b229e96619" serif:id="m00b229e966" d="M0,0L-2.5,0" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.5px;"/>
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+                        <g id="m00b229e96620" serif:id="m00b229e966" transform="matrix(1,0,0,1,189.965,77.2514)">
+                            <g id="ytick_11">
+                                <g id="line2d_22">
+                                    <g>
+                                        <path id="m00b229e96621" serif:id="m00b229e966" d="M0,0L-2.5,0" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.5px;"/>
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+                        <g id="m00b229e96622" serif:id="m00b229e966" transform="matrix(1,0,0,1,189.965,91.3094)">
+                            <g id="ytick_12">
+                                <g id="line2d_231" serif:id="line2d_23">
+                                    <g>
+                                        <path id="m00b229e96623" serif:id="m00b229e966" d="M0,0L-2.5,0" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.5px;"/>
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+                    </g>
+                    <g id="patch_32">
+                        <path d="M189.965,101.009L189.965,11.319" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.5px;stroke-linecap:square;"/>
+                    </g>
+                    <g id="patch_33">
+                        <path d="M189.965,101.009L320.135,101.009" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.5px;stroke-linecap:square;"/>
+                    </g>
+                    <g transform="matrix(1,0,0,1,255.05,8.31915)">
+                        <g id="text_231" serif:id="text_23">
+                            <text x="-12.643px" y="0px" style="font-family:'Helvetica';font-size:7px;">AC core</text>
+                        </g>
+                    </g>
+                    <g id="legend_2" transform="matrix(1,0,0,1,4.39044,-0.12)">
+                        <g id="patch_34">
+                            <rect x="297.579" y="84.093" width="5.5" height="3.85" style="fill:rgb(244,168,168);fill-rule:nonzero;stroke:black;stroke-width:0.35px;"/>
+                        </g>
+                        <g transform="matrix(1,0,0,1,305.279,87.9426)">
+                            <g id="text_241" serif:id="text_24">
+                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:5.5px;">AC5</text>
+                            </g>
+                        </g>
+                        <g id="patch_35">
+                            <rect x="297.579" y="92.166" width="5.5" height="3.85" style="fill:rgb(31,153,161);fill-rule:nonzero;stroke:black;stroke-width:0.35px;"/>
+                        </g>
+                        <g transform="matrix(1,0,0,1,305.279,96.0156)">
+                            <g id="text_251" serif:id="text_25">
+                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:5.5px;">AC9</text>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+                <g id="axes_3">
+                    <g id="patch_36">
+                        <rect x="337.262" y="11.319" width="65.085" height="89.69" style="fill:white;fill-rule:nonzero;"/>
+                    </g>
+                    <g id="patch_37">
+                        <clipPath id="_clip15">
+                            <rect x="337.262" y="11.319" width="65.085" height="89.69"/>
+                        </clipPath>
+                        <g clip-path="url(#_clip15)">
+                            <rect x="337.262" y="15.396" width="44.779" height="11.246" style="fill:rgb(31,66,128);fill-rule:nonzero;stroke:black;stroke-width:0.35px;"/>
+                        </g>
+                    </g>
+                    <g id="patch_38">
+                        <clipPath id="_clip16">
+                            <rect x="337.262" y="11.319" width="65.085" height="89.69"/>
+                        </clipPath>
+                        <g clip-path="url(#_clip16)">
+                            <rect x="337.262" y="29.454" width="40.992" height="11.246" style="fill:rgb(31,66,128);fill-rule:nonzero;stroke:black;stroke-width:0.35px;"/>
+                        </g>
+                    </g>
+                    <g id="patch_39">
+                        <clipPath id="_clip17">
+                            <rect x="337.262" y="11.319" width="65.085" height="89.69"/>
+                        </clipPath>
+                        <g clip-path="url(#_clip17)">
+                            <rect x="337.262" y="43.512" width="56.597" height="11.246" style="fill:rgb(31,66,128);fill-rule:nonzero;stroke:black;stroke-width:0.35px;"/>
+                        </g>
+                    </g>
+                    <g id="patch_40">
+                        <clipPath id="_clip18">
+                            <rect x="337.262" y="11.319" width="65.085" height="89.69"/>
+                        </clipPath>
+                        <g clip-path="url(#_clip18)">
+                            <rect x="337.262" y="57.57" width="43.341" height="11.246" style="fill:rgb(31,66,128);fill-rule:nonzero;stroke:black;stroke-width:0.35px;"/>
+                        </g>
+                    </g>
+                    <g id="patch_41">
+                        <clipPath id="_clip19">
+                            <rect x="337.262" y="11.319" width="65.085" height="89.69"/>
+                        </clipPath>
+                        <g clip-path="url(#_clip19)">
+                            <rect x="337.262" y="71.628" width="15.299" height="11.246" style="fill:rgb(31,66,128);fill-rule:nonzero;stroke:black;stroke-width:0.35px;"/>
+                        </g>
+                    </g>
+                    <g id="patch_42">
+                        <clipPath id="_clip20">
+                            <rect x="337.262" y="11.319" width="65.085" height="89.69"/>
+                        </clipPath>
+                        <g clip-path="url(#_clip20)">
+                            <rect x="337.262" y="85.686" width="13.675" height="11.246" style="fill:rgb(31,66,128);fill-rule:nonzero;stroke:black;stroke-width:0.35px;"/>
+                        </g>
+                    </g>
+                    <g id="patch_43">
+                        <rect x="382.041" y="15.396" width="5.258" height="11.246" style="fill:rgb(155,143,199);fill-rule:nonzero;stroke:black;stroke-width:0.35px;"/>
+                    </g>
+                    <g id="patch_44">
+                        <rect x="378.254" y="29.454" width="3.629" height="11.246" style="fill:rgb(155,143,199);fill-rule:nonzero;stroke:black;stroke-width:0.35px;"/>
+                    </g>
+                    <g id="patch_45">
+                        <rect x="393.859" y="43.512" width="1.515" height="11.246" style="fill:rgb(155,143,199);fill-rule:nonzero;stroke:black;stroke-width:0.35px;"/>
+                    </g>
+                    <g id="patch_46">
+                        <rect x="380.603" y="57.57" width="1.492" height="11.246" style="fill:rgb(155,143,199);fill-rule:nonzero;stroke:black;stroke-width:0.35px;"/>
+                    </g>
+                    <g id="patch_47">
+                        <rect x="352.561" y="71.628" width="34.109" height="11.246" style="fill:rgb(155,143,199);fill-rule:nonzero;stroke:black;stroke-width:0.35px;"/>
+                    </g>
+                    <g id="patch_48">
+                        <rect x="350.937" y="85.686" width="19.97" height="11.246" style="fill:rgb(155,143,199);fill-rule:nonzero;stroke:black;stroke-width:0.35px;"/>
+                    </g>
+                    <g id="matplotlib.axis_5">
+                        <g id="xtick_12">
+                            <g id="m0701e932a422" serif:id="m0701e932a4" transform="matrix(1,0,0,1,337.262,101.009)">
+                                <g id="line2d_24">
+                                    <g>
+                                        <path id="m0701e932a423" serif:id="m0701e932a4" d="M0,0L0,2.5" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.5px;"/>
+                                    </g>
+                                </g>
+                            </g>
+                            <g transform="matrix(1,0,0,1,337.262,112.328)">
+                                <g id="text_261" serif:id="text_26">
+                                    <text x="-1.947px" y="0px" style="font-family:'Helvetica';font-size:7px;">0</text>
+                                </g>
+                            </g>
+                        </g>
+                        <g id="xtick_13">
+                            <g id="m0701e932a424" serif:id="m0701e932a4" transform="matrix(1,0,0,1,372.073,101.009)">
+                                <g id="line2d_25">
+                                    <g>
+                                        <path id="m0701e932a425" serif:id="m0701e932a4" d="M0,0L0,2.5" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.5px;"/>
+                                    </g>
+                                </g>
+                            </g>
+                            <g transform="matrix(1,0,0,1,372.073,112.328)">
+                                <g id="text_271" serif:id="text_27">
+                                    <text x="-5.84px" y="0px" style="font-family:'Helvetica';font-size:7px;">100</text>
+                                </g>
+                            </g>
+                        </g>
+                        <g transform="matrix(1,0,0,1,369.804,123.103)">
+                            <g id="text_281" serif:id="text_28">
+                                <text x="-7.778px" y="0px" style="font-family:'Helvetica';font-size:7px;">CPM</text>
+                            </g>
+                        </g>
+                    </g>
+                    <g id="matplotlib.axis_6">
+                        <g id="m00b229e96624" serif:id="m00b229e966" transform="matrix(1,0,0,1,337.262,21.0192)">
+                            <g id="ytick_13">
+                                <g id="line2d_26">
+                                    <g>
+                                        <path id="m00b229e96625" serif:id="m00b229e966" d="M0,0L-2.5,0" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.5px;"/>
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+                        <g id="m00b229e96626" serif:id="m00b229e966" transform="matrix(1,0,0,1,337.262,35.0772)">
+                            <g id="ytick_14">
+                                <g id="line2d_27">
+                                    <g>
+                                        <path id="m00b229e96627" serif:id="m00b229e966" d="M0,0L-2.5,0" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.5px;"/>
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+                        <g id="m00b229e96628" serif:id="m00b229e966" transform="matrix(1,0,0,1,337.262,49.1353)">
+                            <g id="ytick_15">
+                                <g id="line2d_28">
+                                    <g>
+                                        <path id="m00b229e96629" serif:id="m00b229e966" d="M0,0L-2.5,0" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.5px;"/>
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+                        <g id="m00b229e96630" serif:id="m00b229e966" transform="matrix(1,0,0,1,337.262,63.1933)">
+                            <g id="ytick_16">
+                                <g id="line2d_29">
+                                    <g>
+                                        <path id="m00b229e96631" serif:id="m00b229e966" d="M0,0L-2.5,0" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.5px;"/>
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+                        <g id="m00b229e96632" serif:id="m00b229e966" transform="matrix(1,0,0,1,337.262,77.2514)">
+                            <g id="ytick_17">
+                                <g id="line2d_30">
+                                    <g>
+                                        <path id="m00b229e96633" serif:id="m00b229e966" d="M0,0L-2.5,0" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.5px;"/>
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+                        <g id="m00b229e96634" serif:id="m00b229e966" transform="matrix(1,0,0,1,337.262,91.3094)">
+                            <g id="ytick_18">
+                                <g id="line2d_31">
+                                    <g>
+                                        <path id="m00b229e96635" serif:id="m00b229e966" d="M0,0L-2.5,0" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.5px;"/>
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+                    </g>
+                    <g id="patch_49">
+                        <path d="M337.262,101.009L337.262,11.319" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.5px;stroke-linecap:square;"/>
+                    </g>
+                    <g id="patch_50">
+                        <path d="M337.262,101.009L402.347,101.009" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.5px;stroke-linecap:square;"/>
+                    </g>
+                    <g transform="matrix(1,0,0,1,369.804,8.31915)">
+                        <g id="text_291" serif:id="text_29">
+                            <text x="-18.091px" y="0px" style="font-family:'Helvetica';font-size:7px;">AC variable</text>
+                        </g>
+                    </g>
+                    <g id="legend_3" transform="matrix(1,0,0,1,4.38507,-0.00989258)">
+                        <g id="patch_51">
+                            <rect x="379.791" y="84.093" width="5.5" height="3.85" style="fill:rgb(31,66,128);fill-rule:nonzero;stroke:black;stroke-width:0.35px;"/>
+                        </g>
+                        <g transform="matrix(1,0,0,1,387.491,87.9426)">
+                            <g id="text_301" serif:id="text_30">
+                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:5.5px;">AC1</text>
+                            </g>
+                        </g>
+                        <g id="patch_52">
+                            <rect x="379.791" y="92.166" width="5.5" height="3.85" style="fill:rgb(155,143,199);fill-rule:nonzero;stroke:black;stroke-width:0.35px;"/>
+                        </g>
+                        <g transform="matrix(1,0,0,1,387.491,96.0156)">
+                            <g id="text_311" serif:id="text_31">
+                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:5.5px;">AC2</text>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+                <g id="axes_41" serif:id="axes_4">
+                    <g id="patch_53">
+                        <rect x="419.474" y="11.319" width="65.085" height="89.69" style="fill:white;fill-rule:nonzero;"/>
+                    </g>
+                    <g id="patch_54">
+                        <clipPath id="_clip21">
+                            <rect x="419.474" y="11.319" width="65.085" height="89.69"/>
+                        </clipPath>
+                        <g clip-path="url(#_clip21)">
+                            <rect x="419.474" y="15.396" width="12.515" height="11.246" style="fill:rgb(46,117,182);fill-rule:nonzero;stroke:black;stroke-width:0.35px;"/>
+                        </g>
+                    </g>
+                    <g id="patch_55">
+                        <clipPath id="_clip22">
+                            <rect x="419.474" y="11.319" width="65.085" height="89.69"/>
+                        </clipPath>
+                        <g clip-path="url(#_clip22)">
+                            <rect x="419.474" y="29.454" width="14.096" height="11.246" style="fill:rgb(46,117,182);fill-rule:nonzero;stroke:black;stroke-width:0.35px;"/>
+                        </g>
+                    </g>
+                    <g id="patch_56">
+                        <clipPath id="_clip23">
+                            <rect x="419.474" y="11.319" width="65.085" height="89.69"/>
+                        </clipPath>
+                        <g clip-path="url(#_clip23)">
+                            <rect x="419.474" y="43.512" width="14.866" height="11.246" style="fill:rgb(46,117,182);fill-rule:nonzero;stroke:black;stroke-width:0.35px;"/>
+                        </g>
+                    </g>
+                    <g id="patch_57">
+                        <clipPath id="_clip24">
+                            <rect x="419.474" y="11.319" width="65.085" height="89.69"/>
+                        </clipPath>
+                        <g clip-path="url(#_clip24)">
+                            <rect x="419.474" y="57.57" width="14.627" height="11.246" style="fill:rgb(46,117,182);fill-rule:nonzero;stroke:black;stroke-width:0.35px;"/>
+                        </g>
+                    </g>
+                    <g id="patch_58">
+                        <clipPath id="_clip25">
+                            <rect x="419.474" y="11.319" width="65.085" height="89.69"/>
+                        </clipPath>
+                        <g clip-path="url(#_clip25)">
+                            <rect x="419.474" y="71.628" width="14.524" height="11.246" style="fill:rgb(46,117,182);fill-rule:nonzero;stroke:black;stroke-width:0.35px;"/>
+                        </g>
+                    </g>
+                    <g id="patch_59">
+                        <clipPath id="_clip26">
+                            <rect x="419.474" y="11.319" width="65.085" height="89.69"/>
+                        </clipPath>
+                        <g clip-path="url(#_clip26)">
+                            <rect x="419.474" y="85.686" width="14.262" height="11.246" style="fill:rgb(46,117,182);fill-rule:nonzero;stroke:black;stroke-width:0.35px;"/>
+                        </g>
+                    </g>
+                    <g id="patch_60">
+                        <rect x="431.989" y="15.396" width="0.76" height="11.246" style="fill:rgb(232,121,43);fill-rule:nonzero;stroke:black;stroke-width:0.35px;"/>
+                    </g>
+                    <g id="patch_61">
+                        <rect x="433.57" y="29.454" width="0.74" height="11.246" style="fill:rgb(232,121,43);fill-rule:nonzero;stroke:black;stroke-width:0.35px;"/>
+                    </g>
+                    <g id="patch_62">
+                        <rect x="434.34" y="43.512" width="38.829" height="11.246" style="fill:rgb(232,121,43);fill-rule:nonzero;stroke:black;stroke-width:0.35px;"/>
+                    </g>
+                    <g id="patch_63">
+                        <rect x="434.1" y="57.57" width="43.485" height="11.246" style="fill:rgb(232,121,43);fill-rule:nonzero;stroke:black;stroke-width:0.35px;"/>
+                    </g>
+                    <g id="patch_64">
+                        <rect x="433.998" y="71.628" width="0.53" height="11.246" style="fill:rgb(232,121,43);fill-rule:nonzero;stroke:black;stroke-width:0.35px;"/>
+                    </g>
+                    <g id="patch_65">
+                        <rect x="433.735" y="85.686" width="0.876" height="11.246" style="fill:rgb(232,121,43);fill-rule:nonzero;stroke:black;stroke-width:0.35px;"/>
+                    </g>
+                    <g id="matplotlib.axis_7">
+                        <g id="xtick_14">
+                            <g id="m0701e932a426" serif:id="m0701e932a4" transform="matrix(1,0,0,1,419.474,101.009)">
+                                <g id="line2d_32">
+                                    <g>
+                                        <path id="m0701e932a427" serif:id="m0701e932a4" d="M0,0L0,2.5" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.5px;"/>
+                                    </g>
+                                </g>
+                            </g>
+                            <g transform="matrix(1,0,0,1,419.474,112.328)">
+                                <g id="text_321" serif:id="text_32">
+                                    <text x="-1.947px" y="0px" style="font-family:'Helvetica';font-size:7px;">0</text>
+                                </g>
+                            </g>
+                        </g>
+                        <g id="xtick_15">
+                            <g id="m0701e932a428" serif:id="m0701e932a4" transform="matrix(1,0,0,1,443.621,101.009)">
+                                <g id="line2d_33">
+                                    <g>
+                                        <path id="m0701e932a429" serif:id="m0701e932a4" d="M0,0L0,2.5" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.5px;"/>
+                                    </g>
+                                </g>
+                            </g>
+                            <g transform="matrix(1,0,0,1,443.621,112.328)">
+                                <g id="text_331" serif:id="text_33">
+                                    <text x="-3.893px" y="0px" style="font-family:'Helvetica';font-size:7px;">50</text>
+                                </g>
+                            </g>
+                        </g>
+                        <g id="xtick_16">
+                            <g id="m0701e932a430" serif:id="m0701e932a4" transform="matrix(1,0,0,1,467.768,101.009)">
+                                <g id="line2d_34">
+                                    <g>
+                                        <path id="m0701e932a431" serif:id="m0701e932a4" d="M0,0L0,2.5" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.5px;"/>
+                                    </g>
+                                </g>
+                            </g>
+                            <g transform="matrix(1,0,0,1,467.768,112.328)">
+                                <g id="text_341" serif:id="text_34">
+                                    <text x="-5.84px" y="0px" style="font-family:'Helvetica';font-size:7px;">100</text>
+                                </g>
+                            </g>
+                        </g>
+                        <g transform="matrix(1,0,0,1,452.016,123.103)">
+                            <g id="text_351" serif:id="text_35">
+                                <text x="-7.778px" y="0px" style="font-family:'Helvetica';font-size:7px;">CPM</text>
+                            </g>
+                        </g>
+                    </g>
+                    <g id="matplotlib.axis_8">
+                        <g id="m00b229e96636" serif:id="m00b229e966" transform="matrix(1,0,0,1,419.474,21.0192)">
+                            <g id="ytick_19">
+                                <g id="line2d_35">
+                                    <g>
+                                        <path id="m00b229e96637" serif:id="m00b229e966" d="M0,0L-2.5,0" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.5px;"/>
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+                        <g id="m00b229e96638" serif:id="m00b229e966" transform="matrix(1,0,0,1,419.474,35.0772)">
+                            <g id="ytick_20">
+                                <g id="line2d_36">
+                                    <g>
+                                        <path id="m00b229e96639" serif:id="m00b229e966" d="M0,0L-2.5,0" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.5px;"/>
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+                        <g id="m00b229e96640" serif:id="m00b229e966" transform="matrix(1,0,0,1,419.474,49.1353)">
+                            <g id="ytick_21">
+                                <g id="line2d_37">
+                                    <g>
+                                        <path id="m00b229e96641" serif:id="m00b229e966" d="M0,0L-2.5,0" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.5px;"/>
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+                        <g id="m00b229e96642" serif:id="m00b229e966" transform="matrix(1,0,0,1,419.474,63.1933)">
+                            <g id="ytick_22">
+                                <g id="line2d_38">
+                                    <g>
+                                        <path id="m00b229e96643" serif:id="m00b229e966" d="M0,0L-2.5,0" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.5px;"/>
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+                        <g id="m00b229e96644" serif:id="m00b229e966" transform="matrix(1,0,0,1,419.474,77.2514)">
+                            <g id="ytick_23">
+                                <g id="line2d_39">
+                                    <g>
+                                        <path id="m00b229e96645" serif:id="m00b229e966" d="M0,0L-2.5,0" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.5px;"/>
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+                        <g id="m00b229e96646" serif:id="m00b229e966" transform="matrix(1,0,0,1,419.474,91.3094)">
+                            <g id="ytick_24">
+                                <g id="line2d_40">
+                                    <g>
+                                        <path id="m00b229e96647" serif:id="m00b229e966" d="M0,0L-2.5,0" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.5px;"/>
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+                    </g>
+                    <g id="patch_66">
+                        <path d="M419.474,101.009L419.474,11.319" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.5px;stroke-linecap:square;"/>
+                    </g>
+                    <g id="patch_67">
+                        <path d="M419.474,101.009L484.559,101.009" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.5px;stroke-linecap:square;"/>
+                    </g>
+                    <g transform="matrix(1,0,0,1,452.016,8.31915)">
+                        <g id="text_36">
+                            <text x="-32.103px" y="0px" style="font-family:'Helvetica';font-size:7px;">Adenosine receptors</text>
+                        </g>
+                    </g>
+                    <g id="legend_4" transform="matrix(1,0,0,1,4.58358,-0.128057)">
+                        <g id="patch_68">
+                            <rect x="446.056" y="84.093" width="5.5" height="3.85" style="fill:rgb(46,117,182);fill-rule:nonzero;stroke:black;stroke-width:0.35px;"/>
+                        </g>
+                        <g transform="matrix(1,0,0,1,453.756,87.9426)">
+                            <g id="text_37">
+                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:5.5px;">ADORA1</text>
+                            </g>
+                        </g>
+                        <g id="patch_69">
+                            <rect x="446.056" y="92.166" width="5.5" height="3.85" style="fill:rgb(232,121,43);fill-rule:nonzero;stroke:black;stroke-width:0.35px;"/>
+                        </g>
+                        <g transform="matrix(1,0,0,1,453.756,96.0156)">
+                            <g id="text_38">
+                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:5.5px;">ADORA2A</text>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+    <g transform="matrix(1,0,0,1,-112,-1014.59)">
+        <g transform="matrix(58.3333,0,0,58.3333,203.831,1094.33)">
+        </g>
+        <text x="164.923px" y="1094.33px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:58.333px;">A</text>
+    </g>
+    <g transform="matrix(1,0,0,1,-93.0445,90.6584)">
+        <g transform="matrix(58.3333,0,0,58.3333,203.831,1094.33)">
+        </g>
+        <text x="164.923px" y="1094.33px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:58.333px;">B</text>
+    </g>
+    <g transform="matrix(1,0,0,1,1018,91.3705)">
+        <g transform="matrix(58.3333,0,0,58.3333,207.05,1094.33)">
+        </g>
+        <text x="164.923px" y="1094.33px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:58.333px;">C</text>
+    </g>
+    <g transform="matrix(1,0,0,1,2517,90.6584)">
+        <g transform="matrix(58.3333,0,0,58.3333,207.05,1094.33)">
+        </g>
+        <text x="164.923px" y="1094.33px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:58.333px;">D</text>
+    </g>
+    <g transform="matrix(1.06911,0,0,1.06911,2566.98,1821.38)">
+        <g transform="matrix(1,0,0,1,-1397.84,-638.361)">
+            <g id="figure_11" serif:id="figure_1" transform="matrix(8.33333,0,0,8.33333,0,0)">
+                <g id="patch_110" serif:id="patch_1">
+                    <rect x="0" y="0" width="335.481" height="153.207" style="fill:white;fill-rule:nonzero;"/>
+                </g>
+                <g id="axes_11" serif:id="axes_1">
+                    <g id="patch_210" serif:id="patch_2">
+                        <rect x="33.616" y="17.759" width="83.021" height="109.134" style="fill:white;fill-rule:nonzero;"/>
+                    </g>
+                    <g id="patch_310" serif:id="patch_3">
+                        <clipPath id="_clip27">
+                            <rect x="33.616" y="17.759" width="83.021" height="109.134"/>
+                        </clipPath>
+                        <g clip-path="url(#_clip27)">
+                            <rect x="33.616" y="17.759" width="83.021" height="54.567" style="fill:rgb(232,121,43);fill-opacity:0.08;fill-rule:nonzero;"/>
+                        </g>
+                    </g>
+                    <g id="patch_410" serif:id="patch_4">
+                        <clipPath id="_clip28">
+                            <rect x="33.616" y="17.759" width="83.021" height="109.134"/>
+                        </clipPath>
+                        <g clip-path="url(#_clip28)">
+                            <rect x="33.616" y="72.326" width="83.021" height="54.567" style="fill:rgb(46,117,182);fill-opacity:0.1;fill-rule:nonzero;"/>
+                        </g>
+                    </g>
+                    <g id="line2d_110" serif:id="line2d_1">
+                        <clipPath id="_clip29">
+                            <rect x="33.616" y="17.759" width="83.021" height="109.134"/>
+                        </clipPath>
+                        <g clip-path="url(#_clip29)">
+                            <path d="M33.616,72.326L116.637,72.326" style="fill:none;fill-rule:nonzero;stroke:rgb(102,102,102);stroke-width:0.5px;stroke-linecap:square;"/>
+                        </g>
+                    </g>
+                    <g id="matplotlib.axis_11" serif:id="matplotlib.axis_1">
+                        <g id="xtick_17" serif:id="xtick_1">
+                            <g id="m48f2a2009e" transform="matrix(1,0,0,1,33.6161,126.893)">
+                                <g id="line2d_210" serif:id="line2d_2">
+                                    <g>
+                                        <path id="m48f2a2009e1" serif:id="m48f2a2009e" d="M0,0L0,-2.5" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.5px;"/>
+                                    </g>
+                                </g>
+                            </g>
+                            <g transform="matrix(1,0,0,1,33.6161,134.192)">
+                                <g id="text_110" serif:id="text_1">
+                                    <text x="-1.39px" y="0px" style="font-family:'Helvetica';font-size:5px;">0</text>
+                                </g>
+                            </g>
+                        </g>
+                        <g id="xtick_21" serif:id="xtick_2">
+                            <g id="m48f2a2009e2" serif:id="m48f2a2009e" transform="matrix(1,0,0,1,45.4762,126.893)">
+                                <g id="line2d_310" serif:id="line2d_3">
+                                    <g>
+                                        <path id="m48f2a2009e3" serif:id="m48f2a2009e" d="M0,0L0,-2.5" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.5px;"/>
+                                    </g>
+                                </g>
+                            </g>
+                            <g transform="matrix(1,0,0,1,39.6012,134.192)">
+                                <g id="text_210" serif:id="text_2">
+                                    <g>
+                                        <g>
+                                            <g transform="matrix(1,0,0,1,0,-0.482813)">
+                                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:5px;">1</text>
+                                            </g>
+                                            <g transform="matrix(1,0,0,1,3.18115,-0.482813)">
+                                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:5px;">0</text>
+                                            </g>
+                                            <g transform="matrix(1,0,0,1,6.41016,-2.39688)">
+                                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:3.5px;">−</text>
+                                            </g>
+                                            <g transform="matrix(1,0,0,1,9.34277,-2.39688)">
+                                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:3.5px;">9</text>
+                                            </g>
+                                        </g>
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+                        <g id="xtick_31" serif:id="xtick_3">
+                            <g id="m48f2a2009e4" serif:id="m48f2a2009e" transform="matrix(1,0,0,1,57.3362,126.893)">
+                                <g id="line2d_41" serif:id="line2d_4">
+                                    <g>
+                                        <path id="m48f2a2009e5" serif:id="m48f2a2009e" d="M0,0L0,-2.5" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.5px;"/>
+                                    </g>
+                                </g>
+                            </g>
+                            <g transform="matrix(1,0,0,1,51.4612,134.192)">
+                                <g id="text_39" serif:id="text_3">
+                                    <g>
+                                        <g>
+                                            <g transform="matrix(1,0,0,1,0,-0.482813)">
+                                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:5px;">1</text>
+                                            </g>
+                                            <g transform="matrix(1,0,0,1,3.18115,-0.482813)">
+                                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:5px;">0</text>
+                                            </g>
+                                            <g transform="matrix(1,0,0,1,6.41016,-2.39688)">
+                                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:3.5px;">−</text>
+                                            </g>
+                                            <g transform="matrix(1,0,0,1,9.34277,-2.39688)">
+                                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:3.5px;">8</text>
+                                            </g>
+                                        </g>
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+                        <g id="xtick_41" serif:id="xtick_4">
+                            <g id="m48f2a2009e6" serif:id="m48f2a2009e" transform="matrix(1,0,0,1,69.1963,126.893)">
+                                <g id="line2d_51" serif:id="line2d_5">
+                                    <g>
+                                        <path id="m48f2a2009e7" serif:id="m48f2a2009e" d="M0,0L0,-2.5" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.5px;"/>
+                                    </g>
+                                </g>
+                            </g>
+                            <g transform="matrix(1,0,0,1,63.3213,134.192)">
+                                <g id="text_41" serif:id="text_4">
+                                    <g>
+                                        <g>
+                                            <g transform="matrix(1,0,0,1,0,-0.5375)">
+                                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:5px;">1</text>
+                                            </g>
+                                            <g transform="matrix(1,0,0,1,3.18115,-0.5375)">
+                                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:5px;">0</text>
+                                            </g>
+                                            <g transform="matrix(1,0,0,1,6.41016,-2.45156)">
+                                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:3.5px;">−</text>
+                                            </g>
+                                            <g transform="matrix(1,0,0,1,9.34277,-2.45156)">
+                                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:3.5px;">7</text>
+                                            </g>
+                                        </g>
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+                        <g id="xtick_51" serif:id="xtick_5">
+                            <g id="m48f2a2009e8" serif:id="m48f2a2009e" transform="matrix(1,0,0,1,81.0564,126.893)">
+                                <g id="line2d_61" serif:id="line2d_6">
+                                    <g>
+                                        <path id="m48f2a2009e9" serif:id="m48f2a2009e" d="M0,0L0,-2.5" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.5px;"/>
+                                    </g>
+                                </g>
+                            </g>
+                            <g transform="matrix(1,0,0,1,75.1814,134.192)">
+                                <g id="text_51" serif:id="text_5">
+                                    <g>
+                                        <g>
+                                            <g transform="matrix(1,0,0,1,0,-0.482813)">
+                                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:5px;">1</text>
+                                            </g>
+                                            <g transform="matrix(1,0,0,1,3.18115,-0.482813)">
+                                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:5px;">0</text>
+                                            </g>
+                                            <g transform="matrix(1,0,0,1,6.41016,-2.39688)">
+                                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:3.5px;">−</text>
+                                            </g>
+                                            <g transform="matrix(1,0,0,1,9.34277,-2.39688)">
+                                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:3.5px;">6</text>
+                                            </g>
+                                        </g>
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+                        <g id="xtick_61" serif:id="xtick_6">
+                            <g id="m48f2a2009e10" serif:id="m48f2a2009e" transform="matrix(1,0,0,1,92.9165,126.893)">
+                                <g id="line2d_71" serif:id="line2d_7">
+                                    <g>
+                                        <path id="m48f2a2009e11" serif:id="m48f2a2009e" d="M0,0L0,-2.5" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.5px;"/>
+                                    </g>
+                                </g>
+                            </g>
+                            <g transform="matrix(1,0,0,1,87.0415,134.192)">
+                                <g id="text_61" serif:id="text_6">
+                                    <g>
+                                        <g>
+                                            <g transform="matrix(1,0,0,1,0,-0.5375)">
+                                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:5px;">1</text>
+                                            </g>
+                                            <g transform="matrix(1,0,0,1,3.18115,-0.5375)">
+                                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:5px;">0</text>
+                                            </g>
+                                            <g transform="matrix(1,0,0,1,6.41016,-2.45156)">
+                                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:3.5px;">−</text>
+                                            </g>
+                                            <g transform="matrix(1,0,0,1,9.34277,-2.45156)">
+                                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:3.5px;">5</text>
+                                            </g>
+                                        </g>
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+                        <g id="xtick_71" serif:id="xtick_7">
+                            <g id="m48f2a2009e12" serif:id="m48f2a2009e" transform="matrix(1,0,0,1,104.777,126.893)">
+                                <g id="line2d_81" serif:id="line2d_8">
+                                    <g>
+                                        <path id="m48f2a2009e13" serif:id="m48f2a2009e" d="M0,0L0,-2.5" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.5px;"/>
+                                    </g>
+                                </g>
+                            </g>
+                            <g transform="matrix(1,0,0,1,98.9015,134.192)">
+                                <g id="text_71" serif:id="text_7">
+                                    <g>
+                                        <g>
+                                            <g transform="matrix(1,0,0,1,0,-0.5375)">
+                                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:5px;">1</text>
+                                            </g>
+                                            <g transform="matrix(1,0,0,1,3.18115,-0.5375)">
+                                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:5px;">0</text>
+                                            </g>
+                                            <g transform="matrix(1,0,0,1,6.41016,-2.45156)">
+                                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:3.5px;">−</text>
+                                            </g>
+                                            <g transform="matrix(1,0,0,1,9.34277,-2.45156)">
+                                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:3.5px;">4</text>
+                                            </g>
+                                        </g>
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+                        <g id="xtick_81" serif:id="xtick_8">
+                            <g id="m48f2a2009e14" serif:id="m48f2a2009e" transform="matrix(1,0,0,1,116.637,126.893)">
+                                <g id="line2d_91" serif:id="line2d_9">
+                                    <g>
+                                        <path id="m48f2a2009e15" serif:id="m48f2a2009e" d="M0,0L0,-2.5" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.5px;"/>
+                                    </g>
+                                </g>
+                            </g>
+                            <g transform="matrix(1,0,0,1,110.762,134.192)">
+                                <g id="text_81" serif:id="text_8">
+                                    <g>
+                                        <g>
+                                            <g transform="matrix(1,0,0,1,0,-0.482813)">
+                                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:5px;">1</text>
+                                            </g>
+                                            <g transform="matrix(1,0,0,1,3.18115,-0.482813)">
+                                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:5px;">0</text>
+                                            </g>
+                                            <g transform="matrix(1,0,0,1,6.41016,-2.39688)">
+                                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:3.5px;">−</text>
+                                            </g>
+                                            <g transform="matrix(1,0,0,1,9.34277,-2.39688)">
+                                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:3.5px;">3</text>
+                                            </g>
+                                        </g>
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+                        <g transform="matrix(1,0,0,1,75.1263,144.551)">
+                            <g id="text_91" serif:id="text_9">
+                                <text x="-24.117px" y="0px" style="font-family:'Helvetica';font-size:7px;">[Dopamine] (M)</text>
+                            </g>
+                        </g>
+                    </g>
+                    <g id="matplotlib.axis_21" serif:id="matplotlib.axis_2">
+                        <g id="ytick_110" serif:id="ytick_1">
+                            <g id="mc15a5f6b60" transform="matrix(1,0,0,1,33.6161,119.775)">
+                                <g id="line2d_101" serif:id="line2d_10">
+                                    <g>
+                                        <path id="mc15a5f6b601" serif:id="mc15a5f6b60" d="M0,0L2.5,0" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.5px;"/>
+                                    </g>
+                                </g>
+                            </g>
+                            <g transform="matrix(1,0,0,1,30.1161,121.675)">
+                                <g id="text_101" serif:id="text_10">
+                                    <text x="-9.871px" y="0px" style="font-family:'Helvetica';font-size:5px;">−1.0</text>
+                                </g>
+                            </g>
+                        </g>
+                        <g id="ytick_25" serif:id="ytick_2">
+                            <g id="mc15a5f6b602" serif:id="mc15a5f6b60" transform="matrix(1,0,0,1,33.6161,96.0507)">
+                                <g id="line2d_111" serif:id="line2d_11">
+                                    <g>
+                                        <path id="mc15a5f6b603" serif:id="mc15a5f6b60" d="M0,0L2.5,0" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.5px;"/>
+                                    </g>
+                                </g>
+                            </g>
+                            <g transform="matrix(1,0,0,1,30.1161,97.9504)">
+                                <g id="text_111" serif:id="text_11">
+                                    <text x="-9.871px" y="0px" style="font-family:'Helvetica';font-size:5px;">−0.5</text>
+                                </g>
+                            </g>
+                        </g>
+                        <g id="ytick_31" serif:id="ytick_3">
+                            <g id="mc15a5f6b604" serif:id="mc15a5f6b60" transform="matrix(1,0,0,1,33.6161,72.326)">
+                                <g id="line2d_121" serif:id="line2d_12">
+                                    <g>
+                                        <path id="mc15a5f6b605" serif:id="mc15a5f6b60" d="M0,0L2.5,0" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.5px;"/>
+                                    </g>
+                                </g>
+                            </g>
+                            <g transform="matrix(1,0,0,1,30.1161,74.2256)">
+                                <g id="text_121" serif:id="text_12">
+                                    <text x="-6.951px" y="0px" style="font-family:'Helvetica';font-size:5px;">0.0</text>
+                                </g>
+                            </g>
+                        </g>
+                        <g id="ytick_41" serif:id="ytick_4">
+                            <g id="mc15a5f6b606" serif:id="mc15a5f6b60" transform="matrix(1,0,0,1,33.6161,48.6012)">
+                                <g id="line2d_131" serif:id="line2d_13">
+                                    <g>
+                                        <path id="mc15a5f6b607" serif:id="mc15a5f6b60" d="M0,0L2.5,0" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.5px;"/>
+                                    </g>
+                                </g>
+                            </g>
+                            <g transform="matrix(1,0,0,1,30.1161,50.5008)">
+                                <g id="text_131" serif:id="text_13">
+                                    <text x="-6.951px" y="0px" style="font-family:'Helvetica';font-size:5px;">0.5</text>
+                                </g>
+                            </g>
+                        </g>
+                        <g id="ytick_51" serif:id="ytick_5">
+                            <g id="mc15a5f6b608" serif:id="mc15a5f6b60" transform="matrix(1,0,0,1,33.6161,24.8765)">
+                                <g id="line2d_141" serif:id="line2d_14">
+                                    <g>
+                                        <path id="mc15a5f6b609" serif:id="mc15a5f6b60" d="M0,0L2.5,0" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.5px;"/>
+                                    </g>
+                                </g>
+                            </g>
+                            <g transform="matrix(1,0,0,1,30.1161,26.7761)">
+                                <g id="text_141" serif:id="text_14">
+                                    <text x="-6.951px" y="0px" style="font-family:'Helvetica';font-size:5px;">1.0</text>
+                                </g>
+                            </g>
+                        </g>
+                        <g transform="matrix(-3.82857e-16,-1,1,-3.82857e-16,19.7189,72.326)">
+                            <g id="text_151" serif:id="text_15">
+                                <text x="-28.007px" y="0px" style="font-family:'Helvetica';font-size:7px;">Normalized cAMP</text>
+                            </g>
+                        </g>
+                    </g>
+                    <g id="patch_510" serif:id="patch_5">
+                        <path d="M33.616,126.893L33.616,17.759" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.5px;stroke-linecap:square;"/>
+                    </g>
+                    <g id="patch_610" serif:id="patch_6">
+                        <path d="M33.616,126.893L116.637,126.893" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.5px;stroke-linecap:square;"/>
+                    </g>
+                    <g id="line2d_151" serif:id="line2d_15">
+                        <clipPath id="_clip30">
+                            <rect x="33.616" y="17.759" width="83.021" height="109.134"/>
+                        </clipPath>
+                        <g clip-path="url(#_clip30)">
+                            <path d="M33.616,72.326L35.905,71.738L37.778,71.047L39.442,70.212L40.899,69.257L42.355,68.038L43.812,66.496L45.268,64.572L46.725,62.224L48.181,59.434L49.846,55.752L52.343,49.586L55.464,41.973L57.128,38.462L58.585,35.84L60.041,33.653L61.498,31.87L62.954,30.442L64.411,29.309L66.075,28.305L67.948,27.461L70.029,26.781L72.525,26.214L75.647,25.751L79.808,25.383L85.426,25.125L94.373,24.961L113.724,24.88L116.637,24.876" style="fill:none;fill-rule:nonzero;stroke:rgb(232,121,43);stroke-opacity:0.55;stroke-width:1px;stroke-linecap:square;"/>
+                        </g>
+                    </g>
+                    <g id="line2d_161" serif:id="line2d_16">
+                        <clipPath id="_clip31">
+                            <rect x="33.616" y="17.759" width="83.021" height="109.134"/>
+                        </clipPath>
+                        <g clip-path="url(#_clip31)">
+                            <path d="M33.616,72.326L37.153,72.694L39.858,73.187L42.147,73.836L44.02,74.596L45.684,75.506L47.141,76.532L48.597,77.817L50.054,79.406L51.51,81.338L52.967,83.636L54.631,86.711L56.504,90.671L59.625,97.927L62.33,104.01L64.203,107.675L65.867,110.42L67.324,112.409L68.78,114.034L70.237,115.335L71.693,116.36L73.358,117.257L75.23,117.995L77.311,118.568L79.808,119.018L83.137,119.37L87.715,119.603L95.205,119.734L114.556,119.775L116.637,119.775" style="fill:none;fill-rule:nonzero;stroke:rgb(46,117,182);stroke-opacity:0.55;stroke-width:1px;stroke-linecap:square;"/>
+                        </g>
+                    </g>
+                    <g transform="matrix(1,0,0,1,76.2063,11.7386)">
+                        <g id="text_161" serif:id="text_16">
+                            <g>
+                                <text x="-27.516px" y="0px" style="font-family:'Helvetica';font-size:5px;">Single-receptor signaling</text>
+                                <text x="-20.282px" y="5px" style="font-family:'Helvetica';font-size:5px;">(dMSN and iMSN)</text>
+                            </g>
+                        </g>
+                    </g>
+                    <g id="line2d_171" serif:id="line2d_17">
+                        <clipPath id="_clip32">
+                            <rect x="33.616" y="17.759" width="83.021" height="109.134"/>
+                        </clipPath>
+                        <g clip-path="url(#_clip32)">
+                            <path d="M33.616,72.326L35.489,71.575L37.153,70.681L38.61,69.672L40.066,68.399L41.523,66.809L42.979,64.849L44.436,62.48L45.892,59.69L47.557,56.027L50.054,49.898L53.175,42.27L55.047,38.303L56.504,35.689L57.96,33.504L59.417,31.724L60.873,30.298L62.33,29.17L63.995,28.173L65.867,27.339L67.948,26.672L70.445,26.123L73.566,25.682L77.727,25.339L83.761,25.09L93.541,24.942L116.637,24.876" style="fill:none;fill-rule:nonzero;stroke:rgb(232,121,43);stroke-width:1px;stroke-dasharray:3.7,1.6;"/>
+                        </g>
+                    </g>
+                    <g id="line2d_181" serif:id="line2d_18">
+                        <clipPath id="_clip33">
+                            <rect x="33.616" y="17.759" width="83.021" height="109.134"/>
+                        </clipPath>
+                        <g clip-path="url(#_clip33)">
+                            <path d="M33.616,72.326L37.153,72.699L39.858,73.198L42.147,73.855L44.02,74.625L45.684,75.546L47.141,76.584L48.597,77.883L50.054,79.488L51.51,81.437L52.967,83.753L54.631,86.847L56.504,90.825L59.833,98.577L62.33,104.157L64.203,107.801L65.867,110.526L67.324,112.497L68.78,114.105L70.237,115.392L71.693,116.405L73.358,117.291L75.23,118.02L77.311,118.584L79.808,119.029L83.137,119.375L87.715,119.606L95.413,119.736L115.596,119.775L116.637,119.775" style="fill:none;fill-rule:nonzero;stroke:rgb(46,117,182);stroke-width:1px;stroke-dasharray:3.7,1.6;"/>
+                        </g>
+                    </g>
+                    <g id="legend_11" serif:id="legend_1" transform="matrix(1,0,0,1,43.4016,-31.3701)">
+                        <g id="line2d_191" serif:id="line2d_19">
+                            <path d="M37.116,60.947L43.116,60.947" style="fill:none;fill-rule:nonzero;stroke:rgb(232,121,43);stroke-opacity:0.55;stroke-width:1px;stroke-linecap:square;"/>
+                        </g>
+                        <g transform="matrix(1,0,0,1,47.1161,62.6971)">
+                            <g id="text_171" serif:id="text_17">
+                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:4.5px;">dMSN</text>
+                            </g>
+                        </g>
+                        <g id="line2d_201" serif:id="line2d_20">
+                            <path d="M37.116,68.286L43.116,68.286" style="fill:none;fill-rule:nonzero;stroke:rgb(232,121,43);stroke-width:1px;stroke-dasharray:3.7,1.6;"/>
+                        </g>
+                        <g transform="matrix(1,0,0,1,47.1161,70.0361)">
+                            <g id="text_181" serif:id="text_18">
+                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:4.5px;">dMSN + <tspan x="17.385px 20.386px " y="0px 0px ">AC</tspan>2</text>
+                            </g>
+                        </g>
+                        <g id="line2d_211" serif:id="line2d_21" transform="matrix(1,0,0,1,1.66992,63.6)">
+                            <path d="M37.116,75.625L43.116,75.625" style="fill:none;fill-rule:nonzero;stroke:rgb(46,117,182);stroke-opacity:0.55;stroke-width:1px;stroke-linecap:square;"/>
+                        </g>
+                        <g transform="matrix(1,0,0,1,48.786,140.975)">
+                            <g id="text_192" serif:id="text_19">
+                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:4.5px;">iMSN</text>
+                            </g>
+                        </g>
+                        <g id="line2d_221" serif:id="line2d_22" transform="matrix(1,0,0,1,1.66992,63.6)">
+                            <path d="M37.116,82.964L43.116,82.964" style="fill:none;fill-rule:nonzero;stroke:rgb(46,117,182);stroke-width:1px;stroke-dasharray:3.7,1.6;"/>
+                        </g>
+                        <g transform="matrix(1,0,0,1,48.786,148.314)">
+                            <g id="text_202" serif:id="text_20">
+                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:4.5px;">iMSN + <tspan x="15.882px 18.883px " y="0px 0px ">AC</tspan>2</text>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+                <g id="axes_21" serif:id="axes_2">
+                    <g id="patch_71" serif:id="patch_7">
+                        <rect x="134.901" y="17.759" width="83.021" height="109.134" style="fill:white;fill-rule:nonzero;"/>
+                    </g>
+                    <g id="patch_81" serif:id="patch_8">
+                        <clipPath id="_clip34">
+                            <rect x="134.901" y="17.759" width="83.021" height="109.134"/>
+                        </clipPath>
+                        <g clip-path="url(#_clip34)">
+                            <rect x="134.901" y="17.759" width="83.021" height="54.567" style="fill:rgb(232,121,43);fill-opacity:0.08;fill-rule:nonzero;"/>
+                        </g>
+                    </g>
+                    <g id="patch_910" serif:id="patch_9">
+                        <clipPath id="_clip35">
+                            <rect x="134.901" y="17.759" width="83.021" height="109.134"/>
+                        </clipPath>
+                        <g clip-path="url(#_clip35)">
+                            <rect x="134.901" y="72.326" width="83.021" height="54.567" style="fill:rgb(46,117,182);fill-opacity:0.1;fill-rule:nonzero;"/>
+                        </g>
+                    </g>
+                    <g id="line2d_232" serif:id="line2d_23">
+                        <clipPath id="_clip36">
+                            <rect x="134.901" y="17.759" width="83.021" height="109.134"/>
+                        </clipPath>
+                        <g clip-path="url(#_clip36)">
+                            <path d="M134.901,72.326L217.922,72.326" style="fill:none;fill-rule:nonzero;stroke:rgb(102,102,102);stroke-width:0.5px;stroke-linecap:square;"/>
+                        </g>
+                    </g>
+                    <g id="matplotlib.axis_31" serif:id="matplotlib.axis_3">
+                        <g id="xtick_91" serif:id="xtick_9">
+                            <g id="m48f2a2009e16" serif:id="m48f2a2009e" transform="matrix(1,0,0,1,134.901,126.893)">
+                                <g id="line2d_241" serif:id="line2d_24">
+                                    <g>
+                                        <path id="m48f2a2009e17" serif:id="m48f2a2009e" d="M0,0L0,-2.5" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.5px;"/>
+                                    </g>
+                                </g>
+                            </g>
+                            <g transform="matrix(1,0,0,1,134.901,134.192)">
+                                <g id="text_212" serif:id="text_21">
+                                    <text x="-1.39px" y="0px" style="font-family:'Helvetica';font-size:5px;">0</text>
+                                </g>
+                            </g>
+                        </g>
+                        <g id="xtick_101" serif:id="xtick_10">
+                            <g id="m48f2a2009e18" serif:id="m48f2a2009e" transform="matrix(1,0,0,1,146.761,126.893)">
+                                <g id="line2d_251" serif:id="line2d_25">
+                                    <g>
+                                        <path id="m48f2a2009e19" serif:id="m48f2a2009e" d="M0,0L0,-2.5" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.5px;"/>
+                                    </g>
+                                </g>
+                            </g>
+                            <g transform="matrix(1,0,0,1,140.886,134.192)">
+                                <g id="text_222" serif:id="text_22">
+                                    <g>
+                                        <g>
+                                            <g transform="matrix(1,0,0,1,0,-0.482813)">
+                                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:5px;">1</text>
+                                            </g>
+                                            <g transform="matrix(1,0,0,1,3.18115,-0.482813)">
+                                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:5px;">0</text>
+                                            </g>
+                                            <g transform="matrix(1,0,0,1,6.41016,-2.39688)">
+                                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:3.5px;">−</text>
+                                            </g>
+                                            <g transform="matrix(1,0,0,1,9.34277,-2.39688)">
+                                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:3.5px;">9</text>
+                                            </g>
+                                        </g>
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+                        <g id="xtick_111" serif:id="xtick_11">
+                            <g id="m48f2a2009e20" serif:id="m48f2a2009e" transform="matrix(1,0,0,1,158.621,126.893)">
+                                <g id="line2d_261" serif:id="line2d_26">
+                                    <g>
+                                        <path id="m48f2a2009e21" serif:id="m48f2a2009e" d="M0,0L0,-2.5" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.5px;"/>
+                                    </g>
+                                </g>
+                            </g>
+                            <g transform="matrix(1,0,0,1,152.746,134.192)">
+                                <g id="text_232" serif:id="text_23">
+                                    <g>
+                                        <g>
+                                            <g transform="matrix(1,0,0,1,0,-0.482813)">
+                                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:5px;">1</text>
+                                            </g>
+                                            <g transform="matrix(1,0,0,1,3.18115,-0.482813)">
+                                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:5px;">0</text>
+                                            </g>
+                                            <g transform="matrix(1,0,0,1,6.41016,-2.39688)">
+                                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:3.5px;">−</text>
+                                            </g>
+                                            <g transform="matrix(1,0,0,1,9.34277,-2.39688)">
+                                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:3.5px;">8</text>
+                                            </g>
+                                        </g>
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+                        <g id="xtick_121" serif:id="xtick_12">
+                            <g id="m48f2a2009e22" serif:id="m48f2a2009e" transform="matrix(1,0,0,1,170.481,126.893)">
+                                <g id="line2d_271" serif:id="line2d_27">
+                                    <g>
+                                        <path id="m48f2a2009e23" serif:id="m48f2a2009e" d="M0,0L0,-2.5" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.5px;"/>
+                                    </g>
+                                </g>
+                            </g>
+                            <g transform="matrix(1,0,0,1,164.606,134.192)">
+                                <g id="text_242" serif:id="text_24">
+                                    <g>
+                                        <g>
+                                            <g transform="matrix(1,0,0,1,0,-0.5375)">
+                                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:5px;">1</text>
+                                            </g>
+                                            <g transform="matrix(1,0,0,1,3.18115,-0.5375)">
+                                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:5px;">0</text>
+                                            </g>
+                                            <g transform="matrix(1,0,0,1,6.41016,-2.45156)">
+                                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:3.5px;">−</text>
+                                            </g>
+                                            <g transform="matrix(1,0,0,1,9.34277,-2.45156)">
+                                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:3.5px;">7</text>
+                                            </g>
+                                        </g>
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+                        <g id="xtick_131" serif:id="xtick_13">
+                            <g id="m48f2a2009e24" serif:id="m48f2a2009e" transform="matrix(1,0,0,1,182.341,126.893)">
+                                <g id="line2d_281" serif:id="line2d_28">
+                                    <g>
+                                        <path id="m48f2a2009e25" serif:id="m48f2a2009e" d="M0,0L0,-2.5" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.5px;"/>
+                                    </g>
+                                </g>
+                            </g>
+                            <g transform="matrix(1,0,0,1,176.466,134.192)">
+                                <g id="text_252" serif:id="text_25">
+                                    <g>
+                                        <g>
+                                            <g transform="matrix(1,0,0,1,0,-0.482813)">
+                                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:5px;">1</text>
+                                            </g>
+                                            <g transform="matrix(1,0,0,1,3.18115,-0.482813)">
+                                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:5px;">0</text>
+                                            </g>
+                                            <g transform="matrix(1,0,0,1,6.41016,-2.39688)">
+                                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:3.5px;">−</text>
+                                            </g>
+                                            <g transform="matrix(1,0,0,1,9.34277,-2.39688)">
+                                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:3.5px;">6</text>
+                                            </g>
+                                        </g>
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+                        <g id="xtick_141" serif:id="xtick_14">
+                            <g id="m48f2a2009e26" serif:id="m48f2a2009e" transform="matrix(1,0,0,1,194.201,126.893)">
+                                <g id="line2d_291" serif:id="line2d_29">
+                                    <g>
+                                        <path id="m48f2a2009e27" serif:id="m48f2a2009e" d="M0,0L0,-2.5" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.5px;"/>
+                                    </g>
+                                </g>
+                            </g>
+                            <g transform="matrix(1,0,0,1,188.326,134.192)">
+                                <g id="text_262" serif:id="text_26">
+                                    <g>
+                                        <g>
+                                            <g transform="matrix(1,0,0,1,0,-0.5375)">
+                                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:5px;">1</text>
+                                            </g>
+                                            <g transform="matrix(1,0,0,1,3.18115,-0.5375)">
+                                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:5px;">0</text>
+                                            </g>
+                                            <g transform="matrix(1,0,0,1,6.41016,-2.45156)">
+                                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:3.5px;">−</text>
+                                            </g>
+                                            <g transform="matrix(1,0,0,1,9.34277,-2.45156)">
+                                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:3.5px;">5</text>
+                                            </g>
+                                        </g>
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+                        <g id="xtick_151" serif:id="xtick_15">
+                            <g id="m48f2a2009e28" serif:id="m48f2a2009e" transform="matrix(1,0,0,1,206.062,126.893)">
+                                <g id="line2d_301" serif:id="line2d_30">
+                                    <g>
+                                        <path id="m48f2a2009e29" serif:id="m48f2a2009e" d="M0,0L0,-2.5" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.5px;"/>
+                                    </g>
+                                </g>
+                            </g>
+                            <g transform="matrix(1,0,0,1,200.187,134.192)">
+                                <g id="text_272" serif:id="text_27">
+                                    <g>
+                                        <g>
+                                            <g transform="matrix(1,0,0,1,0,-0.5375)">
+                                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:5px;">1</text>
+                                            </g>
+                                            <g transform="matrix(1,0,0,1,3.18115,-0.5375)">
+                                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:5px;">0</text>
+                                            </g>
+                                            <g transform="matrix(1,0,0,1,6.41016,-2.45156)">
+                                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:3.5px;">−</text>
+                                            </g>
+                                            <g transform="matrix(1,0,0,1,9.34277,-2.45156)">
+                                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:3.5px;">4</text>
+                                            </g>
+                                        </g>
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+                        <g id="xtick_161" serif:id="xtick_16">
+                            <g id="m48f2a2009e30" serif:id="m48f2a2009e" transform="matrix(1,0,0,1,217.922,126.893)">
+                                <g id="line2d_311" serif:id="line2d_31">
+                                    <g>
+                                        <path id="m48f2a2009e31" serif:id="m48f2a2009e" d="M0,0L0,-2.5" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.5px;"/>
+                                    </g>
+                                </g>
+                            </g>
+                            <g transform="matrix(1,0,0,1,212.047,134.192)">
+                                <g id="text_282" serif:id="text_28">
+                                    <g>
+                                        <g>
+                                            <g transform="matrix(1,0,0,1,0,-0.482813)">
+                                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:5px;">1</text>
+                                            </g>
+                                            <g transform="matrix(1,0,0,1,3.18115,-0.482813)">
+                                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:5px;">0</text>
+                                            </g>
+                                            <g transform="matrix(1,0,0,1,6.41016,-2.39688)">
+                                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:3.5px;">−</text>
+                                            </g>
+                                            <g transform="matrix(1,0,0,1,9.34277,-2.39688)">
+                                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:3.5px;">3</text>
+                                            </g>
+                                        </g>
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+                        <g transform="matrix(1,0,0,1,176.411,144.551)">
+                            <g id="text_292" serif:id="text_29">
+                                <text x="-24.117px" y="0px" style="font-family:'Helvetica';font-size:7px;">[Dopamine] (M)</text>
+                            </g>
+                        </g>
+                    </g>
+                    <g id="matplotlib.axis_41" serif:id="matplotlib.axis_4">
+                        <g id="mc15a5f6b6010" serif:id="mc15a5f6b60" transform="matrix(1,0,0,1,134.901,119.775)">
+                            <g id="ytick_61" serif:id="ytick_6">
+                                <g id="line2d_321" serif:id="line2d_32">
+                                    <g>
+                                        <path id="mc15a5f6b6011" serif:id="mc15a5f6b60" d="M0,0L2.5,0" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.5px;"/>
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+                        <g id="mc15a5f6b6012" serif:id="mc15a5f6b60" transform="matrix(1,0,0,1,134.901,96.0507)">
+                            <g id="ytick_71" serif:id="ytick_7">
+                                <g id="line2d_331" serif:id="line2d_33">
+                                    <g>
+                                        <path id="mc15a5f6b6013" serif:id="mc15a5f6b60" d="M0,0L2.5,0" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.5px;"/>
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+                        <g id="mc15a5f6b6014" serif:id="mc15a5f6b60" transform="matrix(1,0,0,1,134.901,72.326)">
+                            <g id="ytick_81" serif:id="ytick_8">
+                                <g id="line2d_341" serif:id="line2d_34">
+                                    <g>
+                                        <path id="mc15a5f6b6015" serif:id="mc15a5f6b60" d="M0,0L2.5,0" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.5px;"/>
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+                        <g id="mc15a5f6b6016" serif:id="mc15a5f6b60" transform="matrix(1,0,0,1,134.901,48.6012)">
+                            <g id="ytick_91" serif:id="ytick_9">
+                                <g id="line2d_351" serif:id="line2d_35">
+                                    <g>
+                                        <path id="mc15a5f6b6017" serif:id="mc15a5f6b60" d="M0,0L2.5,0" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.5px;"/>
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+                        <g id="mc15a5f6b6018" serif:id="mc15a5f6b60" transform="matrix(1,0,0,1,134.901,24.8765)">
+                            <g id="ytick_101" serif:id="ytick_10">
+                                <g id="line2d_361" serif:id="line2d_36">
+                                    <g>
+                                        <path id="mc15a5f6b6019" serif:id="mc15a5f6b60" d="M0,0L2.5,0" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.5px;"/>
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+                    </g>
+                    <g id="line2d_371" serif:id="line2d_37">
+                        <clipPath id="_clip37">
+                            <rect x="134.901" y="17.759" width="83.021" height="109.134"/>
+                        </clipPath>
+                        <g clip-path="url(#_clip37)">
+                            <path d="M134.901,72.326L137.19,71.738L139.063,71.047L140.727,70.212L142.184,69.257L143.64,68.038L145.097,66.496L146.553,64.572L148.01,62.224L149.466,59.434L151.131,55.752L153.628,49.586L156.749,41.973L158.413,38.462L159.87,35.84L161.326,33.653L162.783,31.87L164.239,30.442L165.696,29.309L167.36,28.305L169.233,27.461L171.314,26.781L173.81,26.214L176.932,25.751L181.093,25.383L186.711,25.125L195.658,24.961L215.009,24.88L217.922,24.876" style="fill:none;fill-rule:nonzero;stroke:rgb(232,121,43);stroke-opacity:0.35;stroke-width:0.5px;stroke-linecap:square;"/>
+                        </g>
+                    </g>
+                    <g id="line2d_381" serif:id="line2d_38">
+                        <clipPath id="_clip38">
+                            <rect x="134.901" y="17.759" width="83.021" height="109.134"/>
+                        </clipPath>
+                        <g clip-path="url(#_clip38)">
+                            <path d="M134.901,72.326L140.519,72.578L144.056,72.943L146.761,73.444L148.842,74.052L150.506,74.747L151.963,75.57L153.419,76.66L154.668,77.869L155.916,79.398L157.165,81.317L158.413,83.695L159.662,86.587L161.118,90.628L162.991,96.652L166.944,109.75L168.401,113.645L169.649,116.346L170.897,118.473L171.73,119.607L171.938,119.775L217.922,119.775" style="fill:none;fill-rule:nonzero;stroke:rgb(46,117,182);stroke-opacity:0.35;stroke-width:0.5px;stroke-linecap:square;"/>
+                        </g>
+                    </g>
+                    <g id="patch_101" serif:id="patch_10">
+                        <path d="M134.901,126.893L134.901,17.759" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.5px;stroke-linecap:square;"/>
+                    </g>
+                    <g id="patch_112" serif:id="patch_11">
+                        <path d="M134.901,126.893L217.922,126.893" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.5px;stroke-linecap:square;"/>
+                    </g>
+                    <g transform="matrix(1,0,0,1,178.811,11.7386)">
+                        <g id="text_302" serif:id="text_30">
+                            <g>
+                                <text x="-32.72px" y="0px" style="font-family:'Helvetica';font-size:5px;">DRD1 + DRD2 co-expression</text>
+                                <g transform="matrix(5,0,0,5,8.61084,5)">
+                                </g>
+                                <text x="-8.611px" y="5px" style="font-family:'Helvetica';font-size:5px;">(eMSN)</text>
+                            </g>
+                        </g>
+                    </g>
+                    <g id="line2d_391" serif:id="line2d_39">
+                        <clipPath id="_clip39">
+                            <rect x="134.901" y="17.759" width="83.021" height="109.134"/>
+                        </clipPath>
+                        <g clip-path="url(#_clip39)">
+                            <path d="M134.901,72.326L137.814,71.831L140.103,71.235L142.184,70.463L144.056,69.523L145.721,68.446L147.385,67.115L149.258,65.31L151.547,62.76L154.876,59.057L156.332,57.797L157.373,57.151L158.413,56.764L159.245,56.665L160.078,56.762L160.91,57.059L161.95,57.706L162.991,58.634L164.239,60.062L165.904,62.332L170.065,68.172L171.73,70.052L171.938,70.191L191.08,70.027L217.922,69.989" style="fill:none;fill-rule:nonzero;stroke:rgb(126,79,191);stroke-width:1px;stroke-dasharray:3.7,1.6;"/>
+                        </g>
+                    </g>
+                    <g id="line2d_401" serif:id="line2d_40">
+                        <clipPath id="_clip40">
+                            <rect x="134.901" y="17.759" width="83.021" height="109.134"/>
+                        </clipPath>
+                        <g clip-path="url(#_clip40)">
+                            <path d="M134.901,72.326L137.19,71.7L139.271,70.892L141.143,69.904L142.808,68.763L144.472,67.326L146.137,65.561L147.802,63.464L149.882,60.449L154.668,53.295L156.124,51.595L157.373,50.483L158.413,49.836L159.454,49.462L160.494,49.364L161.534,49.537L162.575,49.966L163.615,50.623L164.863,51.663L166.528,53.35L171.73,58.895L171.938,59.018L180.677,58.562L190.248,58.299L204.605,58.156L217.922,58.117" style="fill:none;fill-rule:nonzero;stroke:rgb(126,79,191);stroke-opacity:0.95;stroke-width:1px;stroke-linecap:square;"/>
+                        </g>
+                    </g>
+                    <g id="legend_21" serif:id="legend_2" transform="matrix(1,0,0,1,38.0103,31.145)">
+                        <g transform="matrix(1,0,0,1,141.479,-0.422915)">
+                            <g id="text_312" serif:id="text_31">
+                                <g transform="matrix(4.5,0,0,4.5,38.7554,0)">
+                                </g>
+                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:4.5px;">dMSN (DRD1-only)</text>
+                            </g>
+                        </g>
+                        <g transform="matrix(1,0,0,1,142.982,87.4361)">
+                            <g id="text_322" serif:id="text_32">
+                                <g transform="matrix(4.5,0,0,4.5,37.2524,0)">
+                                </g>
+                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:4.5px;">iMSN (DRD2-only)</text>
+                            </g>
+                        </g>
+                        <g transform="matrix(1,0,0,1,147.48,25.1752)">
+                            <g id="text_332" serif:id="text_33">
+                                <g transform="matrix(4.5,0,0,4.5,32.7546,0)">
+                                </g>
+                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:4.5px;">eMSN (DRD1/2)</text>
+                            </g>
+                        </g>
+                        <g transform="matrix(1,0,0,1,134.226,45.3638)">
+                            <g id="text_333" serif:id="text_33">
+                                <g transform="matrix(4.5,0,0,4.5,46.0085,0)">
+                                </g>
+                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:4.5px;">eMSN ΔAC2 (DRD1/2)</text>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+                <g id="axes_31" serif:id="axes_3">
+                    <g id="patch_121" serif:id="patch_12">
+                        <rect x="236.186" y="17.759" width="83.021" height="109.134" style="fill:white;fill-rule:nonzero;"/>
+                    </g>
+                    <g id="patch_131" serif:id="patch_13">
+                        <clipPath id="_clip41">
+                            <rect x="236.186" y="17.759" width="83.021" height="109.134"/>
+                        </clipPath>
+                        <g clip-path="url(#_clip41)">
+                            <rect x="236.186" y="17.759" width="83.021" height="54.567" style="fill:rgb(232,121,43);fill-opacity:0.08;fill-rule:nonzero;"/>
+                        </g>
+                    </g>
+                    <g id="patch_141" serif:id="patch_14">
+                        <clipPath id="_clip42">
+                            <rect x="236.186" y="17.759" width="83.021" height="109.134"/>
+                        </clipPath>
+                        <g clip-path="url(#_clip42)">
+                            <rect x="236.186" y="72.326" width="83.021" height="54.567" style="fill:rgb(46,117,182);fill-opacity:0.1;fill-rule:nonzero;"/>
+                        </g>
+                    </g>
+                    <g id="line2d_45">
+                        <clipPath id="_clip43">
+                            <rect x="236.186" y="17.759" width="83.021" height="109.134"/>
+                        </clipPath>
+                        <g clip-path="url(#_clip43)">
+                            <path d="M236.186,72.326L319.207,72.326" style="fill:none;fill-rule:nonzero;stroke:rgb(102,102,102);stroke-width:0.5px;stroke-linecap:square;"/>
+                        </g>
+                    </g>
+                    <g id="matplotlib.axis_51" serif:id="matplotlib.axis_5">
+                        <g id="xtick_171" serif:id="xtick_17">
+                            <g id="m48f2a2009e32" serif:id="m48f2a2009e" transform="matrix(1,0,0,1,236.186,126.893)">
+                                <g id="line2d_46">
+                                    <g>
+                                        <path id="m48f2a2009e33" serif:id="m48f2a2009e" d="M0,0L0,-2.5" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.5px;"/>
+                                    </g>
+                                </g>
+                            </g>
+                            <g transform="matrix(1,0,0,1,236.186,134.192)">
+                                <g id="text_352" serif:id="text_35">
+                                    <text x="-1.39px" y="0px" style="font-family:'Helvetica';font-size:5px;">0</text>
+                                </g>
+                            </g>
+                        </g>
+                        <g id="xtick_18">
+                            <g id="m48f2a2009e34" serif:id="m48f2a2009e" transform="matrix(1,0,0,1,248.046,126.893)">
+                                <g id="line2d_47">
+                                    <g>
+                                        <path id="m48f2a2009e35" serif:id="m48f2a2009e" d="M0,0L0,-2.5" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.5px;"/>
+                                    </g>
+                                </g>
+                            </g>
+                            <g transform="matrix(1,0,0,1,242.171,134.192)">
+                                <g id="text_361" serif:id="text_36">
+                                    <g>
+                                        <g>
+                                            <g transform="matrix(1,0,0,1,0,-0.482813)">
+                                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:5px;">1</text>
+                                            </g>
+                                            <g transform="matrix(1,0,0,1,3.18115,-0.482813)">
+                                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:5px;">0</text>
+                                            </g>
+                                            <g transform="matrix(1,0,0,1,6.41016,-2.39688)">
+                                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:3.5px;">−</text>
+                                            </g>
+                                            <g transform="matrix(1,0,0,1,9.34277,-2.39688)">
+                                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:3.5px;">9</text>
+                                            </g>
+                                        </g>
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+                        <g id="xtick_19">
+                            <g id="m48f2a2009e36" serif:id="m48f2a2009e" transform="matrix(1,0,0,1,259.906,126.893)">
+                                <g id="line2d_48">
+                                    <g>
+                                        <path id="m48f2a2009e37" serif:id="m48f2a2009e" d="M0,0L0,-2.5" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.5px;"/>
+                                    </g>
+                                </g>
+                            </g>
+                            <g transform="matrix(1,0,0,1,254.031,134.192)">
+                                <g id="text_371" serif:id="text_37">
+                                    <g>
+                                        <g>
+                                            <g transform="matrix(1,0,0,1,0,-0.482813)">
+                                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:5px;">1</text>
+                                            </g>
+                                            <g transform="matrix(1,0,0,1,3.18115,-0.482813)">
+                                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:5px;">0</text>
+                                            </g>
+                                            <g transform="matrix(1,0,0,1,6.41016,-2.39688)">
+                                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:3.5px;">−</text>
+                                            </g>
+                                            <g transform="matrix(1,0,0,1,9.34277,-2.39688)">
+                                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:3.5px;">8</text>
+                                            </g>
+                                        </g>
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+                        <g id="xtick_20">
+                            <g id="m48f2a2009e38" serif:id="m48f2a2009e" transform="matrix(1,0,0,1,271.766,126.893)">
+                                <g id="line2d_49">
+                                    <g>
+                                        <path id="m48f2a2009e39" serif:id="m48f2a2009e" d="M0,0L0,-2.5" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.5px;"/>
+                                    </g>
+                                </g>
+                            </g>
+                            <g transform="matrix(1,0,0,1,265.891,134.192)">
+                                <g id="text_381" serif:id="text_38">
+                                    <g>
+                                        <g>
+                                            <g transform="matrix(1,0,0,1,0,-0.5375)">
+                                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:5px;">1</text>
+                                            </g>
+                                            <g transform="matrix(1,0,0,1,3.18115,-0.5375)">
+                                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:5px;">0</text>
+                                            </g>
+                                            <g transform="matrix(1,0,0,1,6.41016,-2.45156)">
+                                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:3.5px;">−</text>
+                                            </g>
+                                            <g transform="matrix(1,0,0,1,9.34277,-2.45156)">
+                                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:3.5px;">7</text>
+                                            </g>
+                                        </g>
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+                        <g id="xtick_211" serif:id="xtick_21">
+                            <g id="m48f2a2009e40" serif:id="m48f2a2009e" transform="matrix(1,0,0,1,283.626,126.893)">
+                                <g id="line2d_50">
+                                    <g>
+                                        <path id="m48f2a2009e41" serif:id="m48f2a2009e" d="M0,0L0,-2.5" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.5px;"/>
+                                    </g>
+                                </g>
+                            </g>
+                            <g transform="matrix(1,0,0,1,277.751,134.192)">
+                                <g id="text_391" serif:id="text_39">
+                                    <g>
+                                        <g>
+                                            <g transform="matrix(1,0,0,1,0,-0.482813)">
+                                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:5px;">1</text>
+                                            </g>
+                                            <g transform="matrix(1,0,0,1,3.18115,-0.482813)">
+                                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:5px;">0</text>
+                                            </g>
+                                            <g transform="matrix(1,0,0,1,6.41016,-2.39688)">
+                                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:3.5px;">−</text>
+                                            </g>
+                                            <g transform="matrix(1,0,0,1,9.34277,-2.39688)">
+                                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:3.5px;">6</text>
+                                            </g>
+                                        </g>
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+                        <g id="xtick_22">
+                            <g id="m48f2a2009e42" serif:id="m48f2a2009e" transform="matrix(1,0,0,1,295.486,126.893)">
+                                <g id="line2d_511" serif:id="line2d_51">
+                                    <g>
+                                        <path id="m48f2a2009e43" serif:id="m48f2a2009e" d="M0,0L0,-2.5" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.5px;"/>
+                                    </g>
+                                </g>
+                            </g>
+                            <g transform="matrix(1,0,0,1,289.611,134.192)">
+                                <g id="text_40">
+                                    <g>
+                                        <g>
+                                            <g transform="matrix(1,0,0,1,0,-0.5375)">
+                                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:5px;">1</text>
+                                            </g>
+                                            <g transform="matrix(1,0,0,1,3.18115,-0.5375)">
+                                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:5px;">0</text>
+                                            </g>
+                                            <g transform="matrix(1,0,0,1,6.41016,-2.45156)">
+                                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:3.5px;">−</text>
+                                            </g>
+                                            <g transform="matrix(1,0,0,1,9.34277,-2.45156)">
+                                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:3.5px;">5</text>
+                                            </g>
+                                        </g>
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+                        <g id="xtick_23">
+                            <g id="m48f2a2009e44" serif:id="m48f2a2009e" transform="matrix(1,0,0,1,307.347,126.893)">
+                                <g id="line2d_52">
+                                    <g>
+                                        <path id="m48f2a2009e45" serif:id="m48f2a2009e" d="M0,0L0,-2.5" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.5px;"/>
+                                    </g>
+                                </g>
+                            </g>
+                            <g transform="matrix(1,0,0,1,301.472,134.192)">
+                                <g id="text_411" serif:id="text_41">
+                                    <g>
+                                        <g>
+                                            <g transform="matrix(1,0,0,1,0,-0.5375)">
+                                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:5px;">1</text>
+                                            </g>
+                                            <g transform="matrix(1,0,0,1,3.18115,-0.5375)">
+                                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:5px;">0</text>
+                                            </g>
+                                            <g transform="matrix(1,0,0,1,6.41016,-2.45156)">
+                                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:3.5px;">−</text>
+                                            </g>
+                                            <g transform="matrix(1,0,0,1,9.34277,-2.45156)">
+                                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:3.5px;">4</text>
+                                            </g>
+                                        </g>
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+                        <g id="xtick_24">
+                            <g id="m48f2a2009e46" serif:id="m48f2a2009e" transform="matrix(1,0,0,1,319.207,126.893)">
+                                <g id="line2d_53">
+                                    <g>
+                                        <path id="m48f2a2009e47" serif:id="m48f2a2009e" d="M0,0L0,-2.5" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.5px;"/>
+                                    </g>
+                                </g>
+                            </g>
+                            <g transform="matrix(1,0,0,1,313.332,134.192)">
+                                <g id="text_42">
+                                    <g>
+                                        <g>
+                                            <g transform="matrix(1,0,0,1,0,-0.482813)">
+                                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:5px;">1</text>
+                                            </g>
+                                            <g transform="matrix(1,0,0,1,3.18115,-0.482813)">
+                                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:5px;">0</text>
+                                            </g>
+                                            <g transform="matrix(1,0,0,1,6.41016,-2.39688)">
+                                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:3.5px;">−</text>
+                                            </g>
+                                            <g transform="matrix(1,0,0,1,9.34277,-2.39688)">
+                                                <text x="0px" y="0px" style="font-family:'Helvetica';font-size:3.5px;">3</text>
+                                            </g>
+                                        </g>
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+                        <g transform="matrix(1,0,0,1,277.696,144.551)">
+                            <g id="text_43">
+                                <text x="-24.117px" y="0px" style="font-family:'Helvetica';font-size:7px;">[Dopamine] (M)</text>
+                            </g>
+                        </g>
+                    </g>
+                    <g id="matplotlib.axis_61" serif:id="matplotlib.axis_6">
+                        <g id="mc15a5f6b6020" serif:id="mc15a5f6b60" transform="matrix(1,0,0,1,236.186,119.775)">
+                            <g id="ytick_111" serif:id="ytick_11">
+                                <g id="line2d_54">
+                                    <g>
+                                        <path id="mc15a5f6b6021" serif:id="mc15a5f6b60" d="M0,0L2.5,0" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.5px;"/>
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+                        <g id="mc15a5f6b6022" serif:id="mc15a5f6b60" transform="matrix(1,0,0,1,236.186,96.0507)">
+                            <g id="ytick_121" serif:id="ytick_12">
+                                <g id="line2d_55">
+                                    <g>
+                                        <path id="mc15a5f6b6023" serif:id="mc15a5f6b60" d="M0,0L2.5,0" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.5px;"/>
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+                        <g id="mc15a5f6b6024" serif:id="mc15a5f6b60" transform="matrix(1,0,0,1,236.186,72.326)">
+                            <g id="ytick_131" serif:id="ytick_13">
+                                <g id="line2d_56">
+                                    <g>
+                                        <path id="mc15a5f6b6025" serif:id="mc15a5f6b60" d="M0,0L2.5,0" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.5px;"/>
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+                        <g id="mc15a5f6b6026" serif:id="mc15a5f6b60" transform="matrix(1,0,0,1,236.186,48.6012)">
+                            <g id="ytick_141" serif:id="ytick_14">
+                                <g id="line2d_57">
+                                    <g>
+                                        <path id="mc15a5f6b6027" serif:id="mc15a5f6b60" d="M0,0L2.5,0" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.5px;"/>
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+                        <g id="mc15a5f6b6028" serif:id="mc15a5f6b60" transform="matrix(1,0,0,1,236.186,24.8765)">
+                            <g id="ytick_151" serif:id="ytick_15">
+                                <g id="line2d_58">
+                                    <g>
+                                        <path id="mc15a5f6b6029" serif:id="mc15a5f6b60" d="M0,0L2.5,0" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.5px;"/>
+                                    </g>
+                                </g>
+                            </g>
+                        </g>
+                    </g>
+                    <g id="line2d_59">
+                        <clipPath id="_clip44">
+                            <rect x="236.186" y="17.759" width="83.021" height="109.134"/>
+                        </clipPath>
+                        <g clip-path="url(#_clip44)">
+                            <path d="M236.186,72.326L238.475,71.738L240.348,71.047L242.012,70.212L243.469,69.257L244.925,68.038L246.382,66.496L247.838,64.572L249.295,62.224L250.751,59.434L252.416,55.752L254.913,49.586L258.034,41.973L259.698,38.462L261.155,35.84L262.611,33.653L264.068,31.87L265.524,30.442L266.981,29.309L268.645,28.305L270.518,27.461L272.599,26.781L275.095,26.214L278.217,25.751L282.378,25.383L287.996,25.125L296.943,24.961L316.294,24.88L319.207,24.876" style="fill:none;fill-rule:nonzero;stroke:rgb(232,121,43);stroke-opacity:0.35;stroke-width:0.5px;stroke-linecap:square;"/>
+                        </g>
+                    </g>
+                    <g id="line2d_60">
+                        <clipPath id="_clip45">
+                            <rect x="236.186" y="17.759" width="83.021" height="109.134"/>
+                        </clipPath>
+                        <g clip-path="url(#_clip45)">
+                            <path d="M236.186,72.326L241.804,72.578L245.341,72.943L248.046,73.444L250.127,74.052L251.791,74.747L253.248,75.57L254.704,76.66L255.953,77.869L257.201,79.398L258.45,81.317L259.698,83.695L260.947,86.587L262.403,90.628L264.276,96.652L268.229,109.75L269.686,113.645L270.934,116.346L272.182,118.473L273.015,119.607L273.223,119.775L319.207,119.775" style="fill:none;fill-rule:nonzero;stroke:rgb(46,117,182);stroke-opacity:0.35;stroke-width:0.5px;stroke-linecap:square;"/>
+                        </g>
+                    </g>
+                    <g id="patch_151" serif:id="patch_15">
+                        <path d="M236.186,126.893L236.186,17.759" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.5px;stroke-linecap:square;"/>
+                    </g>
+                    <g id="patch_161" serif:id="patch_16">
+                        <path d="M236.186,126.893L319.207,126.893" style="fill:none;fill-rule:nonzero;stroke:black;stroke-width:0.5px;stroke-linecap:square;"/>
+                    </g>
+                    <g transform="matrix(1,0,0,1,277.456,11.7068)">
+                        <g id="text_44">
+                            <g>
+                                <text x="-44.098px" y="0px" style="font-family:'Helvetica';font-size:5px;">Adenosine (Ado) co-stimulation (10 µM)</text>
+                                <g transform="matrix(5,0,0,5,24.4458,5)">
+                                </g>
+                                <text x="-24.446px" y="5px" style="font-family:'Helvetica';font-size:5px;">(dMSN, iMSN, eMSN)</text>
+                            </g>
+                        </g>
+                    </g>
+                    <g id="line2d_611" serif:id="line2d_61">
+                        <clipPath id="_clip46">
+                            <rect x="236.186" y="17.759" width="83.021" height="109.134"/>
+                        </clipPath>
+                        <g clip-path="url(#_clip46)">
+                            <path d="M236.186,72.326L241.388,72.028L245.133,71.595L248.046,71.039L250.543,70.34L252.832,69.468L255.121,68.339L257.409,66.95L260.114,65.034L267.189,59.853L269.686,58.399L271.974,57.323L274.263,56.479L276.76,55.782L279.673,55.201L283.21,54.733L287.788,54.371L294.238,54.11L304.642,53.944L319.207,53.874" style="fill:none;fill-rule:nonzero;stroke:rgb(232,121,43);stroke-opacity:0.95;stroke-width:1px;stroke-linecap:square;"/>
+                        </g>
+                    </g>
+                    <g id="line2d_62">
+                        <clipPath id="_clip47">
+                            <rect x="236.186" y="17.759" width="83.021" height="109.134"/>
+                        </clipPath>
+                        <g clip-path="url(#_clip47)">
+                            <path d="M236.186,72.326L243.885,72.519L248.254,72.83L251.375,73.255L253.872,73.797L256.161,74.519L258.242,75.416L260.322,76.573L262.403,77.989L265.316,80.281L268.853,83.061L272.182,83.068L319.207,83.068" style="fill:none;fill-rule:nonzero;stroke:rgb(46,117,182);stroke-opacity:0.95;stroke-width:1px;stroke-linecap:square;"/>
+                        </g>
+                    </g>
+                    <g id="line2d_63">
+                        <clipPath id="_clip48">
+                            <rect x="236.186" y="17.759" width="83.021" height="109.134"/>
+                        </clipPath>
+                        <g clip-path="url(#_clip48)">
+                            <path d="M236.186,72.326L239.723,71.91L242.636,71.351L245.133,70.64L247.214,69.83L249.295,68.779L251.375,67.464L253.664,65.729L257.617,62.354L259.906,60.557L261.571,59.514L263.027,58.858L264.276,58.513L265.524,58.375L266.981,58.46L268.437,58.773L269.061,58.846L271.766,58.251L275.095,57.775L279.465,57.393L285.707,57.088L295.07,56.877L311.716,56.762L319.207,56.745" style="fill:none;fill-rule:nonzero;stroke:rgb(126,79,191);stroke-opacity:0.95;stroke-width:1px;stroke-linecap:square;"/>
+                        </g>
+                    </g>
+                    <g id="line2d_64">
+                        <clipPath id="_clip49">
+                            <rect x="236.186" y="17.759" width="83.021" height="109.134"/>
+                        </clipPath>
+                        <g clip-path="url(#_clip49)">
+                            <path d="M236.186,72.326L241.804,72.047L245.757,71.646L249.087,71.088L252.208,70.332L256.161,69.109L259.49,68.155L261.363,67.852L263.027,67.824L264.484,68.022L265.94,68.431L267.605,69.121L269.061,69.745L275.095,69.513L285.707,69.36L309.427,69.288L319.207,69.283" style="fill:none;fill-rule:nonzero;stroke:rgb(126,79,191);stroke-width:1px;stroke-dasharray:3.7,1.6;"/>
+                        </g>
+                    </g>
+                    <g transform="matrix(1,0,0,1,280.774,29.7039)">
+                        <g id="text_313" serif:id="text_31">
+                            <g transform="matrix(4.5,0,0,4.5,38.7554,0)">
+                            </g>
+                            <text x="0px" y="0px" style="font-family:'Helvetica';font-size:4.5px;">dMSN (DRD1-only)</text>
+                        </g>
+                    </g>
+                    <g transform="matrix(1,0,0,1,293.995,52.4421)">
+                        <g id="text_314" serif:id="text_31">
+                            <g transform="matrix(4.5,0,0,4.5,25.3916,0)">
+                            </g>
+                            <text x="0px" y="0px" style="font-family:'Helvetica';font-size:4.5px;">dMSN + <tspan x="17.385px 20.386px " y="0px 0px ">Ad</tspan>o</text>
+                        </g>
+                    </g>
+                    <g transform="matrix(1,0,0,1,293.995,61.6821)">
+                        <g id="text_315" serif:id="text_31">
+                            <g transform="matrix(4.5,0,0,4.5,25.3916,0)">
+                            </g>
+                            <text x="0px" y="0px" style="font-family:'Helvetica';font-size:4.5px;">eMSN + <tspan x="17.385px 20.386px " y="0px 0px ">Ad</tspan>o</text>
+                        </g>
+                    </g>
+                    <g transform="matrix(1,0,0,1,280.741,76.5089)">
+                        <g id="text_316" serif:id="text_31">
+                            <g transform="matrix(4.5,0,0,4.5,38.6455,0)">
+                            </g>
+                            <text x="0px" y="0px" style="font-family:'Helvetica';font-size:4.5px;">eMSN ΔAC2 + <tspan x="30.639px 33.64px " y="0px 0px ">Ad</tspan>o</text>
+                        </g>
+                    </g>
+                    <g transform="matrix(1,0,0,1,282.277,118.581)">
+                        <g id="text_323" serif:id="text_32">
+                            <g transform="matrix(4.5,0,0,4.5,37.2524,0)">
+                            </g>
+                            <text x="0px" y="0px" style="font-family:'Helvetica';font-size:4.5px;">iMSN (DRD2-only)</text>
+                        </g>
+                    </g>
+                    <g transform="matrix(1,0,0,1,295.498,89.1812)">
+                        <g id="text_324" serif:id="text_32">
+                            <g transform="matrix(4.5,0,0,4.5,23.8887,0)">
+                            </g>
+                            <text x="0px" y="0px" style="font-family:'Helvetica';font-size:4.5px;">iMSN + <tspan x="15.882px 18.883px " y="0px 0px ">Ad</tspan>o</text>
+                        </g>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+    <g transform="matrix(1,0,0,1,985.102,112.961)">
+        <g transform="matrix(58.3333,0,0,58.3333,207.05,1094.33)">
+        </g>
+        <text x="164.923px" y="1094.33px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:58.333px;">C</text>
+    </g>
+    <g transform="matrix(1,0,0,1,2048.1,112.755)">
+        <g transform="matrix(58.3333,0,0,58.3333,207.05,1094.33)">
+        </g>
+        <text x="164.923px" y="1094.33px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:58.333px;">D</text>
+    </g>
+    <g transform="matrix(1,0,0,1,2902.1,112.755)">
+        <g transform="matrix(58.3333,0,0,58.3333,203.831,1094.33)">
+        </g>
+        <text x="164.923px" y="1094.33px" style="font-family:'ArialMT', 'Arial', sans-serif;font-size:58.333px;">E</text>
+    </g>
+</svg>

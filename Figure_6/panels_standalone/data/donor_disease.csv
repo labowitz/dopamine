@@ -1,0 +1,21 @@
+study,donor_id,disease,n_cells
+Phan,LR_RM.1034.F.W.23,normal,14812
+Phan,LR_RM.1252.M.W.40,opiate dependence,10504
+Phan,LR_RM.1262.M.W.41,opiate dependence,9654
+Phan,LR_RM.13114.F.B.54,normal,6339
+Phan,LR_RM.13151.F.W.55,normal,2883
+Phan,LR_RM.13281.F.W.54,opiate dependence,6750
+Phan,LR_RM.13291.M.B.37,normal,3445
+Phan,LR_RM.1366.F.W.35,opiate dependence,7941
+Phan,LR_RM.1488.M.B.39,normal,14540
+Phan,LR_RM.1572.F.W.35,opiate dependence,12200
+Phan,LR_RM.1670.M.W.42,opiate dependence,7350
+Phan,LR_RM.612.M.W.60,normal,2430
+Tran,donor1,normal,2055
+Tran,donor2,normal,1773
+Tran,donor3,normal,681
+Tran,donor4,normal,4108
+Tran,donor5,normal,2626
+Tran,donor6,normal,4425
+Tran,donor7,normal,4256
+Tran,donor8,normal,647

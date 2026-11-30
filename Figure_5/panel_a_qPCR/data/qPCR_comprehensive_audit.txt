@@ -1,0 +1,406 @@
+================================================================================
+COMPREHENSIVE qPCR AUDIT — ALL RUNS
+Generated: 2026-04-17
+================================================================================
+
+────────────────────────────────────────────────────────────────────────────────
+  Run1 (2026-04-06)  —  cDNA dilution: 2×
+────────────────────────────────────────────────────────────────────────────────
+
+  GAPDH CHECK (row E):
+    col  2 (WT (siNT)                ): Cq = 13.06
+    col  3 (siGNAS 33nM              ): Cq = 12.21
+    col  4 (siGNAS 1nM               ): Cq = 12.73
+    col  5 (siAC6 pool               ): Cq = 12.61
+    col  6 (siAC7 pool               ): Cq = 9.18
+    col  7 (siAC9 pool r1            ): Cq = 17.31 ⚠️ HIGH (possible failed TX / low cells)
+    col  8 (siAC9 pool r2            ): Cq = 12.99
+    col  9 (Triple                   ): Cq = 12.69
+    col 10 (siAC7 oligo#1            ): Cq = 12.48
+    col 11 (siAC7 oligo#2            ): Cq = 12.31
+    Normal range: 9.18 - 13.06, mean=12.25
+
+  FOLD CHANGES (vs WT col 2):
+    Sample                           GAPDH      AC6      AC7      AC9     GNAS
+    --------------------------------------------------------------------------------
+    WT (siNT)                        13.06   1.000   1.000   1.000   1.000
+    siGNAS 33nM                      12.21   0.961   1.023   0.681   0.026
+    siGNAS 1nM                       12.73   1.182   0.900   1.194   0.049
+    siAC6 pool                       12.61   0.249   0.817   0.903   0.934
+    siAC7 pool                        9.18   0.115   0.081   0.113   0.086
+    siAC9 pool r1                    17.31   0.615   0.098   1.827   0.995  [HIGH_GAPDH]
+    siAC9 pool r2                    12.99   1.212   1.434   1.321   1.164
+    Triple                           12.69   1.227   1.673   0.165   1.290
+    siAC7 oligo#1                    12.48   0.496   0.313   0.101   1.263
+    siAC7 oligo#2                    12.31   0.490   0.411   0.083   1.089
+
+────────────────────────────────────────────────────────────────────────────────
+  Run2 (2026-04-07)  —  cDNA dilution: 5×
+────────────────────────────────────────────────────────────────────────────────
+
+  GAPDH CHECK (row G):
+    col  2 (WT (siNT)                ): Cq = 13.69
+    col  3 (siGNAS 33nM              ): Cq = 13.39
+    col  4 (siGNAS 1nM               ): Cq = 13.71
+    col  5 (siAC6 pool               ): Cq = 13.73
+    col  6 (siAC7 pool               ): Cq = 14.14
+    col  7 (siAC9 pool               ): Cq = 18.43 ⚠️ HIGH (possible failed TX / low cells)
+    col  8 (siAC7 oligo#1            ): Cq = 14.07
+    col  9 (siAC7 oligo#2            ): Cq = 14.14
+    col 10 (Triple                   ): Cq = 15.24
+    col 11 (siAC7 pool r2            ): Cq = 14.26
+    Normal range: 13.39 - 15.24, mean=14.04
+
+  FOLD CHANGES (vs WT col 2):
+    Sample                           GAPDH      AC6      AC7      AC9     GNAS
+    --------------------------------------------------------------------------------
+    WT (siNT)                        13.69   1.000   1.000   1.000   1.000
+    siGNAS 33nM                      13.39   1.113   0.612   0.840   0.045
+    siGNAS 1nM                       13.71   1.400   1.267   0.901   0.033
+    siAC6 pool                       13.73   0.572   1.319   1.245   1.628
+    siAC7 pool                       14.14   1.910   1.439   1.406   1.906
+    siAC9 pool                       18.43   3.011**   1.109   1.119   1.348  [HIGH_GAPDH]
+    siAC7 oligo#1                    14.07   1.691   1.267   1.570   0.890
+    siAC7 oligo#2                    14.14   2.848*   2.207*   0.190   2.549*
+    Triple                           15.24   3.430**   1.994   0.262   2.247*
+    siAC7 pool r2                    14.26   2.181*   1.540   0.144   1.611
+
+────────────────────────────────────────────────────────────────────────────────
+  Run4 (2026-04-14)  —  cDNA dilution: 5×
+────────────────────────────────────────────────────────────────────────────────
+
+  GAPDH CHECK (row E):
+    col  1 (WT (siNT)                ): Cq = 15.11
+    col  2 (siGNAS 0.05µl            ): Cq = 15.27
+    col  3 (siAC6 pool               ): Cq = 16.40 ⚠️ ELEVATED
+    col  4 (siAC7 oligo#1            ): Cq = 15.27
+    col  5 (siAC7 oligo#2            ): Cq = 17.01 ⚠️ HIGH (possible failed TX / low cells)
+    col  6 (siAC7 pool 0.5×          ): Cq = 15.64
+    col  7 (siAC7 pool full          ): Cq = 15.02
+    col  8 (siAC9 pool               ): Cq = 15.18
+    col  9 (siAC6+7                  ): Cq = 14.08
+    col 10 (siAC6+9                  ): Cq = 14.10
+    col 11 (siAC7+9                  ): Cq = 19.06 ⚠️ HIGH (possible failed TX / low cells)
+    col 12 (Triple                   ): Cq = 16.21 ⚠️ ELEVATED
+    Normal range: 14.08 - 16.40, mean=15.23
+
+  FOLD CHANGES (vs WT col 1):
+    Sample                           GAPDH      AC6      AC7      AC9     GNAS
+    --------------------------------------------------------------------------------
+    WT (siNT)                        15.11   1.000   1.000   1.000   1.000
+    siGNAS 0.05µl                    15.27   0.703   0.867   2.041*   0.055
+    siAC6 pool                       16.40   0.222   0.732   2.496*   0.940
+    siAC7 oligo#1                    15.27   0.748   0.277   1.943   0.981
+    siAC7 oligo#2                    17.01   1.522   0.472   4.071**   1.050  [HIGH_GAPDH]
+    siAC7 pool 0.5×                  15.64   0.702   0.310   2.577*   0.925
+    siAC7 pool full                  15.02   1.170   0.425   3.672**   0.923
+    siAC9 pool                       15.18   0.629   0.761   0.309   1.049
+    siAC6+7                          14.08   0.232   0.409   2.498*   0.907
+    siAC6+9                          14.10   0.261   1.201   0.281   1.084
+    siAC7+9                          19.06   0.619   0.378   0.851   1.110  [HIGH_GAPDH]
+    Triple                           16.21   0.221   0.318   0.275   1.157
+
+────────────────────────────────────────────────────────────────────────────────
+  Run5 (2026-04-17)  —  cDNA dilution: 5×
+────────────────────────────────────────────────────────────────────────────────
+
+  GAPDH CHECK (row E):
+    col  1 (WT (siNT)                ): Cq = 13.75
+    col  2 (siGNAS 0.01µl r1         ): Cq = 14.02
+    col  3 (siGNAS 0.01µl r2         ): Cq = 14.53
+    col  4 (siAC7 pool r1            ): Cq = 14.24
+    col  5 (siAC7 pool r2            ): Cq = 14.43
+    col  6 (siAC9 pool               ): Cq = 14.03
+    col  7 (siAC6+7                  ): Cq = 14.10
+    col  8 (siAC6+9                  ): Cq = 14.40
+    col  9 (siAC7+9 r1               ): Cq = 14.37
+    col 10 (siAC7+9 r2               ): Cq = 15.06
+    Normal range: 13.75 - 15.06, mean=14.29
+
+  FOLD CHANGES (vs WT col 1):
+    Sample                           GAPDH      AC6      AC7      AC9     GNAS
+    --------------------------------------------------------------------------------
+    WT (siNT)                        13.75   1.000   1.000   1.000   1.000
+    siGNAS 0.01µl r1                 14.02   2.193*   1.923   1.838   0.184
+    siGNAS 0.01µl r2                 14.53   3.104**   2.022*   2.215*   0.238
+    siAC7 pool r1                    14.24   1.387   0.328   1.404   2.034*
+    siAC7 pool r2                    14.43   1.777   0.526   2.370*   1.942
+    siAC9 pool                       14.03   1.120   2.259*   0.200   1.665
+    siAC6+7                          14.10   0.600   0.827   2.402*   2.396*
+    siAC6+9                          14.40   0.676   2.163*   0.314   2.191*
+    siAC7+9 r1                       14.37   1.451   0.633   0.152   2.100*
+    siAC7+9 r2                       15.06   1.511   0.341   0.224   2.117*
+
+================================================================================
+PER-WELL DISPOSITION: KEEP / DISCARD / FLAG
+================================================================================
+
+Run 1 (2026-04-06, 2× dilution):
+  col  2 WT (siNT)                : KEEP                           — WT reference
+  col  3 siGNAS 33nM              : KEEP                           — siGNAS 33nM — strong KD
+  col  4 siGNAS 1nM               : KEEP                           — siGNAS 1nM — strong KD
+  col  5 siAC6 pool               : KEEP                           — siAC6 pool — good KD
+  col  6 siAC7 pool               : DISCARD                        — siAC7 pool — GAPDH artifact (elevated), unreliable normalization
+  col  7 siAC9 pool r1            : KEEP                           — siAC9 pool r1 — good KD
+  col  8 siAC9 pool r2            : DISCARD                        — siAC9 pool r2 — failed transfection (previously excluded)
+  col  9 Triple                   : KEEP for AC6/GNAS only         — Triple — AC7/AC9 from Run 1 unreliable (primer issues)
+  col 10 siAC7 oligo#1            : KEEP for AC6/GNAS only         — siAC7 oligo#1 — AC7/AC9 readout unreliable (see below)
+  col 11 siAC7 oligo#2            : KEEP for AC6/GNAS only         — siAC7 oligo#2 — AC7/AC9 readout unreliable (see below)
+
+  *** Run 1 ADCY7/ADCY9 ISSUE ***
+  siAC7#1 (col 10): AC9 FC=0.10, AC7 FC=0.31 — both appear 'knocked down'
+  siAC7#2 (col 11): AC9 FC=0.08, AC7 FC=0.41 — both appear 'knocked down'
+  GAPDH for #1=12.48, #2=12.31 vs WT=13.06 (lower = MORE template)
+  Yet all target genes have HIGHER Cq → suggests global template quality issue
+  DECISION: Exclude ADCY7 and ADCY9 readouts from ALL Run 1 siAC7 samples
+
+Run 2 (2026-04-07, 5× dilution):
+  col  2 WT (siNT)                : KEEP                           — WT reference
+  col  3 siGNAS 33nM              : KEEP                           — siGNAS 33nM — strong KD
+  col  4 siGNAS 1nM               : KEEP                           — siGNAS 1nM — strong KD
+  col  5 siAC6 pool               : KEEP                           — siAC6 pool — good KD
+  col  6 siAC7 pool               : KEEP for AC6/GNAS only         — siAC7 pool — AC7 FC=1.44 (no KD). AC7/AC9 unreliable
+  col  7 siAC9 pool               : KEEP                           — siAC9 pool — good KD
+  col  8 siAC7 oligo#1            : KEEP for AC6/GNAS only         — siAC7 oligo#1 — AC7 FC=1.27 (no KD). AC7/AC9 unreliable
+  col  9 siAC7 oligo#2            : KEEP for AC6/GNAS only         — siAC7 oligo#2 — AC9=0.19, AC7=2.21 — aberrant. AC7/AC9 unreliable
+  col 10 Triple                   : DISCARD                        — Triple — extreme values, previously excluded
+  col 11 siAC7 pool r2            : KEEP for AC6/GNAS only         — siAC7 pool r2 — AC7 FC=1.54 (no KD). AC7/AC9 unreliable
+
+  *** Run 2 ADCY7/ADCY9 ISSUE ***
+  AC7 KD failed in this passage (same as Run 1). FC ranges 1.27-2.21.
+  AC9 values in siAC7 samples are erratic (0.14-1.57).
+  Run 2 used different AC7 primer rows (B=orig, C=p2, D=p3) — row B used here.
+  DECISION: Exclude ADCY7 and ADCY9 readouts from ALL Run 2 samples.
+
+Run 4 (2026-04-14, 5× dilution):
+  col  1 WT (siNT)                : KEEP                           — GAPDH=15.11
+  col  2 siGNAS 0.05µl            : KEEP                           — GAPDH=15.27
+  col  3 siAC6 pool               : KEEP                           — GAPDH=16.40
+  col  4 siAC7 oligo#1            : KEEP                           — GAPDH=15.27
+  col  5 siAC7 oligo#2            : FLAG                           — GAPDH=17.01 — elevated but usable
+  col  6 siAC7 pool 0.5×          : KEEP                           — GAPDH=15.64
+  col  7 siAC7 pool full          : KEEP                           — GAPDH=15.02
+  col  8 siAC9 pool               : KEEP                           — GAPDH=15.18
+  col  9 siAC6+7                  : KEEP                           — GAPDH=14.08
+  col 10 siAC6+9                  : KEEP                           — GAPDH=14.10
+  col 11 siAC7+9                  : DISCARD                        — GAPDH=19.06 — failed transfection
+  col 12 Triple                   : KEEP                           — GAPDH=16.21
+
+Run 5 (2026-04-17, 5× dilution):
+  col  1 WT (siNT)                : KEEP                           — GAPDH=13.75
+  col  2 siGNAS 0.01µl r1         : KEEP                           — GAPDH=14.02
+  col  3 siGNAS 0.01µl r2         : KEEP                           — GAPDH=14.53
+  col  4 siAC7 pool r1            : KEEP                           — GAPDH=14.24
+  col  5 siAC7 pool r2            : KEEP                           — GAPDH=14.43
+  col  6 siAC9 pool               : KEEP                           — GAPDH=14.03
+  col  7 siAC6+7                  : KEEP                           — GAPDH=14.10
+  col  8 siAC6+9                  : KEEP                           — GAPDH=14.40
+  col  9 siAC7+9 r1               : KEEP                           — GAPDH=14.37
+  col 10 siAC7+9 r2               : KEEP                           — GAPDH=15.06
+
+  *** Run 5 GNAS ANOMALY ***
+  GNAS FC=1.67-2.40 in ALL KD samples. Not seen in Runs 1/4.
+  Likely WT well-specific (lower GNAS baseline this passage) or TX reagent effect.
+  Does NOT affect AC KD interpretation (GAPDH-normalized within sample).
+
+================================================================================
+USABLE DATA TALLY (after exclusions)
+================================================================================
+
+Rules applied:
+  1. ADCY7 and ADCY9: Use Runs 4+5 only (Runs 1-2 had passage-specific AC7 failure + primer issues)
+  2. ADCY6 and GNAS: Use all 4 runs (Runs 1, 2, 4, 5)
+  3. Run 3 excluded entirely (AC6/AC9 expression ratio flip)
+  4. Individual well exclusions: Run1 col6,8; Run2 col10; Run4 col11
+  5. WT = siNT (RNAiMax without oligos, same transfection conditions)
+
+Condition    Gene      n  Mean FC    %KD     SD            Range             Runs
+--------------------------------------------------------------------------------
+  siGNAS       AC6       7    1.522         0.778        0.70-3.10 Run1,Run2,Run4,Run5  
+  siGNAS       AC7       3    1.604         0.523        0.87-2.02        Run4,Run5  
+  siGNAS       AC9       3    2.031         0.154        1.84-2.21        Run4,Run5  
+  siGNAS       GNAS      7    0.090    91%  0.078        0.03-0.24 Run1,Run2,Run4,Run5  ←TARGET
+
+  siAC6        AC6       3    0.347    65%  0.159        0.22-0.57   Run1,Run2,Run4  ←TARGET
+  siAC6        AC7       1    0.732         0.000             0.73             Run4  
+  siAC6        AC9       1    2.496         0.000             2.50             Run4  
+  siAC6        GNAS      3    1.167         0.326        0.93-1.63   Run1,Run2,Run4  
+
+  siAC7        AC6      12    1.410         0.696        0.49-2.85 Run1,Run2,Run4,Run5  
+  siAC7        AC7       6    0.390    61%  0.091        0.28-0.53        Run4,Run5  ←TARGET
+  siAC7        AC9       6    2.673         0.930        1.40-4.07        Run4,Run5  
+  siAC7        GNAS     12    1.430         0.535        0.89-2.55 Run1,Run2,Run4,Run5  
+
+  siAC9        AC6       4    1.344         0.984        0.61-3.01 Run1,Run2,Run4,Run5  
+  siAC9        AC7       2    1.510         0.749        0.76-2.26        Run4,Run5  
+  siAC9        AC9       2    0.254    75%  0.054        0.20-0.31        Run4,Run5  ←TARGET
+  siAC9        GNAS      4    1.264         0.268        0.99-1.67 Run1,Run2,Run4,Run5  
+
+  siAC6+7      AC6       2    0.416    58%  0.184        0.23-0.60        Run4,Run5  ←TARGET
+  siAC6+7      AC7       2    0.618    38%  0.209        0.41-0.83        Run4,Run5  ←TARGET
+  siAC6+7      AC9       2    2.450         0.048        2.40-2.50        Run4,Run5  
+  siAC6+7      GNAS      2    1.652         0.745        0.91-2.40        Run4,Run5  
+
+  siAC6+9      AC6       2    0.468    53%  0.207        0.26-0.68        Run4,Run5  ←TARGET
+  siAC6+9      AC7       2    1.682         0.481        1.20-2.16        Run4,Run5  
+  siAC6+9      AC9       2    0.297    70%  0.017        0.28-0.31        Run4,Run5  ←TARGET
+  siAC6+9      GNAS      2    1.637         0.554        1.08-2.19        Run4,Run5  
+
+  siAC7+9      AC6       2    1.481         0.030        1.45-1.51             Run5  
+  siAC7+9      AC7       2    0.487    51%  0.146        0.34-0.63             Run5  ←TARGET
+  siAC7+9      AC9       2    0.188    81%  0.036        0.15-0.22             Run5  ←TARGET
+  siAC7+9      GNAS      2    2.109         0.009        2.10-2.12             Run5  
+
+  Triple       AC6       2    0.724    28%  0.503        0.22-1.23        Run1,Run4  ←TARGET
+  Triple       AC7       1    0.318    68%  0.000             0.32             Run4  ←TARGET
+  Triple       AC9       1    0.275    73%  0.000             0.27             Run4  ←TARGET
+  Triple       GNAS      2    1.223         0.066        1.16-1.29        Run1,Run4  
+
+================================================================================
+VARIANCE ANALYSIS — ON-TARGET KDs
+================================================================================
+
+  siGNAS → GNAS:
+    n=7, mean=0.090, SD=0.078, CV=87%
+    Range: 0.026 - 0.238 (spread = 0.213)
+      Run1 siGNAS 33nM                   : FC=0.026
+      Run1 siGNAS 1nM                    : FC=0.049
+      Run2 siGNAS 33nM                   : FC=0.045
+      Run2 siGNAS 1nM                    : FC=0.033
+      Run4 siGNAS 0.05µl                 : FC=0.055
+      Run5 siGNAS 0.01µl r1              : FC=0.184
+      Run5 siGNAS 0.01µl r2              : FC=0.238
+
+  siAC6 → AC6:
+    n=3, mean=0.347, SD=0.159, CV=46%
+    Range: 0.222 - 0.572 (spread = 0.350)
+      Run1 siAC6 pool                    : FC=0.249
+      Run2 siAC6 pool                    : FC=0.572
+      Run4 siAC6 pool                    : FC=0.222
+
+  siAC7 → AC7:
+    n=6, mean=0.390, SD=0.091, CV=23%
+    Range: 0.277 - 0.526 (spread = 0.250)
+      Run4 siAC7 oligo#1                 : FC=0.277
+      Run4 siAC7 oligo#2                 : FC=0.472
+      Run4 siAC7 pool 0.5×               : FC=0.310
+      Run4 siAC7 pool full               : FC=0.425
+      Run5 siAC7 pool r1                 : FC=0.328
+      Run5 siAC7 pool r2                 : FC=0.526
+
+  siAC9 → AC9:
+    n=2, mean=0.254, SD=0.054, CV=21%
+    Range: 0.200 - 0.309 (spread = 0.109)
+      Run4 siAC9 pool                    : FC=0.309
+      Run5 siAC9 pool                    : FC=0.200
+
+  siAC6+7 → AC6:
+    n=2, mean=0.416, SD=0.184, CV=44%
+    Range: 0.232 - 0.600 (spread = 0.368)
+      Run4 siAC6+7                       : FC=0.232
+      Run5 siAC6+7                       : FC=0.600
+
+  siAC6+7 → AC7:
+    n=2, mean=0.618, SD=0.209, CV=34%
+    Range: 0.409 - 0.827 (spread = 0.418)
+      Run4 siAC6+7                       : FC=0.409
+      Run5 siAC6+7                       : FC=0.827
+
+  siAC6+9 → AC6:
+    n=2, mean=0.468, SD=0.207, CV=44%
+    Range: 0.261 - 0.676 (spread = 0.414)
+      Run4 siAC6+9                       : FC=0.261
+      Run5 siAC6+9                       : FC=0.676
+
+  siAC6+9 → AC9:
+    n=2, mean=0.297, SD=0.017, CV=6%
+    Range: 0.281 - 0.314 (spread = 0.033)
+      Run4 siAC6+9                       : FC=0.281
+      Run5 siAC6+9                       : FC=0.314
+
+  siAC7+9 → AC7:
+    n=2, mean=0.487, SD=0.146, CV=30%
+    Range: 0.341 - 0.633 (spread = 0.292)
+      Run5 siAC7+9 r1                    : FC=0.633
+      Run5 siAC7+9 r2                    : FC=0.341
+
+  siAC7+9 → AC9:
+    n=2, mean=0.188, SD=0.036, CV=19%
+    Range: 0.152 - 0.224 (spread = 0.072)
+      Run5 siAC7+9 r1                    : FC=0.152
+      Run5 siAC7+9 r2                    : FC=0.224
+
+  Triple → AC6:
+    n=2, mean=0.724, SD=0.503, CV=69%
+    Range: 0.221 - 1.227 (spread = 1.006)
+      Run1 Triple                        : FC=1.227
+      Run4 Triple                        : FC=0.221
+
+================================================================================
+RECOMMENDED PLATE LAYOUT — RUN 6 (12-well plate)
+================================================================================
+
+Goal: Bring every (condition × gene) to n≥3.
+WT = siNT (RNAiMax only, no oligos)
+
+Current gaps:
+  siAC6 × AC7: n=1, need +2
+  siAC6 × AC9: n=1, need +2
+  siAC9 × AC7: n=2, need +1
+  siAC9 × AC9: n=2, need +1
+  siAC6+7 × AC6: n=2, need +1
+  siAC6+7 × AC7: n=2, need +1
+  siAC6+7 × AC9: n=2, need +1
+  siAC6+7 × GNAS: n=2, need +1
+  siAC6+9 × AC6: n=2, need +1
+  siAC6+9 × AC7: n=2, need +1
+  siAC6+9 × AC9: n=2, need +1
+  siAC6+9 × GNAS: n=2, need +1
+  siAC7+9 × AC6: n=2, need +1
+  siAC7+9 × AC7: n=2, need +1
+  siAC7+9 × AC9: n=2, need +1
+  siAC7+9 × GNAS: n=2, need +1
+  Triple × AC6: n=2, need +1
+  Triple × AC7: n=1, need +2
+  Triple × AC9: n=1, need +2
+  Triple × GNAS: n=2, need +1
+
+Wells needed (each well covers all 4 genes in one qPCR column):
+
+  Condition     Reps needed Reason
+  -----------------------------------------------------------------
+  siAC6               2 well(s)   min is AC7 at n=1
+  Triple              2 well(s)   min is AC7 at n=1
+  siAC9               1 well(s)   min is AC7 at n=2
+  siAC6+7             1 well(s)   min is AC6 at n=2
+  siAC6+9             1 well(s)   min is AC6 at n=2
+  siAC7+9             1 well(s)   min is AC6 at n=2
+
+  Total KD wells: 8
+  + 1 WT (siNT)
+  = 9 wells needed
+  Remaining: 3 spare wells in a 12-well plate
+
+  SUGGESTED USE OF 3 SPARE WELL(S):
+    Options (pick 3):
+    a) siAC7 pool      — tighten 47-72% KD spread (CV high)
+    b) siAC6 rep 3     — would give n=4 for the most important single KD
+    c) Triple rep 3    — resolve the 0.22 vs 1.23 AC6 contradiction
+    d) siAC9           — extra cross-reg data point
+
+  RECOMMENDED 12-WELL LAYOUT:
+    Well  1: WT (siNT)                 — Reference
+    Well  2: siAC6 pool rep 1          — Priority 1: n=1→3 for AC7/AC9
+    Well  3: siAC6 pool rep 2          — Priority 1
+    Well  4: Triple rep 1              — Priority 1: contradictory AC6, n=1 for AC7/AC9
+    Well  5: Triple rep 2              — Priority 1
+    Well  6: siAC9 pool                — Priority 2: cross-reg + on-target n=2→3
+    Well  7: siAC6+7                   — Priority 2: all n=2→3
+    Well  8: siAC6+9                   — Priority 2: all n=2→3
+    Well  9: siAC7+9                   — Priority 2: Run 5-only → cross-run validation
+    Well 10: Triple rep 3              — Spare: resolve AC6 0.22 vs 1.23
+    Well 11: siAC7 pool                — Spare: tighten KD spread
+    Well 12: siAC6 pool rep 3          — Spare: extra for dominant isoform
+
+  After this run, ALL conditions will have n≥3 for every gene.
+  Triple will have n≥4 for AC6 (to resolve current contradiction).

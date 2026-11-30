@@ -1,0 +1,22 @@
+gene,category,in_annotation,mean_cpm,min_cpm,max_cpm,total_reads,n_detected,n_libraries,detected
+DRD1,Dopamine receptors,True,0.0,0.0,0.0,0,0,3,False
+DRD5,Dopamine receptors,True,0.0,0.0,0.0,0,0,3,False
+DRD2,Dopamine receptors,True,0.0,0.0,0.0,0,0,3,False
+DRD3,Dopamine receptors,True,0.04110375520911127,0.0,0.1233112656273338,1,1,3,False
+DRD4,Dopamine receptors,True,0.0,0.0,0.0,0,0,3,False
+GNAS,G$\alpha_{s/olf}$,True,906.3187936369003,694.2424254818893,1149.9594005158526,15376,3,3,True
+GNAL,G$\alpha_{s/olf}$,True,0.0,0.0,0.0,0,0,3,False
+GNAI1,G$\alpha_{i}$ / G$\alpha_{o}$,True,17.571624148996907,5.918940750112022,27.651696501003745,277,3,3,True
+GNAI2,G$\alpha_{i}$ / G$\alpha_{o}$,True,588.5489203866209,565.7811659957149,633.6965940588684,10626,3,3,True
+GNAI3,G$\alpha_{i}$ / G$\alpha_{o}$,True,15.95528797349956,9.001722390795369,19.611132270215425,261,3,3,True
+GNAO1,G$\alpha_{i}$ / G$\alpha_{o}$,True,0.512704029863733,0.3922226454043084,0.6526443816775553,9,3,3,True
+ADCY1,Adenylyl cyclase,True,0.0,0.0,0.0,0,0,3,False
+ADCY2,Adenylyl cyclase,True,0.0,0.0,0.0,0,0,3,False
+ADCY3,Adenylyl cyclase,True,0.08220751041822254,0.0,0.2466225312546676,2,1,3,False
+ADCY4,Adenylyl cyclase,True,0.0,0.0,0.0,0,0,3,False
+ADCY5,Adenylyl cyclase,True,0.0,0.0,0.0,0,0,3,False
+ADCY6,Adenylyl cyclase,True,16.912457695490804,10.851391375205374,20.66707208645592,281,3,3,True
+ADCY7,Adenylyl cyclase,True,0.9817584380166487,0.5883339681064628,1.7403850178068143,16,3,3,True
+ADCY8,Adenylyl cyclase,True,0.0,0.0,0.0,0,0,3,False
+ADCY9,Adenylyl cyclase,True,11.289170279831309,8.049280707356516,13.070994156497385,208,3,3,True
+ADCY10,Adenylyl cyclase,True,0.04110375520911127,0.0,0.1233112656273338,1,1,3,False

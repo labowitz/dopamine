@@ -1,0 +1,333 @@
+{
+  "DRD1": {
+    "coupling": "Gs",
+    "n_bins": 5,
+    "dates": [
+      "20260206",
+      "20260207",
+      "20260209",
+      "20260210"
+    ],
+    "r_squared": 0.981288,
+    "chi2": 24.5685,
+    "reduced_chi2": 0.9099,
+    "n_points": 35,
+    "n_params": 8,
+    "n_bootstrap": 0,
+    "normalization": {
+      "method": "reporter_floor",
+      "fsk_ceiling": 20.74,
+      "reporter_bg_old": 1.0343,
+      "reporter_bg_new": 0.9685,
+      "reporter_bg_source": "siGNAS 0-DA low-PE-A (<660) cells",
+      "formula": "(ratio - reporter_bg) / (fsk_ceiling - reporter_bg)",
+      "per_date_rescale": false,
+      "per_date_rescale_note": null
+    },
+    "params": {
+      "Kd": {
+        "value": 2.356e-06,
+        "stderr": 0.0
+      },
+      "n": {
+        "value": 0.551494996150832,
+        "stderr": 0.043023870032462934
+      },
+      "Km": {
+        "value": 70.91351282233835,
+        "stderr": 13.629970592792958
+      },
+      "A": {
+        "value": 0.6655499117019485,
+        "stderr": 0.024701697197402173
+      },
+      "y0": {
+        "value": 0.33143186703987,
+        "stderr": 0.024080223911857757
+      },
+      "rho0": {
+        "value": 0.01049026455338185,
+        "stderr": 0.0033017964180828223
+      },
+      "m": {
+        "value": 3.1754109904008554,
+        "stderr": 0.2885066383899293
+      }
+    },
+    "contamination": {
+      "per_bin": {
+        "6": 0.5095,
+        "7": 0.2752,
+        "8": 0.0087,
+        "9": 0.0004,
+        "10": 0.0
+      },
+      "contam_response": 0.12333973949679583
+    }
+  },
+  "DRD5": {
+    "coupling": "Gs",
+    "n_bins": 6,
+    "dates": [
+      "20260206",
+      "20260207",
+      "20260209",
+      "20260210"
+    ],
+    "r_squared": 0.965639,
+    "chi2": 8.8978,
+    "reduced_chi2": 0.2696,
+    "n_points": 42,
+    "n_params": 9,
+    "n_bootstrap": 0,
+    "normalization": {
+      "method": "reporter_floor",
+      "fsk_ceiling": 20.74,
+      "reporter_bg_old": 1.0343,
+      "reporter_bg_new": 0.9685,
+      "reporter_bg_source": "siGNAS 0-DA low-PE-A (<660) cells",
+      "formula": "(ratio - reporter_bg) / (fsk_ceiling - reporter_bg)",
+      "per_date_rescale": false,
+      "per_date_rescale_note": null
+    },
+    "params": {
+      "Kd": {
+        "value": 2.2900000000000003e-07,
+        "stderr": 0.0
+      },
+      "n": {
+        "value": 0.6119052626198072,
+        "stderr": 0.24256219186794276
+      },
+      "Km": {
+        "value": 10.731584357266613,
+        "stderr": 15.407868491801079
+      },
+      "A": {
+        "value": 0.5968710006596272,
+        "stderr": 0.1629157437493052
+      },
+      "y0": {
+        "value": 0.3151848767140768,
+        "stderr": 0.16007926106443576
+      },
+      "rho0": {
+        "value": 0.01106803694107147,
+        "stderr": 0.013484831307597424
+      },
+      "m": {
+        "value": 1.2767127339959161,
+        "stderr": 0.3807093443809141
+      }
+    },
+    "contamination": {
+      "per_bin": {
+        "8": 0.1298,
+        "9": 0.0473,
+        "10": 0.0,
+        "11": 0.0027,
+        "12": 0.0004,
+        "13": 0.0001
+      },
+      "contam_response": 0.12333973949679583
+    }
+  },
+  "DRD2": {
+    "coupling": "Gi",
+    "n_bins": 7,
+    "dates": [
+      "20260206",
+      "20260208",
+      "20260227",
+      "20260302",
+      "20260331"
+    ],
+    "r_squared": 0.965745,
+    "chi2": 15.0023,
+    "reduced_chi2": 0.3751,
+    "n_points": 49,
+    "n_params": 9,
+    "n_bootstrap": 0,
+    "normalization": {
+      "method": "reporter_floor+per_date_rescale_anchor_bin0",
+      "fsk_ceiling": 20.74,
+      "reporter_bg_old": 1.0343,
+      "reporter_bg_new": 0.9685,
+      "reporter_bg_source": "siGNAS 0-DA low-PE-A (<660) cells",
+      "formula": "(ratio - reporter_bg) / (fsk_ceiling - reporter_bg)",
+      "per_date_rescale": true,
+      "per_date_rescale_note": "For DRD2/DRD4: each date is multiplicatively rescaled so that the lowest-PE-A bin (functional non-responders) sits at 1.0 = forskolin plateau. DA>0 wells use the per-date anchor; DA=0 wells use a separate per-date drift correction. Removes day-to-day forskolin drift; preserves constitutive activity."
+    },
+    "params": {
+      "Kd": {
+        "value": 2.5700000000000004e-07,
+        "stderr": 0.0
+      },
+      "n": {
+        "value": 0.959091653494506,
+        "stderr": 0.22058655648476297
+      },
+      "Km": {
+        "value": 1976.2308549486945,
+        "stderr": 332.7569165648757
+      },
+      "A": {
+        "value": -0.716622595097435,
+        "stderr": 0.073525949764712
+      },
+      "y0": {
+        "value": 1.0588963220787668,
+        "stderr": 0.0323868668224977
+      },
+      "rho0": {
+        "value": 0.024667021642952713,
+        "stderr": 0.017598488478916877
+      },
+      "m": {
+        "value": 1.1618047915856011,
+        "stderr": 0.3102899839159512
+      }
+    },
+    "contamination": {
+      "per_bin": {
+        "7": 0.9973,
+        "8": 0.7423,
+        "9": 0.0949,
+        "10": 0.0015,
+        "11": 0.0001,
+        "12": 0.0,
+        "13": 0.0
+      },
+      "contam_response": 1.0
+    }
+  },
+  "DRD3": {
+    "coupling": "Go*",
+    "n_bins": 3,
+    "dates": [
+      "20260209",
+      "20260210"
+    ],
+    "r_squared": -0.547999,
+    "chi2": 33.2334,
+    "reduced_chi2": 2.2156,
+    "n_points": 21,
+    "n_params": 6,
+    "n_bootstrap": 0,
+    "normalization": {
+      "method": "reporter_floor",
+      "fsk_ceiling": 20.74,
+      "reporter_bg_old": 1.0343,
+      "reporter_bg_new": 0.9685,
+      "reporter_bg_source": "siGNAS 0-DA low-PE-A (<660) cells",
+      "formula": "(ratio - reporter_bg) / (fsk_ceiling - reporter_bg)",
+      "per_date_rescale": false,
+      "per_date_rescale_note": null
+    },
+    "params": {
+      "Kd": {
+        "value": 2e-08,
+        "stderr": 0.0
+      },
+      "n": {
+        "value": 1.0099999856763273,
+        "stderr": NaN
+      },
+      "Km": {
+        "value": 425.3624768660031,
+        "stderr": NaN
+      },
+      "A": {
+        "value": -0.0010041525509485172,
+        "stderr": NaN
+      },
+      "y0": {
+        "value": 0.9726517063099416,
+        "stderr": NaN
+      },
+      "Gpool": {
+        "value": 7.124689627321099e-12,
+        "stderr": NaN
+      },
+      "rho0": {
+        "value": 2.3322517496090784e-09,
+        "stderr": NaN
+      }
+    },
+    "contamination": {
+      "per_bin": {
+        "7": 0.0054,
+        "8": 0.0002,
+        "9": 0.0001
+      },
+      "contam_response": 1.0
+    }
+  },
+  "DRD4": {
+    "coupling": "Gi",
+    "n_bins": 7,
+    "dates": [
+      "20260209",
+      "20260227",
+      "20260302"
+    ],
+    "r_squared": 0.911729,
+    "chi2": 80.3623,
+    "reduced_chi2": 2.0091,
+    "n_points": 49,
+    "n_params": 9,
+    "n_bootstrap": 0,
+    "normalization": {
+      "method": "reporter_floor+per_date_rescale_anchor_bin0",
+      "fsk_ceiling": 20.74,
+      "reporter_bg_old": 1.0343,
+      "reporter_bg_new": 0.9685,
+      "reporter_bg_source": "siGNAS 0-DA low-PE-A (<660) cells",
+      "formula": "(ratio - reporter_bg) / (fsk_ceiling - reporter_bg)",
+      "per_date_rescale": true,
+      "per_date_rescale_note": "For DRD2/DRD4: each date is multiplicatively rescaled so that the lowest-PE-A bin (functional non-responders) sits at 1.0 = forskolin plateau. DA>0 wells use the per-date anchor; DA=0 wells use a separate per-date drift correction. Removes day-to-day forskolin drift; preserves constitutive activity."
+    },
+    "params": {
+      "Kd": {
+        "value": 8e-09,
+        "stderr": 0.0
+      },
+      "n": {
+        "value": 0.9731523397518033,
+        "stderr": 0.5687578220952755
+      },
+      "Km": {
+        "value": 5148.475563557836,
+        "stderr": 939.5681125578163
+      },
+      "A": {
+        "value": -0.5014991424979589,
+        "stderr": 0.053002864390628096
+      },
+      "y0": {
+        "value": 0.9878275687131537,
+        "stderr": 0.0035777919572277193
+      },
+      "rho0": {
+        "value": 3.0567361431157473e-16,
+        "stderr": 0.1438659806699245
+      },
+      "m": {
+        "value": 1.9709291655258294,
+        "stderr": 0.2733631720167123
+      }
+    },
+    "contamination": {
+      "per_bin": {
+        "7": 0.9654,
+        "8": 0.3618,
+        "9": 0.107,
+        "10": 0.0028,
+        "11": 0.0002,
+        "12": 0.0001,
+        "13": 0.0
+      },
+      "contam_response": 1.0
+    }
+  }
+}

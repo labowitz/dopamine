@@ -1,0 +1,116 @@
+{
+  "gamma_mode": "locked_at_panel_b_with_kappaK",
+  "free_params": {
+    "D_FSK": 199.99999902449127,
+    "eps6": 1.045845314118851,
+    "eps7": 0.7208029052597323,
+    "eps9": 0.04771389958015723,
+    "kappa_K": -0.18172729532661308
+  },
+  "locked_params": {
+    "gamma_fsk": 5.162150055444124,
+    "beta": 0.0,
+    "gamma_fsk_source": "panel_b D6 (\u03b3_Gs)"
+  },
+  "fit_conds": [
+    "WT (siNT)",
+    "AC6 only (siAC7+9)",
+    "AC6+AC7 (siAC9)",
+    "AC6+AC9 (siAC7)"
+  ],
+  "dropped_conds": [
+    "AC9 only (siAC6+7)",
+    "AC7+AC9 (siAC6)",
+    "Triple KD (siAC6+7+9)"
+  ],
+  "fit_metrics": {
+    "global_r2": 0.8533670605079557,
+    "global_rms": 0.09105069502785601,
+    "n_total": 140,
+    "per_cond": {
+      "WT (siNT)": {
+        "r2": 0.805303889156174,
+        "rms": 0.08563397739078049,
+        "n": 35
+      },
+      "AC6 only (siAC7+9)": {
+        "r2": 0.9316191868141716,
+        "rms": 0.05865520870576024,
+        "n": 35
+      },
+      "AC6+AC7 (siAC9)": {
+        "r2": 0.9408059213545287,
+        "rms": 0.04990571049678347,
+        "n": 35
+      },
+      "AC6+AC9 (siAC7)": {
+        "r2": 0.7866564966808204,
+        "rms": 0.1410557504249749,
+        "n": 35
+      }
+    },
+    "sse": 1.16063206910779
+  },
+  "dropped_metrics_diagnostic": {
+    "global_r2": -0.5217407370338272,
+    "global_rms": 0.22581555852860763,
+    "n_total": 105,
+    "per_cond": {
+      "AC9 only (siAC6+7)": {
+        "r2": -0.5833358822721955,
+        "rms": 0.26543001551532475,
+        "n": 35
+      },
+      "AC7+AC9 (siAC6)": {
+        "r2": -1.7599995552032874,
+        "rms": 0.10464463340400249,
+        "n": 35
+      },
+      "Triple KD (siAC6+7+9)": {
+        "r2": -1.1278797640941698,
+        "rms": 0.2675339361352826,
+        "n": 35
+      }
+    },
+    "sse": 5.354229979726638
+  },
+  "baseline_4param_loaded_from": "panel_d_gi_results_gammaLocked.json",
+  "baseline_4param_metrics": {
+    "global_r2": 0.8404157282558727,
+    "global_rms": 0.0949866427248501,
+    "n_total": 140,
+    "per_cond": {
+      "WT (siNT)": {
+        "r2": 0.7871570053784132,
+        "rms": 0.08953589064812871,
+        "n": 35
+      },
+      "AC6 only (siAC7+9)": {
+        "r2": 0.8907195199566313,
+        "rms": 0.07414993094472842,
+        "n": 35
+      },
+      "AC6+AC7 (siAC9)": {
+        "r2": 0.9288941088705135,
+        "rms": 0.054697049767103344,
+        "n": 35
+      },
+      "AC6+AC9 (siAC7)": {
+        "r2": 0.7900183441084978,
+        "rms": 0.13993996554975507,
+        "n": 35
+      }
+    },
+    "sse": 1.2631447214593647
+  },
+  "comparison": {
+    "AIC_4param": -253.82253074845062,
+    "AIC_5param": -263.6720857243665,
+    "delta_AIC_5_minus_4": -9.849554975915908,
+    "delta_SSE": 0.1025126523515747,
+    "LRT_chi2": 11.849554975915884,
+    "LRT_df": 1,
+    "LRT_p": 0.0005767512705323664
+  },
+  "note": "\u03ba_K shifts K_m,i for all 3 ACs simultaneously under Gi: K_m,eff = K_m \u00b7 (1 + \u03ba_K \u00b7 s_gi). \u03b5 bounded to \u2264 1.05 (biologically sensible \u2014 values >1 imply >100% inhibition)."
+}

@@ -1,0 +1,81 @@
+{
+  "baseline": {
+    "coupling": "Gi",
+    "dates": [
+      "20260206",
+      "20260208",
+      "20260227",
+      "20260302",
+      "20260331"
+    ],
+    "r_squared": 0.966022,
+    "normalization": {
+      "method": "reporter_floor+linear_drift_per_row (2026-04-21 revision)",
+      "fsk_ceiling": 20.74,
+      "reporter_bg_old": 1.0343,
+      "reporter_bg_new": 0.9685,
+      "reporter_bg_source": "siGNAS 0-DA low-PE-A (<660) cells",
+      "formula": "(ratio - reporter_bg) / (fsk_ceiling - reporter_bg)",
+      "per_well_fsk_correction": true,
+      "per_well_fsk_proxy": "PE-A < 400 (HALO-DRD2 non-responders)",
+      "fsk_correction_method": "linear-drift-per-row",
+      "fsk_correction_note": "Per-row linear fit of low-PE-A anchor vs read position (col for normal rows, reversed col for rows read right-to-left). Per-well fsk_scale = 1/fit(read_pos). Every well in a row is corrected proportionally to its distance from the last-read well along the fitted drift line; the last-read well's fitted anchor becomes 1.0 after correction. Diagnostics 2026-04-21: 20260411 rowA slope=+0.092, scale 2.82x to 1.10x; rowB [READ R->L] slope=+0.057, scale 3.70x to 1.64x; 20260421 rowA slope=+0.056, scale 2.87x to 1.45x; rowB slope=+0.042, scale 2.19x to 1.42x; 20260208 rowC slope=+0.022, scale 1.18x to 1.02x (plate already near plateau).",
+      "reversed_rows": {"20260411_B": "reader read row B right-to-left (noted 2026-04-21); descending-col anchor becomes ascending across read order -- physical FSK time-accumulation drift"},
+      "per_date_rescale": false,
+      "per_date_rescale_note": "Per-date bin-0 rescale is NOT applied; step 2 linear-drift-per-row correction handles FSK non-saturation."
+    },
+    "params": {
+      "n": 0.961003,
+      "Km": 2000.453112,
+      "A": -0.716791,
+      "y0": 1.058613,
+      "rho0": 0.025047,
+      "m": 1.157654,
+      "cf_7": 0.997208,
+      "cf_8": 0.743948,
+      "cf_9": 0.094873,
+      "Kd": 2.5700000000000004e-07
+    },
+    "contamination": {
+      "per_bin": {
+        "7": 0.9972,
+        "8": 0.7439,
+        "9": 0.0949,
+        "10": 0.0015,
+        "11": 0.0001,
+        "12": 0.0,
+        "13": 0.0
+      },
+      "contam_response": 1.0
+    }
+  },
+  "PTX_10ng": {
+    "G_fit": 0.4717,
+    "epsilon": 0.5283,
+    "r2": 0.4583,
+    "dates": [
+      "20260411",
+      "20260421"
+    ],
+    "fit_bins_min": 10,
+    "n_bins_fit": 4,
+    "normalization": "reporter_floor+linear_drift_per_row",
+    "note": "Primary perturbation panel. Response range 0.91-1.35 after per-row linear-drift FSK correction. Reader read 20260411 row B right-to-left, so the descending-col anchor pattern becomes a normal ascending anchor across read order (physical FSK time-accumulation). Per-row linear fits smooth the anchor across read positions; each well is corrected proportionally to its distance from the last-read well. R^2 lower than previous per-well-anchor approach (0.68->0.46) because drift correction extrapolates back from a mid-FSK plate, which is inherently noisier than when anchor sits near plateau. Values > 1.0 at high PE-A remain interpretable as Gbg-mediated AC potentiation (AC2/4/7) unmasked by PTX blocking Galpha_i. Note: at high DA the signal may be slightly below 1.0 due to residual dark-cell inhibition, which the current fit absorbs into the [Gi] estimate."
+  },
+  "PTX_100ng": {
+    "G_fit": 0.0010,
+    "epsilon": 0.9990,
+    "r2": -0.0001,
+    "dates": [
+      "20260208"
+    ],
+    "fit_bins_min": 10,
+    "n_bins_fit": 4,
+    "normalization": "reporter_floor+linear_drift_per_row",
+    "note": "Full-blockade reference. Plate was already near FSK plateau (anchor 0.85-0.98), so linear-drift correction was gentle (scale 1.02-1.18x). Response 0.95-1.05, flat at plateau with slight Gbg potentiation at high PE-A. The fit collapses [Gi]->0 essentially by construction; R^2 is meaningless here because there is no residual DA-driven variance. Drawn as gray reference on the dose-response panel."
+  },
+  "PTX_3ng_dropped": {
+    "reason": "Dropped 2026-04-21 from figure: 9.6% blockade is too weak to be informative.",
+    "historical_fit": {"G_fit": 0.9043, "r2": 0.9559, "dates": ["20260307"]}
+  }
+}

@@ -1,0 +1,18 @@
+numpy>=1.24
+scipy>=1.10
+pandas>=2.0
+scikit-learn>=1.3
+matplotlib>=3.7
+scanpy>=1.9
+anndata>=0.9
+statsmodels>=0.14
+openpyxl>=3.1          # qPCR .xlsx ingestion via pandas
+pyarrow>=12            # parquet, Figure 6 single-cell tables
+h5py>=3.8              # .h5ad access, SI figures
+jupyter
+ipykernel
+flowio>=1.1            # read raw .fcs (gating-strategy SI figure)
+
+# CellxGene Census API, Figure 6 coexpression pipeline only.
+# Pulls tiledbsoma and needs network access at run time.
+cellxgene-census

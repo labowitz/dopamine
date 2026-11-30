@@ -1,0 +1,74 @@
+{
+  "gamma_mode": "free",
+  "free_params": {
+    "D_FSK": 199.99999806249156,
+    "eps6": 1.1135276333773754,
+    "eps7": 0.6148593236992566,
+    "eps9": -0.02298979116127889,
+    "gamma_fsk": 0.6638198043521106
+  },
+  "locked_params": {
+    "beta": 0.0
+  },
+  "fit_conds": [
+    "WT (siNT)",
+    "AC6 only (siAC7+9)",
+    "AC6+AC7 (siAC9)",
+    "AC6+AC9 (siAC7)"
+  ],
+  "dropped_conds": [
+    "AC9 only (siAC6+7)",
+    "AC7+AC9 (siAC6)",
+    "Triple KD (siAC6+7+9)"
+  ],
+  "fit_metrics": {
+    "global_r2": 0.8399424466416189,
+    "global_rms": 0.1029957275275915,
+    "n_total": 112,
+    "per_cond": {
+      "WT (siNT)": {
+        "r2": 0.7485574096855214,
+        "rms": 0.10686169351891554,
+        "n": 28
+      },
+      "AC6 only (siAC7+9)": {
+        "r2": 0.9089211459386467,
+        "rms": 0.07261497856551295,
+        "n": 28
+      },
+      "AC6+AC7 (siAC9)": {
+        "r2": 0.9366653425087428,
+        "rms": 0.0547540362033403,
+        "n": 28
+      },
+      "AC6+AC9 (siAC7)": {
+        "r2": 0.7932803982310305,
+        "rms": 0.1508049018480309,
+        "n": 28
+      }
+    }
+  },
+  "dropped_metrics_diagnostic": {
+    "global_r2": 0.536953261984812,
+    "global_rms": 0.12448612089208455,
+    "n_total": 84,
+    "per_cond": {
+      "AC9 only (siAC6+7)": {
+        "r2": 0.5047378740954871,
+        "rms": 0.138812407977813,
+        "n": 28
+      },
+      "AC7+AC9 (siAC6)": {
+        "r2": -5.161820210031916,
+        "rms": 0.14356627750278805,
+        "n": 28
+      },
+      "Triple KD (siAC6+7+9)": {
+        "r2": 0.7860600378540076,
+        "rms": 0.08130327324080944,
+        "n": 28
+      }
+    }
+  },
+  "note": "CLEANED: drop AC6-KD plates (per-row drift correction artifact)."
+}

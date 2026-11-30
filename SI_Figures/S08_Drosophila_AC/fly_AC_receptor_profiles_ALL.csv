@@ -1,0 +1,739 @@
+cell_type,gene,n,pct_det,mean_CPM
+unannotated,Dop1R1,44906,23.16,365.31
+unannotated,Dop1R2,44906,15.22,246.37
+unannotated,Dop2R,44906,35.14,657.87
+unannotated,DopEcR,44906,56.71,1088.17
+unannotated,rut,44906,51.41,972.06
+unannotated,Ac76E,44906,9.71,149.68
+unannotated,Ac78C,44906,5.9,83.9
+unannotated,Ac13E,44906,14.04,275.01
+unannotated,Ac3,44906,37.57,618.81
+lamina wide-field 2 neuron,Dop1R1,215,5.58,91.31
+lamina wide-field 2 neuron,Dop1R2,215,3.26,57.02
+lamina wide-field 2 neuron,Dop2R,215,2.79,55.78
+lamina wide-field 2 neuron,DopEcR,215,69.3,1758.37
+lamina wide-field 2 neuron,rut,215,56.28,1418.95
+lamina wide-field 2 neuron,Ac76E,215,2.79,52.64
+lamina wide-field 2 neuron,Ac78C,215,0.93,7.92
+lamina wide-field 2 neuron,Ac13E,215,19.07,401.46
+lamina wide-field 2 neuron,Ac3,215,37.21,781.35
+T neuron T4/T5a-b,Dop1R1,1525,10.62,398.62
+T neuron T4/T5a-b,Dop1R2,1525,1.9,59.98
+T neuron T4/T5a-b,Dop2R,1525,7.02,240.27
+T neuron T4/T5a-b,DopEcR,1525,44.85,1745.58
+T neuron T4/T5a-b,rut,1525,35.34,1334.95
+T neuron T4/T5a-b,Ac76E,1525,13.64,519.68
+T neuron T4/T5a-b,Ac78C,1525,0.52,11.41
+T neuron T4/T5a-b,Ac13E,1525,8.33,305.68
+T neuron T4/T5a-b,Ac3,1525,19.8,692.42
+gamma Kenyon cell,Dop1R1,1139,74.28,1778.87
+gamma Kenyon cell,Dop1R2,1139,83.93,2116.4
+gamma Kenyon cell,Dop2R,1139,81.12,2013.76
+gamma Kenyon cell,DopEcR,1139,60.84,1294.46
+gamma Kenyon cell,rut,1139,96.14,3004.63
+gamma Kenyon cell,Ac76E,1139,3.86,64.62
+gamma Kenyon cell,Ac78C,1139,19.32,399.52
+gamma Kenyon cell,Ac13E,1139,3.51,42.83
+gamma Kenyon cell,Ac3,1139,28.97,519.86
+auditory sensory neuron,Dop1R1,706,15.72,228.1
+auditory sensory neuron,Dop1R2,706,14.59,188.02
+auditory sensory neuron,Dop2R,706,8.36,96.41
+auditory sensory neuron,DopEcR,706,86.4,2132.85
+auditory sensory neuron,rut,706,55.24,1040.14
+auditory sensory neuron,Ac76E,706,5.38,71.61
+auditory sensory neuron,Ac78C,706,1.7,10.85
+auditory sensory neuron,Ac13E,706,20.54,298.79
+auditory sensory neuron,Ac3,706,30.03,436.63
+cone cell,Dop1R1,5397,2.46,44.07
+cone cell,Dop1R2,5397,1.48,22.3
+cone cell,Dop2R,5397,5.35,137.36
+cone cell,DopEcR,5397,7.26,162.24
+cone cell,rut,5397,11.12,303.17
+cone cell,Ac76E,5397,6.93,215.19
+cone cell,Ac78C,5397,1.37,34.88
+cone cell,Ac13E,5397,23.03,748.98
+cone cell,Ac3,5397,3.63,68.22
+outer photoreceptor cell,Dop1R1,6010,1.45,14.56
+outer photoreceptor cell,Dop1R2,6010,0.52,4.04
+outer photoreceptor cell,Dop2R,6010,2.51,26.73
+outer photoreceptor cell,DopEcR,6010,94.01,1732.86
+outer photoreceptor cell,rut,6010,91.63,1606.86
+outer photoreceptor cell,Ac76E,6010,1.21,11.2
+outer photoreceptor cell,Ac78C,6010,0.17,1.63
+outer photoreceptor cell,Ac13E,6010,1.58,15.91
+outer photoreceptor cell,Ac3,6010,1.28,12.36
+adult optic chiasma glial cell,Dop1R1,322,64.6,2799.38
+adult optic chiasma glial cell,Dop1R2,322,2.8,33.01
+adult optic chiasma glial cell,Dop2R,322,6.83,113.71
+adult optic chiasma glial cell,DopEcR,322,13.04,236.03
+adult optic chiasma glial cell,rut,322,13.35,247.21
+adult optic chiasma glial cell,Ac76E,322,6.83,188.12
+adult optic chiasma glial cell,Ac78C,322,3.11,47.45
+adult optic chiasma glial cell,Ac13E,322,4.04,88.59
+adult optic chiasma glial cell,Ac3,322,8.07,122.39
+alpha'/beta' Kenyon cell,Dop1R1,431,64.73,1922.91
+alpha'/beta' Kenyon cell,Dop1R2,431,70.3,2278.9
+alpha'/beta' Kenyon cell,Dop2R,431,70.07,2216.86
+alpha'/beta' Kenyon cell,DopEcR,431,60.32,1775.53
+alpha'/beta' Kenyon cell,rut,431,88.86,3298.04
+alpha'/beta' Kenyon cell,Ac76E,431,3.25,70.42
+alpha'/beta' Kenyon cell,Ac78C,431,3.48,105.02
+alpha'/beta' Kenyon cell,Ac13E,431,2.55,58.52
+alpha'/beta' Kenyon cell,Ac3,431,22.97,580.53
+lamina monopolar neuron L2,Dop1R1,1238,3.47,59.58
+lamina monopolar neuron L2,Dop1R2,1238,0.97,14.27
+lamina monopolar neuron L2,Dop2R,1238,1.94,27.4
+lamina monopolar neuron L2,DopEcR,1238,53.72,1024.77
+lamina monopolar neuron L2,rut,1238,22.54,385.91
+lamina monopolar neuron L2,Ac76E,1238,0.57,9.44
+lamina monopolar neuron L2,Ac78C,1238,16.07,266.74
+lamina monopolar neuron L2,Ac13E,1238,4.36,72.42
+lamina monopolar neuron L2,Ac3,1238,37.64,663.9
+optic-lobe-associated cortex glial cell,Dop1R1,570,10.7,96.37
+optic-lobe-associated cortex glial cell,Dop1R2,570,8.25,99.61
+optic-lobe-associated cortex glial cell,Dop2R,570,13.86,175.3
+optic-lobe-associated cortex glial cell,DopEcR,570,23.33,298.61
+optic-lobe-associated cortex glial cell,rut,570,36.67,735.39
+optic-lobe-associated cortex glial cell,Ac76E,570,6.49,66.08
+optic-lobe-associated cortex glial cell,Ac78C,570,2.63,32.13
+optic-lobe-associated cortex glial cell,Ac13E,570,9.82,144.36
+optic-lobe-associated cortex glial cell,Ac3,570,13.68,130.6
+medullary intrinsic neuron Mi1,Dop1R1,1001,2.3,40.31
+medullary intrinsic neuron Mi1,Dop1R2,1001,5.29,89.96
+medullary intrinsic neuron Mi1,Dop2R,1001,4.1,66.93
+medullary intrinsic neuron Mi1,DopEcR,1001,55.64,1150.94
+medullary intrinsic neuron Mi1,rut,1001,29.37,565.63
+medullary intrinsic neuron Mi1,Ac76E,1001,2.5,45.64
+medullary intrinsic neuron Mi1,Ac78C,1001,0.6,9.25
+medullary intrinsic neuron Mi1,Ac13E,1001,1.9,31.49
+medullary intrinsic neuron Mi1,Ac3,1001,37.86,736.23
+distal medullary amacrine neuron Dm8,Dop1R1,330,4.55,119.91
+distal medullary amacrine neuron Dm8,Dop1R2,330,4.55,99.73
+distal medullary amacrine neuron Dm8,Dop2R,330,10.61,276.8
+distal medullary amacrine neuron Dm8,DopEcR,330,55.45,1956.37
+distal medullary amacrine neuron Dm8,rut,330,33.64,1106.89
+distal medullary amacrine neuron Dm8,Ac76E,330,2.12,78.2
+distal medullary amacrine neuron Dm8,Ac78C,330,2.42,68.99
+distal medullary amacrine neuron Dm8,Ac13E,330,2.12,42.7
+distal medullary amacrine neuron Dm8,Ac3,330,37.27,1182.83
+photoreceptor cell R7,Dop1R1,487,0.82,10.4
+photoreceptor cell R7,Dop1R2,487,0.21,3.09
+photoreceptor cell R7,Dop2R,487,1.85,27.84
+photoreceptor cell R7,DopEcR,487,52.16,1023.84
+photoreceptor cell R7,rut,487,91.58,2545.67
+photoreceptor cell R7,Ac76E,487,1.03,24.58
+photoreceptor cell R7,Ac78C,487,0.21,2.43
+photoreceptor cell R7,Ac13E,487,1.85,36.97
+photoreceptor cell R7,Ac3,487,2.26,48.15
+centrifugal neuron C2,Dop1R1,506,2.17,69.31
+centrifugal neuron C2,Dop1R2,506,1.58,39.7
+centrifugal neuron C2,Dop2R,506,4.94,140.3
+centrifugal neuron C2,DopEcR,506,27.87,924.21
+centrifugal neuron C2,rut,506,35.97,1173.94
+centrifugal neuron C2,Ac76E,506,1.38,45.52
+centrifugal neuron C2,Ac78C,506,0.99,31.77
+centrifugal neuron C2,Ac13E,506,9.49,299.67
+centrifugal neuron C2,Ac3,506,34.19,1101.73
+T neuron T2a,Dop1R1,622,4.02,111.74
+T neuron T2a,Dop1R2,622,1.77,37.02
+T neuron T2a,Dop2R,622,55.63,2081.13
+T neuron T2a,DopEcR,622,36.01,1196.71
+T neuron T2a,rut,622,24.6,761.35
+T neuron T2a,Ac76E,622,25.24,847.66
+T neuron T2a,Ac78C,622,0.48,15.19
+T neuron T2a,Ac13E,622,26.21,868.68
+T neuron T2a,Ac3,622,23.15,761.13
+alpha/beta Kenyon cell,Dop1R1,525,63.05,1615.91
+alpha/beta Kenyon cell,Dop1R2,525,76.0,2119.69
+alpha/beta Kenyon cell,Dop2R,525,68.38,1755.7
+alpha/beta Kenyon cell,DopEcR,525,51.43,1300.56
+alpha/beta Kenyon cell,rut,525,92.38,2969.7
+alpha/beta Kenyon cell,Ac76E,525,1.9,45.03
+alpha/beta Kenyon cell,Ac78C,525,3.62,74.66
+alpha/beta Kenyon cell,Ac13E,525,1.9,27.84
+alpha/beta Kenyon cell,Ac3,525,23.43,519.24
+subperineurial glial cell,Dop1R1,279,3.94,48.91
+subperineurial glial cell,Dop1R2,279,2.87,38.53
+subperineurial glial cell,Dop2R,279,11.47,205.58
+subperineurial glial cell,DopEcR,279,11.11,181.41
+subperineurial glial cell,rut,279,19.71,431.2
+subperineurial glial cell,Ac76E,279,12.54,384.34
+subperineurial glial cell,Ac78C,279,3.23,78.28
+subperineurial glial cell,Ac13E,279,6.09,158.32
+subperineurial glial cell,Ac3,279,7.17,104.21
+epithelial cell,Dop1R1,4804,1.89,31.57
+epithelial cell,Dop1R2,4804,1.1,9.92
+epithelial cell,Dop2R,4804,5.12,121.08
+epithelial cell,DopEcR,4804,6.35,135.69
+epithelial cell,rut,4804,10.78,298.29
+epithelial cell,Ac76E,4804,8.45,287.58
+epithelial cell,Ac78C,4804,3.48,99.94
+epithelial cell,Ac13E,4804,13.99,456.35
+epithelial cell,Ac3,4804,3.43,65.55
+medullary intrinsic neuron Mi4,Dop1R1,641,1.72,41.33
+medullary intrinsic neuron Mi4,Dop1R2,641,2.96,79.04
+medullary intrinsic neuron Mi4,Dop2R,641,5.15,126.89
+medullary intrinsic neuron Mi4,DopEcR,641,47.27,1452.47
+medullary intrinsic neuron Mi4,rut,641,33.85,995.85
+medullary intrinsic neuron Mi4,Ac76E,641,1.25,32.43
+medullary intrinsic neuron Mi4,Ac78C,641,0.0,0.0
+medullary intrinsic neuron Mi4,Ac13E,641,1.72,42.84
+medullary intrinsic neuron Mi4,Ac3,641,34.79,971.35
+olfactory receptor neuron,Dop1R1,1364,5.94,124.04
+olfactory receptor neuron,Dop1R2,1364,3.89,79.28
+olfactory receptor neuron,Dop2R,1364,4.33,100.2
+olfactory receptor neuron,DopEcR,1364,84.38,2476.32
+olfactory receptor neuron,rut,1364,63.93,1712.47
+olfactory receptor neuron,Ac76E,1364,38.86,952.17
+olfactory receptor neuron,Ac78C,1364,1.54,34.47
+olfactory receptor neuron,Ac13E,1364,2.93,55.2
+olfactory receptor neuron,Ac3,1364,19.87,435.2
+T neuron T2,Dop1R1,604,3.81,99.49
+T neuron T2,Dop1R2,604,1.99,52.06
+T neuron T2,Dop2R,604,40.73,1315.59
+T neuron T2,DopEcR,604,35.6,1129.35
+T neuron T2,rut,604,37.91,1211.04
+T neuron T2,Ac76E,604,5.46,149.78
+T neuron T2,Ac78C,604,0.99,29.42
+T neuron T2,Ac13E,604,8.44,246.5
+T neuron T2,Ac3,604,18.71,559.58
+transmedullary neuron Tm2,Dop1R1,731,2.33,53.96
+transmedullary neuron Tm2,Dop1R2,731,0.96,24.61
+transmedullary neuron Tm2,Dop2R,731,4.24,111.12
+transmedullary neuron Tm2,DopEcR,731,56.09,1641.97
+transmedullary neuron Tm2,rut,731,39.53,1074.97
+transmedullary neuron Tm2,Ac76E,731,4.1,102.28
+transmedullary neuron Tm2,Ac78C,731,0.41,5.92
+transmedullary neuron Tm2,Ac13E,731,1.23,34.69
+transmedullary neuron Tm2,Ac3,731,27.22,717.28
+distal medullary amacrine neuron Dm3,Dop1R1,305,2.95,138.68
+distal medullary amacrine neuron Dm3,Dop1R2,305,5.57,239.1
+distal medullary amacrine neuron Dm3,Dop2R,305,11.48,421.11
+distal medullary amacrine neuron Dm3,DopEcR,305,52.13,2254.61
+distal medullary amacrine neuron Dm3,rut,305,25.9,1112.7
+distal medullary amacrine neuron Dm3,Ac76E,305,1.97,74.86
+distal medullary amacrine neuron Dm3,Ac78C,305,0.98,41.14
+distal medullary amacrine neuron Dm3,Ac13E,305,0.98,30.96
+distal medullary amacrine neuron Dm3,Ac3,305,24.26,971.08
+Kenyon cell,Dop1R1,116,56.9,697.69
+Kenyon cell,Dop1R2,116,42.24,446.39
+Kenyon cell,Dop2R,116,56.03,764.21
+Kenyon cell,DopEcR,116,76.72,1139.01
+Kenyon cell,rut,116,72.41,1084.25
+Kenyon cell,Ac76E,116,8.62,60.89
+Kenyon cell,Ac78C,116,8.62,66.38
+Kenyon cell,Ac13E,116,9.48,59.82
+Kenyon cell,Ac3,116,56.03,620.33
+ensheathing glial cell,Dop1R1,1855,46.04,1630.57
+ensheathing glial cell,Dop1R2,1855,6.42,105.07
+ensheathing glial cell,Dop2R,1855,12.51,200.62
+ensheathing glial cell,DopEcR,1855,18.92,294.57
+ensheathing glial cell,rut,1855,17.41,271.56
+ensheathing glial cell,Ac76E,1855,27.82,867.38
+ensheathing glial cell,Ac78C,1855,2.8,34.25
+ensheathing glial cell,Ac13E,1855,7.22,129.31
+ensheathing glial cell,Ac3,1855,13.64,217.9
+T neuron T4/T5c-d,Dop1R1,734,10.22,395.98
+T neuron T4/T5c-d,Dop1R2,734,0.68,25.51
+T neuron T4/T5c-d,Dop2R,734,2.18,105.17
+T neuron T4/T5c-d,DopEcR,734,35.15,1564.2
+T neuron T4/T5c-d,rut,734,34.2,1435.25
+T neuron T4/T5c-d,Ac76E,734,9.4,408.31
+T neuron T4/T5c-d,Ac78C,734,0.27,12.11
+T neuron T4/T5c-d,Ac13E,734,7.77,293.82
+T neuron T4/T5c-d,Ac3,734,17.57,687.69
+lamina monopolar neuron L3,Dop1R1,1047,4.2,103.37
+lamina monopolar neuron L3,Dop1R2,1047,0.76,14.06
+lamina monopolar neuron L3,Dop2R,1047,20.82,565.07
+lamina monopolar neuron L3,DopEcR,1047,8.02,173.8
+lamina monopolar neuron L3,rut,1047,22.54,577.63
+lamina monopolar neuron L3,Ac76E,1047,1.53,35.87
+lamina monopolar neuron L3,Ac78C,1047,15.28,400.74
+lamina monopolar neuron L3,Ac13E,1047,1.62,33.32
+lamina monopolar neuron L3,Ac3,1047,22.92,585.32
+columnar neuron T1,Dop1R1,1618,7.54,79.12
+columnar neuron T1,Dop1R2,1618,4.94,44.38
+columnar neuron T1,Dop2R,1618,9.89,100.95
+columnar neuron T1,DopEcR,1618,16.5,180.15
+columnar neuron T1,rut,1618,40.67,686.97
+columnar neuron T1,Ac76E,1618,2.6,21.4
+columnar neuron T1,Ac78C,1618,1.98,16.01
+columnar neuron T1,Ac13E,1618,3.83,38.75
+columnar neuron T1,Ac3,1618,62.18,1227.81
+lamina monopolar neuron L4,Dop1R1,660,1.82,45.81
+lamina monopolar neuron L4,Dop1R2,660,1.36,45.55
+lamina monopolar neuron L4,Dop2R,660,3.48,87.59
+lamina monopolar neuron L4,DopEcR,660,48.03,1677.99
+lamina monopolar neuron L4,rut,660,51.21,1828.71
+lamina monopolar neuron L4,Ac76E,660,2.73,72.35
+lamina monopolar neuron L4,Ac78C,660,0.61,4.47
+lamina monopolar neuron L4,Ac13E,660,1.67,43.56
+lamina monopolar neuron L4,Ac3,660,25.45,795.54
+medullary intrinsic neuron Mi9,Dop1R1,251,3.19,79.0
+medullary intrinsic neuron Mi9,Dop1R2,251,2.39,91.01
+medullary intrinsic neuron Mi9,Dop2R,251,43.03,1642.86
+medullary intrinsic neuron Mi9,DopEcR,251,24.7,819.65
+medullary intrinsic neuron Mi9,rut,251,39.04,1400.29
+medullary intrinsic neuron Mi9,Ac76E,251,2.39,89.37
+medullary intrinsic neuron Mi9,Ac78C,251,0.0,0.0
+medullary intrinsic neuron Mi9,Ac13E,251,2.39,80.62
+medullary intrinsic neuron Mi9,Ac3,251,32.27,1127.76
+photoreceptor cell R8,Dop1R1,1473,2.04,27.09
+photoreceptor cell R8,Dop1R2,1473,1.15,13.03
+photoreceptor cell R8,Dop2R,1473,2.78,42.05
+photoreceptor cell R8,DopEcR,1473,66.12,1449.08
+photoreceptor cell R8,rut,1473,93.14,2674.68
+photoreceptor cell R8,Ac76E,1473,1.09,11.0
+photoreceptor cell R8,Ac78C,1473,0.34,4.23
+photoreceptor cell R8,Ac13E,1473,1.7,20.72
+photoreceptor cell R8,Ac3,1473,4.07,59.19
+lamina monopolar neuron L5,Dop1R1,535,1.87,63.85
+lamina monopolar neuron L5,Dop1R2,535,6.92,184.65
+lamina monopolar neuron L5,Dop2R,535,2.06,57.18
+lamina monopolar neuron L5,DopEcR,535,47.48,1688.05
+lamina monopolar neuron L5,rut,535,18.88,610.31
+lamina monopolar neuron L5,Ac76E,535,0.93,28.14
+lamina monopolar neuron L5,Ac78C,535,0.56,16.94
+lamina monopolar neuron L5,Ac13E,535,1.12,32.95
+lamina monopolar neuron L5,Ac3,535,26.54,872.33
+Johnston organ neuron,Dop1R1,541,11.83,230.25
+Johnston organ neuron,Dop1R2,541,37.52,1218.3
+Johnston organ neuron,Dop2R,541,42.7,1441.34
+Johnston organ neuron,DopEcR,541,57.67,1940.61
+Johnston organ neuron,rut,541,33.09,923.27
+Johnston organ neuron,Ac76E,541,3.7,93.7
+Johnston organ neuron,Ac78C,541,0.18,0.94
+Johnston organ neuron,Ac13E,541,11.65,313.37
+Johnston organ neuron,Ac3,541,17.56,431.87
+transmedullary Y neuron TmY4,Dop1R1,135,8.89,292.95
+transmedullary Y neuron TmY4,Dop1R2,135,10.37,293.59
+transmedullary Y neuron TmY4,Dop2R,135,17.04,475.53
+transmedullary Y neuron TmY4,DopEcR,135,54.81,2043.42
+transmedullary Y neuron TmY4,rut,135,40.74,1377.76
+transmedullary Y neuron TmY4,Ac76E,135,25.19,766.73
+transmedullary Y neuron TmY4,Ac78C,135,0.0,0.0
+transmedullary Y neuron TmY4,Ac13E,135,5.19,136.8
+transmedullary Y neuron TmY4,Ac3,135,18.52,628.38
+proximal medullary amacrine neuron Pm2,Dop1R1,90,4.44,53.33
+proximal medullary amacrine neuron Pm2,Dop1R2,90,1.11,7.28
+proximal medullary amacrine neuron Pm2,Dop2R,90,7.78,145.08
+proximal medullary amacrine neuron Pm2,DopEcR,90,77.78,1631.37
+proximal medullary amacrine neuron Pm2,rut,90,55.56,1096.47
+proximal medullary amacrine neuron Pm2,Ac76E,90,1.11,9.93
+proximal medullary amacrine neuron Pm2,Ac78C,90,0.0,0.0
+proximal medullary amacrine neuron Pm2,Ac13E,90,4.44,42.51
+proximal medullary amacrine neuron Pm2,Ac3,90,37.78,648.87
+lobula columnar neuron LC17,Dop1R1,341,12.61,346.56
+lobula columnar neuron LC17,Dop1R2,341,31.96,948.62
+lobula columnar neuron LC17,Dop2R,341,23.75,731.6
+lobula columnar neuron LC17,DopEcR,341,54.84,1604.29
+lobula columnar neuron LC17,rut,341,36.66,1027.29
+lobula columnar neuron LC17,Ac76E,341,6.74,142.32
+lobula columnar neuron LC17,Ac78C,341,1.17,22.19
+lobula columnar neuron LC17,Ac13E,341,1.76,44.0
+lobula columnar neuron LC17,Ac3,341,23.46,635.17
+adult brain perineurial glial cell,Dop1R1,1640,6.34,81.75
+adult brain perineurial glial cell,Dop1R2,1640,4.21,38.64
+adult brain perineurial glial cell,Dop2R,1640,10.85,178.6
+adult brain perineurial glial cell,DopEcR,1640,24.94,521.97
+adult brain perineurial glial cell,rut,1640,34.7,1010.79
+adult brain perineurial glial cell,Ac76E,1640,12.32,348.44
+adult brain perineurial glial cell,Ac78C,1640,3.72,83.62
+adult brain perineurial glial cell,Ac13E,1640,6.59,150.46
+adult brain perineurial glial cell,Ac3,1640,11.04,155.73
+transmedullary neuron Tm9,Dop1R1,274,4.74,95.3
+transmedullary neuron Tm9,Dop1R2,274,2.55,87.02
+transmedullary neuron Tm9,Dop2R,274,12.04,383.58
+transmedullary neuron Tm9,DopEcR,274,43.43,1615.38
+transmedullary neuron Tm9,rut,274,37.23,1322.77
+transmedullary neuron Tm9,Ac76E,274,2.19,74.7
+transmedullary neuron Tm9,Ac78C,274,1.09,39.3
+transmedullary neuron Tm9,Ac13E,274,4.38,101.79
+transmedullary neuron Tm9,Ac3,274,26.28,849.61
+pigment cell,Dop1R1,1364,3.59,64.62
+pigment cell,Dop1R2,1364,2.35,40.33
+pigment cell,Dop2R,1364,5.94,137.27
+pigment cell,DopEcR,1364,11.14,275.66
+pigment cell,rut,1364,12.32,360.21
+pigment cell,Ac76E,1364,3.01,62.61
+pigment cell,Ac78C,1364,1.32,25.7
+pigment cell,Ac13E,1364,16.79,542.3
+pigment cell,Ac3,1364,5.5,119.16
+distal medullary amacrine neuron Dm12,Dop1R1,96,20.83,572.33
+distal medullary amacrine neuron Dm12,Dop1R2,96,47.92,1521.8
+distal medullary amacrine neuron Dm12,Dop2R,96,50.0,1791.19
+distal medullary amacrine neuron Dm12,DopEcR,96,44.79,1377.41
+distal medullary amacrine neuron Dm12,rut,96,53.12,1545.28
+distal medullary amacrine neuron Dm12,Ac76E,96,1.04,26.96
+distal medullary amacrine neuron Dm12,Ac78C,96,0.0,0.0
+distal medullary amacrine neuron Dm12,Ac13E,96,4.17,109.07
+distal medullary amacrine neuron Dm12,Ac3,96,38.54,1106.52
+skeletal muscle of head,Dop1R1,1579,6.02,108.88
+skeletal muscle of head,Dop1R2,1579,3.67,55.96
+skeletal muscle of head,Dop2R,1579,10.13,263.37
+skeletal muscle of head,DopEcR,1579,16.47,328.83
+skeletal muscle of head,rut,1579,36.54,1195.87
+skeletal muscle of head,Ac76E,1579,6.9,178.51
+skeletal muscle of head,Ac78C,1579,3.55,110.88
+skeletal muscle of head,Ac13E,1579,5.7,123.44
+skeletal muscle of head,Ac3,1579,8.3,145.07
+adult reticular neuropil associated glial cell,Dop1R1,954,19.5,221.43
+adult reticular neuropil associated glial cell,Dop1R2,954,12.37,148.69
+adult reticular neuropil associated glial cell,Dop2R,954,28.51,380.48
+adult reticular neuropil associated glial cell,DopEcR,954,40.36,583.44
+adult reticular neuropil associated glial cell,rut,954,37.42,484.81
+adult reticular neuropil associated glial cell,Ac76E,954,28.51,675.83
+adult reticular neuropil associated glial cell,Ac78C,954,4.72,48.62
+adult reticular neuropil associated glial cell,Ac13E,954,12.37,190.72
+adult reticular neuropil associated glial cell,Ac3,954,26.42,311.89
+pericerebral adult fat mass,Dop1R1,198,2.53,35.87
+pericerebral adult fat mass,Dop1R2,198,0.51,5.11
+pericerebral adult fat mass,Dop2R,198,4.55,54.04
+pericerebral adult fat mass,DopEcR,198,10.61,123.49
+pericerebral adult fat mass,rut,198,9.09,98.63
+pericerebral adult fat mass,Ac76E,198,19.7,200.24
+pericerebral adult fat mass,Ac78C,198,1.01,14.23
+pericerebral adult fat mass,Ac13E,198,26.77,405.78
+pericerebral adult fat mass,Ac3,198,0.51,2.85
+transmedullary neuron Tm1,Dop1R1,957,8.99,194.94
+transmedullary neuron Tm1,Dop1R2,957,1.46,31.4
+transmedullary neuron Tm1,Dop2R,957,24.45,566.6
+transmedullary neuron Tm1,DopEcR,957,51.31,1280.31
+transmedullary neuron Tm1,rut,957,26.54,606.53
+transmedullary neuron Tm1,Ac76E,957,30.3,739.57
+transmedullary neuron Tm1,Ac78C,957,0.73,15.87
+transmedullary neuron Tm1,Ac13E,957,4.08,104.02
+transmedullary neuron Tm1,Ac3,957,27.69,595.15
+lamina intrinsic amacrine neuron Lai,Dop1R1,368,3.8,50.24
+lamina intrinsic amacrine neuron Lai,Dop1R2,368,1.36,22.1
+lamina intrinsic amacrine neuron Lai,Dop2R,368,5.98,90.66
+lamina intrinsic amacrine neuron Lai,DopEcR,368,55.16,1117.59
+lamina intrinsic amacrine neuron Lai,rut,368,40.76,824.85
+lamina intrinsic amacrine neuron Lai,Ac76E,368,22.01,413.74
+lamina intrinsic amacrine neuron Lai,Ac78C,368,0.27,4.76
+lamina intrinsic amacrine neuron Lai,Ac13E,368,35.05,693.57
+lamina intrinsic amacrine neuron Lai,Ac3,368,46.74,926.09
+lamina monopolar neuron L1,Dop1R1,906,1.77,39.91
+lamina monopolar neuron L1,Dop1R2,906,1.21,25.51
+lamina monopolar neuron L1,Dop2R,906,3.2,76.16
+lamina monopolar neuron L1,DopEcR,906,51.77,1278.37
+lamina monopolar neuron L1,rut,906,5.41,105.32
+lamina monopolar neuron L1,Ac76E,906,0.88,16.52
+lamina monopolar neuron L1,Ac78C,906,0.99,15.69
+lamina monopolar neuron L1,Ac13E,906,0.77,14.23
+lamina monopolar neuron L1,Ac3,906,28.15,623.33
+transmedullary neuron Tm3a,Dop1R1,615,3.41,120.66
+transmedullary neuron Tm3a,Dop1R2,615,15.28,487.41
+transmedullary neuron Tm3a,Dop2R,615,64.88,2562.39
+transmedullary neuron Tm3a,DopEcR,615,57.72,2059.46
+transmedullary neuron Tm3a,rut,615,33.5,1106.91
+transmedullary neuron Tm3a,Ac76E,615,4.55,155.51
+transmedullary neuron Tm3a,Ac78C,615,2.6,91.48
+transmedullary neuron Tm3a,Ac13E,615,3.41,87.85
+transmedullary neuron Tm3a,Ac3,615,24.39,767.39
+T neuron T3,Dop1R1,617,5.51,148.83
+T neuron T3,Dop1R2,617,1.94,44.31
+T neuron T3,Dop2R,617,60.94,2291.16
+T neuron T3,DopEcR,617,30.31,986.53
+T neuron T3,rut,617,27.07,877.01
+T neuron T3,Ac76E,617,2.27,57.46
+T neuron T3,Ac78C,617,5.02,171.78
+T neuron T3,Ac13E,617,6.16,188.52
+T neuron T3,Ac3,617,20.58,611.8
+transmedullary Y neuron TmY5a,Dop1R1,459,23.97,695.59
+transmedullary Y neuron TmY5a,Dop1R2,459,7.63,223.27
+transmedullary Y neuron TmY5a,Dop2R,459,39.87,1212.92
+transmedullary Y neuron TmY5a,DopEcR,459,69.06,2432.25
+transmedullary Y neuron TmY5a,rut,459,40.74,1321.09
+transmedullary Y neuron TmY5a,Ac76E,459,3.05,85.07
+transmedullary Y neuron TmY5a,Ac78C,459,0.87,19.58
+transmedullary Y neuron TmY5a,Ac13E,459,10.02,282.13
+transmedullary Y neuron TmY5a,Ac3,459,26.14,790.83
+adult lamina epithelial/marginal glial cell,Dop1R1,984,7.83,105.92
+adult lamina epithelial/marginal glial cell,Dop1R2,984,6.1,84.97
+adult lamina epithelial/marginal glial cell,Dop2R,984,12.7,204.41
+adult lamina epithelial/marginal glial cell,DopEcR,984,21.44,397.94
+adult lamina epithelial/marginal glial cell,rut,984,17.28,268.06
+adult lamina epithelial/marginal glial cell,Ac76E,984,32.83,946.05
+adult lamina epithelial/marginal glial cell,Ac78C,984,3.15,38.9
+adult lamina epithelial/marginal glial cell,Ac13E,984,5.18,78.52
+adult lamina epithelial/marginal glial cell,Ac3,984,13.01,195.62
+distal medullary amacrine neuron Dm10,Dop1R1,284,6.69,201.95
+distal medullary amacrine neuron Dm10,Dop1R2,284,14.08,471.33
+distal medullary amacrine neuron Dm10,Dop2R,284,7.04,151.44
+distal medullary amacrine neuron Dm10,DopEcR,284,28.17,838.75
+distal medullary amacrine neuron Dm10,rut,284,26.41,776.59
+distal medullary amacrine neuron Dm10,Ac76E,284,4.93,121.67
+distal medullary amacrine neuron Dm10,Ac78C,284,0.35,2.22
+distal medullary amacrine neuron Dm10,Ac13E,284,3.52,91.37
+distal medullary amacrine neuron Dm10,Ac3,284,25.35,781.29
+adult brain cell body glial cell,Dop1R1,67,67.16,1602.8
+adult brain cell body glial cell,Dop1R2,67,0.0,0.0
+adult brain cell body glial cell,Dop2R,67,0.0,0.0
+adult brain cell body glial cell,DopEcR,67,7.46,187.67
+adult brain cell body glial cell,rut,67,7.46,220.62
+adult brain cell body glial cell,Ac76E,67,49.25,1175.96
+adult brain cell body glial cell,Ac78C,67,16.42,372.81
+adult brain cell body glial cell,Ac13E,67,1.49,25.26
+adult brain cell body glial cell,Ac3,67,5.97,92.14
+adult fat body,Dop1R1,103,7.77,133.56
+adult fat body,Dop1R2,103,1.94,21.66
+adult fat body,Dop2R,103,14.56,277.67
+adult fat body,DopEcR,103,18.45,359.8
+adult fat body,rut,103,12.62,251.67
+adult fat body,Ac76E,103,4.85,84.78
+adult fat body,Ac78C,103,1.94,79.7
+adult fat body,Ac13E,103,17.48,572.23
+adult fat body,Ac3,103,7.77,89.9
+centrifugal neuron C3,Dop1R1,617,2.27,69.22
+centrifugal neuron C3,Dop1R2,617,0.97,14.02
+centrifugal neuron C3,Dop2R,617,4.7,103.61
+centrifugal neuron C3,DopEcR,617,46.52,1507.31
+centrifugal neuron C3,rut,617,43.27,1356.04
+centrifugal neuron C3,Ac76E,617,0.97,18.06
+centrifugal neuron C3,Ac78C,617,1.62,34.03
+centrifugal neuron C3,Ac13E,617,1.62,38.56
+centrifugal neuron C3,Ac3,617,40.68,1305.88
+medullary intrinsic neuron Mi15,Dop1R1,282,6.38,168.98
+medullary intrinsic neuron Mi15,Dop1R2,282,12.41,416.81
+medullary intrinsic neuron Mi15,Dop2R,282,11.7,330.67
+medullary intrinsic neuron Mi15,DopEcR,282,45.74,1621.43
+medullary intrinsic neuron Mi15,rut,282,27.66,769.1
+medullary intrinsic neuron Mi15,Ac76E,282,3.19,80.96
+medullary intrinsic neuron Mi15,Ac78C,282,3.9,93.59
+medullary intrinsic neuron Mi15,Ac13E,282,13.12,429.95
+medullary intrinsic neuron Mi15,Ac3,282,29.08,905.38
+transmedullary neuron Tm20,Dop1R1,277,13.0,555.88
+transmedullary neuron Tm20,Dop1R2,277,6.86,276.51
+transmedullary neuron Tm20,Dop2R,277,36.82,1486.74
+transmedullary neuron Tm20,DopEcR,277,28.16,1076.16
+transmedullary neuron Tm20,rut,277,28.88,1171.36
+transmedullary neuron Tm20,Ac76E,277,22.38,981.57
+transmedullary neuron Tm20,Ac78C,277,0.36,18.32
+transmedullary neuron Tm20,Ac13E,277,1.08,33.66
+transmedullary neuron Tm20,Ac3,277,20.22,704.71
+artefact,Dop1R1,216,89.35,92.87
+artefact,Dop1R2,216,79.17,71.21
+artefact,Dop2R,216,93.06,134.75
+artefact,DopEcR,216,97.22,173.13
+artefact,rut,216,97.22,161.5
+artefact,Ac76E,216,73.61,70.45
+artefact,Ac78C,216,38.43,23.51
+artefact,Ac13E,216,69.91,93.5
+artefact,Ac3,216,95.37,119.89
+octopaminergic/tyraminergic neuron,Dop1R1,120,41.67,582.95
+octopaminergic/tyraminergic neuron,Dop1R2,120,20.0,220.48
+octopaminergic/tyraminergic neuron,Dop2R,120,55.0,837.39
+octopaminergic/tyraminergic neuron,DopEcR,120,67.5,1190.55
+octopaminergic/tyraminergic neuron,rut,120,53.33,721.05
+octopaminergic/tyraminergic neuron,Ac76E,120,22.5,280.42
+octopaminergic/tyraminergic neuron,Ac78C,120,12.5,218.47
+octopaminergic/tyraminergic neuron,Ac13E,120,13.33,160.55
+octopaminergic/tyraminergic neuron,Ac3,120,47.5,595.65
+proximal medullary amacrine neuron Pm4,Dop1R1,71,43.66,895.62
+proximal medullary amacrine neuron Pm4,Dop1R2,71,83.1,1954.18
+proximal medullary amacrine neuron Pm4,Dop2R,71,26.76,486.06
+proximal medullary amacrine neuron Pm4,DopEcR,71,63.38,1209.18
+proximal medullary amacrine neuron Pm4,rut,71,47.89,886.23
+proximal medullary amacrine neuron Pm4,Ac76E,71,1.41,15.41
+proximal medullary amacrine neuron Pm4,Ac78C,71,0.0,0.0
+proximal medullary amacrine neuron Pm4,Ac13E,71,4.23,40.54
+proximal medullary amacrine neuron Pm4,Ac3,71,42.25,733.9
+transmedullary neuron Tm4,Dop1R1,569,7.73,173.18
+transmedullary neuron Tm4,Dop1R2,569,7.91,166.68
+transmedullary neuron Tm4,Dop2R,569,45.34,1453.79
+transmedullary neuron Tm4,DopEcR,569,38.14,1115.71
+transmedullary neuron Tm4,rut,569,34.62,957.41
+transmedullary neuron Tm4,Ac76E,569,32.69,989.92
+transmedullary neuron Tm4,Ac78C,569,1.23,28.39
+transmedullary neuron Tm4,Ac13E,569,17.4,562.85
+transmedullary neuron Tm4,Ac3,569,23.9,623.82
+transmedullary Y neuron TmY8,Dop1R1,390,15.13,507.23
+transmedullary Y neuron TmY8,Dop1R2,390,3.08,75.97
+transmedullary Y neuron TmY8,Dop2R,390,10.26,313.0
+transmedullary Y neuron TmY8,DopEcR,390,36.41,1214.73
+transmedullary Y neuron TmY8,rut,390,39.49,1362.71
+transmedullary Y neuron TmY8,Ac76E,390,1.79,65.28
+transmedullary Y neuron TmY8,Ac78C,390,10.77,323.04
+transmedullary Y neuron TmY8,Ac13E,390,11.03,382.05
+transmedullary Y neuron TmY8,Ac3,390,22.82,792.21
+Poxn neuron,Dop1R1,102,30.39,455.6
+Poxn neuron,Dop1R2,102,2.94,46.07
+Poxn neuron,Dop2R,102,5.88,95.92
+Poxn neuron,DopEcR,102,17.65,230.63
+Poxn neuron,rut,102,50.0,863.88
+Poxn neuron,Ac76E,102,79.41,1354.98
+Poxn neuron,Ac78C,102,6.86,98.21
+Poxn neuron,Ac13E,102,7.84,84.03
+Poxn neuron,Ac3,102,42.16,601.95
+dopaminergic PAM neuron,Dop1R1,288,51.04,993.19
+dopaminergic PAM neuron,Dop1R2,288,8.68,105.62
+dopaminergic PAM neuron,Dop2R,288,68.75,1429.65
+dopaminergic PAM neuron,DopEcR,288,37.85,585.81
+dopaminergic PAM neuron,rut,288,40.28,571.05
+dopaminergic PAM neuron,Ac76E,288,9.72,143.01
+dopaminergic PAM neuron,Ac78C,288,34.03,794.92
+dopaminergic PAM neuron,Ac13E,288,18.75,289.27
+dopaminergic PAM neuron,Ac3,288,44.1,699.32
+transmedullary Y neuron TmY14,Dop1R1,153,3.27,48.01
+transmedullary Y neuron TmY14,Dop1R2,153,3.27,33.45
+transmedullary Y neuron TmY14,Dop2R,153,19.61,357.26
+transmedullary Y neuron TmY14,DopEcR,153,78.43,1860.95
+transmedullary Y neuron TmY14,rut,153,58.17,1291.07
+transmedullary Y neuron TmY14,Ac76E,153,1.31,30.75
+transmedullary Y neuron TmY14,Ac78C,153,1.31,25.46
+transmedullary Y neuron TmY14,Ac13E,153,10.46,196.26
+transmedullary Y neuron TmY14,Ac3,153,29.41,508.64
+hemocyte,Dop1R1,352,18.47,119.51
+hemocyte,Dop1R2,352,15.06,85.39
+hemocyte,Dop2R,352,22.73,173.8
+hemocyte,DopEcR,352,38.64,343.06
+hemocyte,rut,352,35.23,283.72
+hemocyte,Ac76E,352,16.76,180.53
+hemocyte,Ac78C,352,5.11,23.75
+hemocyte,Ac13E,352,53.69,1246.93
+hemocyte,Ac3,352,28.69,234.08
+transmedullary neuron Tm5c,Dop1R1,169,12.43,478.89
+transmedullary neuron Tm5c,Dop1R2,169,5.33,208.8
+transmedullary neuron Tm5c,Dop2R,169,28.99,1014.97
+transmedullary neuron Tm5c,DopEcR,169,31.95,1167.05
+transmedullary neuron Tm5c,rut,169,39.05,1475.95
+transmedullary neuron Tm5c,Ac76E,169,11.83,403.87
+transmedullary neuron Tm5c,Ac78C,169,0.0,0.0
+transmedullary neuron Tm5c,Ac13E,169,0.59,12.92
+transmedullary neuron Tm5c,Ac3,169,32.54,1259.51
+T neuron T4/T5,Dop1R1,376,17.55,322.28
+T neuron T4/T5,Dop1R2,376,7.45,139.57
+T neuron T4/T5,Dop2R,376,25.8,460.43
+T neuron T4/T5,DopEcR,376,60.11,1232.34
+T neuron T4/T5,rut,376,56.38,1159.92
+T neuron T4/T5,Ac76E,376,15.69,297.11
+T neuron T4/T5,Ac78C,376,1.06,9.2
+T neuron T4/T5,Ac13E,376,10.11,188.29
+T neuron T4/T5,Ac3,376,34.57,607.87
+dopaminergic neuron,Dop1R1,25,32.0,346.68
+dopaminergic neuron,Dop1R2,25,20.0,167.16
+dopaminergic neuron,Dop2R,25,60.0,672.89
+dopaminergic neuron,DopEcR,25,68.0,826.7
+dopaminergic neuron,rut,25,68.0,871.46
+dopaminergic neuron,Ac76E,25,8.0,80.48
+dopaminergic neuron,Ac78C,25,12.0,154.86
+dopaminergic neuron,Ac13E,25,20.0,150.62
+dopaminergic neuron,Ac3,25,72.0,776.06
+distal medullary amacrine neuron Dm9,Dop1R1,228,39.47,704.67
+distal medullary amacrine neuron Dm9,Dop1R2,228,10.53,176.91
+distal medullary amacrine neuron Dm9,Dop2R,228,5.26,82.13
+distal medullary amacrine neuron Dm9,DopEcR,228,13.6,213.0
+distal medullary amacrine neuron Dm9,rut,228,45.18,837.87
+distal medullary amacrine neuron Dm9,Ac76E,228,2.19,25.85
+distal medullary amacrine neuron Dm9,Ac78C,228,32.02,577.33
+distal medullary amacrine neuron Dm9,Ac13E,228,7.02,112.8
+distal medullary amacrine neuron Dm9,Ac3,228,76.32,1561.2
+lobula columnar neuron LC10,Dop1R1,182,12.64,407.84
+lobula columnar neuron LC10,Dop1R2,182,24.18,875.26
+lobula columnar neuron LC10,Dop2R,182,34.07,1068.68
+lobula columnar neuron LC10,DopEcR,182,44.51,1342.43
+lobula columnar neuron LC10,rut,182,38.46,1125.67
+lobula columnar neuron LC10,Ac76E,182,2.75,97.1
+lobula columnar neuron LC10,Ac78C,182,2.2,74.64
+lobula columnar neuron LC10,Ac13E,182,16.48,434.97
+lobula columnar neuron LC10,Ac3,182,25.82,757.04
+transmedullary neuron Tm29,Dop1R1,115,6.09,75.49
+transmedullary neuron Tm29,Dop1R2,115,5.22,131.37
+transmedullary neuron Tm29,Dop2R,115,8.7,150.32
+transmedullary neuron Tm29,DopEcR,115,82.61,1133.08
+transmedullary neuron Tm29,rut,115,62.61,709.61
+transmedullary neuron Tm29,Ac76E,115,20.0,222.48
+transmedullary neuron Tm29,Ac78C,115,60.0,728.25
+transmedullary neuron Tm29,Ac13E,115,7.83,63.58
+transmedullary neuron Tm29,Ac3,115,28.7,342.55
+lamina wide-field 1 neuron,Dop1R1,181,3.87,83.7
+lamina wide-field 1 neuron,Dop1R2,181,1.1,14.75
+lamina wide-field 1 neuron,Dop2R,181,5.52,109.52
+lamina wide-field 1 neuron,DopEcR,181,66.3,1651.14
+lamina wide-field 1 neuron,rut,181,54.7,1317.81
+lamina wide-field 1 neuron,Ac76E,181,24.86,494.34
+lamina wide-field 1 neuron,Ac78C,181,2.21,68.66
+lamina wide-field 1 neuron,Ac13E,181,6.08,156.66
+lamina wide-field 1 neuron,Ac3,181,30.39,681.7
+lobula columnar neuron LC12,Dop1R1,69,18.84,340.48
+lobula columnar neuron LC12,Dop1R2,69,13.04,297.75
+lobula columnar neuron LC12,Dop2R,69,34.78,1080.59
+lobula columnar neuron LC12,DopEcR,69,68.12,1519.86
+lobula columnar neuron LC12,rut,69,57.97,1522.64
+lobula columnar neuron LC12,Ac76E,69,5.8,87.94
+lobula columnar neuron LC12,Ac78C,69,4.35,80.17
+lobula columnar neuron LC12,Ac13E,69,8.7,176.94
+lobula columnar neuron LC12,Ac3,69,24.64,437.73
+ocellus retinula cell,Dop1R1,61,0.0,0.0
+ocellus retinula cell,Dop1R2,61,0.0,0.0
+ocellus retinula cell,Dop2R,61,0.0,0.0
+ocellus retinula cell,DopEcR,61,78.69,1756.87
+ocellus retinula cell,rut,61,86.89,1958.8
+ocellus retinula cell,Ac76E,61,0.0,0.0
+ocellus retinula cell,Ac78C,61,3.28,44.24
+ocellus retinula cell,Ac13E,61,3.28,32.09
+ocellus retinula cell,Ac3,61,0.0,0.0
+antennal lobe projection neuron,Dop1R1,23,13.04,117.99
+antennal lobe projection neuron,Dop1R2,23,26.09,193.64
+antennal lobe projection neuron,Dop2R,23,30.43,236.6
+antennal lobe projection neuron,DopEcR,23,91.3,736.13
+antennal lobe projection neuron,rut,23,86.96,647.25
+antennal lobe projection neuron,Ac76E,23,17.39,195.25
+antennal lobe projection neuron,Ac78C,23,13.04,52.7
+antennal lobe projection neuron,Ac13E,23,56.52,284.16
+antennal lobe projection neuron,Ac3,23,73.91,456.9
+perineurial glial sheath,Dop1R1,6,66.67,769.97
+perineurial glial sheath,Dop1R2,6,16.67,15.66
+perineurial glial sheath,Dop2R,6,83.33,1099.75
+perineurial glial sheath,DopEcR,6,66.67,609.9
+perineurial glial sheath,rut,6,50.0,135.3
+perineurial glial sheath,Ac76E,6,16.67,33.09
+perineurial glial sheath,Ac78C,6,16.67,46.87
+perineurial glial sheath,Ac13E,6,16.67,15.66
+perineurial glial sheath,Ac3,6,83.33,810.74
+photoreceptor-like,Dop1R1,117,33.33,409.91
+photoreceptor-like,Dop1R2,117,23.93,322.33
+photoreceptor-like,Dop2R,117,52.14,728.76
+photoreceptor-like,DopEcR,117,74.36,1100.32
+photoreceptor-like,rut,117,89.74,1775.83
+photoreceptor-like,Ac76E,117,11.11,79.34
+photoreceptor-like,Ac78C,117,8.55,81.64
+photoreceptor-like,Ac13E,117,13.68,81.84
+photoreceptor-like,Ac3,117,53.85,716.31
+dorsal rim area,Dop1R1,2,0.0,0.0
+dorsal rim area,Dop1R2,2,0.0,0.0
+dorsal rim area,Dop2R,2,0.0,0.0
+dorsal rim area,DopEcR,2,50.0,369.61
+dorsal rim area,rut,2,100.0,1462.46
+dorsal rim area,Ac76E,2,0.0,0.0
+dorsal rim area,Ac78C,2,0.0,0.0
+dorsal rim area,Ac13E,2,0.0,0.0
+dorsal rim area,Ac3,2,0.0,0.0
+antennal trichoid sensillum at4,Dop1R1,7,0.0,0.0
+antennal trichoid sensillum at4,Dop1R2,7,0.0,0.0
+antennal trichoid sensillum at4,Dop2R,7,0.0,0.0
+antennal trichoid sensillum at4,DopEcR,7,57.14,2681.74
+antennal trichoid sensillum at4,rut,7,85.71,3837.99
+antennal trichoid sensillum at4,Ac76E,7,14.29,369.21
+antennal trichoid sensillum at4,Ac78C,7,0.0,0.0
+antennal trichoid sensillum at4,Ac13E,7,14.29,620.95
+antennal trichoid sensillum at4,Ac3,7,0.0,0.0
+adult olfactory receptor neuron Gr21a/63a,Dop1R1,6,16.67,115.69
+adult olfactory receptor neuron Gr21a/63a,Dop1R2,6,0.0,0.0
+adult olfactory receptor neuron Gr21a/63a,Dop2R,6,16.67,387.64
+adult olfactory receptor neuron Gr21a/63a,DopEcR,6,100.0,1883.0
+adult olfactory receptor neuron Gr21a/63a,rut,6,66.67,934.16
+adult olfactory receptor neuron Gr21a/63a,Ac76E,6,0.0,0.0
+adult olfactory receptor neuron Gr21a/63a,Ac78C,6,0.0,0.0
+adult olfactory receptor neuron Gr21a/63a,Ac13E,6,16.67,266.75
+adult olfactory receptor neuron Gr21a/63a,Ac3,6,16.67,134.16
+distal medullary amacrine neuron Dm11,Dop1R1,4,0.0,0.0
+distal medullary amacrine neuron Dm11,Dop1R2,4,0.0,0.0
+distal medullary amacrine neuron Dm11,Dop2R,4,25.0,1109.56
+distal medullary amacrine neuron Dm11,DopEcR,4,50.0,2809.0
+distal medullary amacrine neuron Dm11,rut,4,25.0,661.01
+distal medullary amacrine neuron Dm11,Ac76E,4,0.0,0.0
+distal medullary amacrine neuron Dm11,Ac78C,4,0.0,0.0
+distal medullary amacrine neuron Dm11,Ac13E,4,0.0,0.0
+distal medullary amacrine neuron Dm11,Ac3,4,50.0,1992.42

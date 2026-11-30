@@ -1,0 +1,46 @@
+cell_type,coexp_pct,n_total,gene,kind,pct_det,mean_lognorm,mean_CPM
+gamma Kenyon cell,61.5,1139,Dop1R1,receptor,74.28,2.3083,1778.87
+gamma Kenyon cell,61.5,1139,Dop2R,receptor,81.12,2.5447,2013.76
+gamma Kenyon cell,61.5,1139,Dop1R2,receptor,83.93,2.6407,2116.4
+gamma Kenyon cell,61.5,1139,DopEcR,receptor,60.84,1.8082,1294.46
+gamma Kenyon cell,61.5,1139,rut,AC,96.14,3.2404,3004.63
+gamma Kenyon cell,61.5,1139,Ac78C,AC,19.32,0.5673,399.52
+gamma Kenyon cell,61.5,1139,Ac3,AC,28.97,0.8048,519.86
+gamma Kenyon cell,61.5,1139,Ac13E,AC,3.51,0.0853,42.83
+gamma Kenyon cell,61.5,1139,Ac76E,AC,3.86,0.1036,64.62
+alpha'/beta' Kenyon cell,45.2,431,Dop1R1,receptor,64.73,2.1553,1922.91
+alpha'/beta' Kenyon cell,45.2,431,Dop2R,receptor,70.07,2.3711,2216.86
+alpha'/beta' Kenyon cell,45.2,431,Dop1R2,receptor,70.3,2.398,2278.9
+alpha'/beta' Kenyon cell,45.2,431,DopEcR,receptor,60.32,1.9984,1775.53
+alpha'/beta' Kenyon cell,45.2,431,rut,AC,88.86,3.1568,3298.04
+alpha'/beta' Kenyon cell,45.2,431,Ac78C,AC,3.48,0.1124,105.02
+alpha'/beta' Kenyon cell,45.2,431,Ac3,AC,22.97,0.7178,580.53
+alpha'/beta' Kenyon cell,45.2,431,Ac13E,AC,2.55,0.0779,58.52
+alpha'/beta' Kenyon cell,45.2,431,Ac76E,AC,3.25,0.097,70.42
+alpha/beta Kenyon cell,43.8,525,Dop1R1,receptor,63.05,2.0036,1615.91
+alpha/beta Kenyon cell,43.8,525,Dop2R,receptor,68.38,2.1839,1755.7
+alpha/beta Kenyon cell,43.8,525,Dop1R2,receptor,76.0,2.4836,2119.69
+alpha/beta Kenyon cell,43.8,525,DopEcR,receptor,51.43,1.6192,1300.56
+alpha/beta Kenyon cell,43.8,525,rut,AC,92.38,3.1571,2969.7
+alpha/beta Kenyon cell,43.8,525,Ac78C,AC,3.62,0.1041,74.66
+alpha/beta Kenyon cell,43.8,525,Ac3,AC,23.43,0.708,519.24
+alpha/beta Kenyon cell,43.8,525,Ac13E,AC,1.9,0.0494,27.84
+alpha/beta Kenyon cell,43.8,525,Ac76E,AC,1.9,0.0593,45.03
+dopaminergic PAM neuron,36.5,288,Dop1R1,receptor,51.04,1.4552,993.19
+dopaminergic PAM neuron,36.5,288,Dop2R,receptor,68.75,2.0236,1429.65
+dopaminergic PAM neuron,36.5,288,Dop1R2,receptor,8.68,0.2063,105.62
+dopaminergic PAM neuron,36.5,288,DopEcR,receptor,37.85,0.9752,585.81
+dopaminergic PAM neuron,36.5,288,rut,AC,40.28,1.028,571.05
+dopaminergic PAM neuron,36.5,288,Ac78C,AC,34.03,1.0451,794.92
+dopaminergic PAM neuron,36.5,288,Ac3,AC,44.1,1.176,699.32
+dopaminergic PAM neuron,36.5,288,Ac13E,AC,18.75,0.4836,289.27
+dopaminergic PAM neuron,36.5,288,Ac76E,AC,9.72,0.25,143.01
+octopaminergic/tyraminergic neuron,30.0,120,Dop1R1,receptor,41.67,1.0525,582.95
+octopaminergic/tyraminergic neuron,30.0,120,Dop2R,receptor,55.0,1.4502,837.39
+octopaminergic/tyraminergic neuron,30.0,120,Dop1R2,receptor,20.0,0.4702,220.48
+octopaminergic/tyraminergic neuron,30.0,120,DopEcR,receptor,67.5,1.8586,1190.55
+octopaminergic/tyraminergic neuron,30.0,120,rut,AC,53.33,1.3395,721.05
+octopaminergic/tyraminergic neuron,30.0,120,Ac78C,AC,12.5,0.3254,218.47
+octopaminergic/tyraminergic neuron,30.0,120,Ac3,AC,47.5,1.1577,595.65
+octopaminergic/tyraminergic neuron,30.0,120,Ac13E,AC,13.33,0.309,160.55
+octopaminergic/tyraminergic neuron,30.0,120,Ac76E,AC,22.5,0.5398,280.42
