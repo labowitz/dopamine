@@ -27,7 +27,7 @@ ROOT = os.path.abspath(os.path.join(HERE, "..", ".."))
 sys.path.insert(0, os.path.join(ROOT, "_shared", "src"))
 import qc_diagnostics as qc
 
-RAW = os.path.join(ROOT, "revisions_data")
+RAW = os.path.join(ROOT, "data_2")
 OUT = os.path.join(HERE, "data")
 NSUB = 25_000
 SEED = 0

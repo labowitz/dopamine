@@ -51,7 +51,7 @@ while _p != os.path.dirname(_p) and not os.path.exists(os.path.join(_p, ".projec
 REPO_ROOT = _p
 ROOT = next((c for c in (REPO_ROOT, os.path.dirname(REPO_ROOT),
                          os.path.dirname(os.path.dirname(REPO_ROOT)))
-             if os.path.isdir(os.path.join(c, "revisions_data"))), REPO_ROOT)
+             if os.path.isdir(os.path.join(c, "data_2"))), REPO_ROOT)
 sys.path.insert(0, os.path.join(REPO_ROOT, "_shared", "src"))
 sys.path.insert(0, HERE)
 import figure_style as fs                                    # noqa: E402
@@ -113,7 +113,7 @@ def dye():
 
     Returns {tag: {population: {rep: [(conc_rel, value), ...]}}}.
     """
-    pat = os.path.join(ROOT, "revisions_data", "Exp_20261012_1_HALO-HALO*", "npy", "*.npy")
+    pat = os.path.join(ROOT, "data_2", "Exp_20261012_1_HALO-HALO*", "npy", "*.npy")
     files = {os.path.basename(f)[:2]: f for f in glob.glob(pat)}
     if not files:
         return None
@@ -210,7 +210,7 @@ def panel_c(ax_top, ax_bot):
         handlelength=1.6, handletextpad=0.5, borderaxespad=0.2, labelspacing=0.2)
 
 
-SNAP_PLATE = os.path.join(ROOT, "revisions_data",
+SNAP_PLATE = os.path.join(ROOT, "data_2",
                           "Exp_20261122_1_SD1_mycD1_SD1_mycD1_SD1_mycD1")
 SNAP_IDX = {"FSC-A": 1, "CIT": 5, "APC": 7, "KO": 9}
 SNAP_BIN = (300, 600)                       # anti-myc units, the lowest bin both arms populate
@@ -224,7 +224,7 @@ def snap_myc():
     Every row on this plate carries the same reagent, so the two constructs share one abundance
     axis and the comparison is made inside a single locked anti-myc bin. (The superseded script
     bridge_snap_myc_20261122.py assumed SNAP-Surface on rows A and C and therefore denied a common
-    axis; see the correction in revisions_data/rename_fcs_20261122.py.)
+    axis; see the correction in data_2/rename_fcs_20261122.py.)
 
     Each replicate is scaled between its own zero-dopamine value and its own saturating-dopamine
     value, the same transform panels a and b apply. That is necessary here rather than cosmetic:

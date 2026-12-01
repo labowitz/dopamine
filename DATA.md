@@ -9,6 +9,7 @@ CaltechDATA record: **DOI 10.22002/g8586-gk090**
 | Processed | Per-figure tables, fitted parameters, qPCR and RNA-seq matrices | small | **in this repository**, inside each figure folder |
 | Gated | `DataGated_npy/` — per-cell arrays after gating, one folder per condition | large | CaltechDATA, `dopamine_paper_data_npy.zip` |
 | Raw | `DataRaw_fcs_eflq_npy/` — per-well arrays straight off the cytometer | ~17 GB | CaltechDATA, `dopamine_paper_data_fcs.zip` |
+| Controls and validation | `data_2/` — per-well arrays from 14 control and validation experiments | 5.9 GB | CaltechDATA, `dopamine_paper_data_2.zip` |
 | Single-cell table | `per_cell_DRD_ADCY_ADORA_PDE4_GPROT.parquet` | 280 MB | CaltechDATA |
 | RNA-seq results | Full Plasmidsaurus output for both orders: QC reports, mapping stats, PCA, correlation heatmaps | 95 MB | CaltechDATA, `dopamine_paper_rnaseq_results.zip` |
 

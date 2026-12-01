@@ -37,10 +37,10 @@ DOSES = np.array([0, 1e-9, 1e-8, 1e-7, 1e-6, 1e-5, 1e-4])
 MINCELL = 150
 
 SESS = {
-    "20260928":  ("revisions_data/Exp_20260928_1_HD1_SD1_SD1_HD1_dopamine_8pbs/npy", "AD", "BC"),
-    "20261007a": ("revisions_data/Exp_20261007_1_HD1_SD1_mD1-25_mD1-100_HD1-25_HD1-100-rep1/npy", "A", "B"),
-    "20261007b": ("revisions_data/Exp_20261007_1_HD1_SD1_mD1-25_mD1-100_HD1-25_HD1-100-rep2/npy", "A", "B"),
-    "20261013":  ("revisions_data/Exp_20261013_1_3xHD1_3xSD1/npy", "ABC", "DEF"),
+    "20260928":  ("data_2/Exp_20260928_1_HD1_SD1_SD1_HD1_dopamine_8pbs/npy", "AD", "BC"),
+    "20261007a": ("data_2/Exp_20261007_1_HD1_SD1_mD1-25_mD1-100_HD1-25_HD1-100-rep1/npy", "A", "B"),
+    "20261007b": ("data_2/Exp_20261007_1_HD1_SD1_mD1-25_mD1-100_HD1-25_HD1-100-rep2/npy", "A", "B"),
+    "20261013":  ("data_2/Exp_20261013_1_3xHD1_3xSD1/npy", "ABC", "DEF"),
 }
 
 # quarter-decade bins on each detector's own axis, background subtracted
