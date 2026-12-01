@@ -1,8 +1,19 @@
 """Figure 6A - dopamine receptor, adenylyl cyclase and adenosine receptor
 expression by MSN subclass, from the CellxGene Census striatal data.
 
-Colourblind-safe palette. Pass --controls to restrict the donor set to
-neurotypical controls; the donor table ships in data/donor_disease.csv.
+Six MSN populations (dMSN/iMSN/eMSN x caudate/putamen) by four expression
+strips: dopamine receptors, AC core, AC variable, adenosine receptors.
+Canvas 18 x 4.5 cm (Nature Communications full width), Arial 7 pt via
+figure_style.py, thin black borders on every bar segment.
+
+Colourblind-safe palette for the four AC colours; the Gs-orange and Gi-blue
+receptor convention is unchanged.
+
+Usage:
+  python3 -I panel_A_composition_CB.py              all donors -> Fig6_A_composition.*
+  python3 -I panel_A_composition_CB.py --controls   neurotypical controls only
+
+The donor table ships in data/donor_disease.csv.
 """
 import os
 import sys
@@ -48,12 +59,12 @@ DRD_COLORS = {'DRD1': '#E8792B', 'DRD2': '#2E75B6'}
 # DRD2 and ADORA1 Gi-coupled. Only the two AC panels changed.
 # Worst within-panel dE across normal/protanopia/deuteranopia: 84.6, from 20.4.
 CORE_COLORS = {
-    'ADCY5': '#FFA45C',
+    'ADCY5': '#F0E442',
     'ADCY9': '#66CCEE',
 }
 VAR_COLORS = {
-    'ADCY1': '#F0E442',
-    'ADCY2': '#72FFD9',
+    'ADCY1': '#332288',
+    'ADCY2': '#B82E1E',
 }
 ADORA_COLORS = {
     'ADORA1':  '#2E75B6',
@@ -169,7 +180,7 @@ for k, (order, colors, title, _) in enumerate(PANELS):
     ax.invert_yaxis()
 
 # ─── Export ──────────────────────────────────────────────────────────
-stem = 'Fig6_A_composition_CB2' + ('_controls' if CONTROLS_ONLY else '')
+stem = 'Fig6_A_composition' + ('_controls' if CONTROLS_ONLY else '')
 out = Path(__file__).resolve().parent / stem
 for ext in ('svg', 'png', 'pdf'):
     fig.savefig(f'{out}.{ext}', dpi=600)

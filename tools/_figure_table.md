@@ -1,6 +1,6 @@
 | Item | Folder | Run | Data needed |
 |---|---|---|---|
-| Figure 2 | `Figure_2/DRD1_titration_3panel` | `jupyter lab Fig2_DRD1_titration_3panel.ipynb` | gated |
+| Figure 2 | `Figure_2/DRD1_titration_3panel_revised` | `python3 -I Fig2_DRD1_titration_3panel_revised.py` | gated |
 | Figure 3B | `Figure_3/panel_B_DRD1_DRD2_baselines` | `jupyter lab Fig3B_DRD1_DRD2_baselines.ipynb` | gated |
 | Figure 3D | `Figure_3/panel_D_DRD1_siGNAS_curves` | `jupyter lab Fig3D_DRD1_siGNAS.ipynb` | gated |
 | Figure 3E | `Figure_3/panel_E_master_curve_collapse` | `jupyter lab Fig3E_master_curve_collapse.ipynb` | gated |

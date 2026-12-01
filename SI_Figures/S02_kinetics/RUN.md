@@ -15,4 +15,4 @@ Writes: PNG SVG PDF
 
 Typical run time: under 1 min
 
-> **Note.** The notebook in this folder is a reduced variant and does not reproduce the shipped figure. Use the script.
+> **Note.** The notebook in this folder is a reduced variant and does not reproduce the shipped figure. Use the script. Panel labels and the final canvas were set in Affinity Designer, so the published figure is not pixel-identical to this script output.

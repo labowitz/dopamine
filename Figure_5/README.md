@@ -11,7 +11,7 @@ co-expression. **All reproducibility code here was assembled from thesis Fig 2.6
 - **E** Full DRD1 + DRD2 combinatorial AC prediction — `panel_e_combo_predict/panel_E.ipynb`.
 - `sensitivity/` — per-AC joint-fit profile likelihood (source for SI S8).
 
-Composite: `Fig5_complete.{png,svg}`. Fit values → Table S3.
+Composite: `Fig5_complete_revisions_export.{png,svg}` (the published assembly). Fit values → Table S3.
 
 Data: reads AC-knockdown condition folders from `DataGated_npy/` (shipped separately).
 Canonical fit JSONs live in each `panel_*/data/`.

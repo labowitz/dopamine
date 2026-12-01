@@ -8,7 +8,7 @@ Establishes the single-cell flow assay on CHO-K1::cAMPinG1.
 - **C** DRD1-binned dopamine dose-response — `DRD1_titration_3panel/`.
 - **D** cAMP vs surface DRD1 at fixed dopamine — `DRD1_titration_3panel/`.
 
-Composite: `Fig2_complete.{png,svg}` (editable: `Fig2_canvas.afdesign`).
+Composite: `Fig2_version2_paper.{png,svg}` (the published assembly; editable: `Fig2_canvas.afdesign`).
 
 Data: reads DRD1 baseline condition folders from `DataGated_npy/` (shipped separately).
 

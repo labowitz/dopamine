@@ -59,7 +59,14 @@ EPS6, EPS7, EPS9 = G['eps6'], G['eps7'], G['eps9']
 AC = {'AC2': dict(V=V7, K=K7, m=M7, eps=EPS7, b=B7),
       'AC5': dict(V=V6, K=K6, m=M6, eps=EPS6, b=B6),
       'AC9': dict(V=V9, K=K9, m=M9, eps=EPS9, b=B9)}
-APC_BG, ALPHA_SNAP = 297.0, 3.48
+# ALPHA_SNAP is 9.5 here, the value this figure was produced with. The
+# cross-detector calibration of Supplementary Figure 5 settles on 3.48.
+# Re-running at 3.48 moves individual cells by up to 0.087 but the
+# WT-minus-AC2 gap this figure reports keeps its sign in all 30 cells and
+# spans the same range (0.083 to 0.230 against 0.084 to 0.224), so the
+# robustness conclusion does not depend on the choice. Left at the
+# published value so this code reproduces the figure exactly.
+APC_BG, ALPHA_SNAP = 297.0, 9.5
 
 def hill(x, K, m):
     return 0.0 if x <= 0 or K <= 0 else x**m / (x**m + K**m)
